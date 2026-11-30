@@ -130,6 +130,12 @@ export function useHomeMenu({ exitDuration = 450 }: { exitDuration?: number } = 
     // Body has height:100%. Hiding its overflow clips the page to one screen
     // on mobile and clamps scrollY to zero; lock the scrolling root alone.
 
+    // A menu can name one scroll area as its main read (data-home-menu-scroll
+    // ="primary"); wheel and arrow keys anywhere else in the menu scroll it.
+    const primaryScroller = () => {
+      const scroller = rootRef.current?.querySelector<HTMLElement>('[data-home-menu-scroll="primary"]');
+      return scroller && scroller.scrollHeight > scroller.clientHeight ? scroller : null;
+    };
     const onInput = (event: Event) => {
       const target = event.target;
       const scroller = target instanceof Element ? target.closest<HTMLElement>('[data-home-menu-scroll]') : null;
@@ -140,7 +146,22 @@ export function useHomeMenu({ exitDuration = 450 }: { exitDuration?: number } = 
       if (event.type === 'touchstart') return;
       if (!scroller || scroller.scrollHeight <= scroller.clientHeight) {
         if (event.cancelable) event.preventDefault();
+        // Plain scrolls only: a pinch or Ctrl/Cmd + wheel is a zoom.
+        if (event instanceof WheelEvent && !scroller && !event.ctrlKey && !event.metaKey && !event.altKey) {
+          const primary = primaryScroller();
+          const unit = event.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16
+            : event.deltaMode === WheelEvent.DOM_DELTA_PAGE ? primary?.clientHeight ?? 0 : 1;
+          primary?.scrollBy({ top: event.deltaY * unit });
+        }
       }
+    };
+    const scrollKeys: Record<string, (scroller: HTMLElement) => number> = {
+      ArrowUp: () => -48,
+      ArrowDown: () => 48,
+      PageUp: (scroller) => -scroller.clientHeight * 0.8,
+      PageDown: (scroller) => scroller.clientHeight * 0.8,
+      Home: (scroller) => -scroller.scrollTop,
+      End: (scroller) => scroller.scrollHeight,
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
@@ -150,8 +171,16 @@ export function useHomeMenu({ exitDuration = 450 }: { exitDuration?: number } = 
         return;
       }
       if (event.key !== 'Tab') {
+        const target = event.target instanceof Element ? event.target : null;
+        const primary = event.key in scrollKeys ? primaryScroller() : null;
+        if (primary) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          primary.scrollBy({ top: scrollKeys[event.key](primary), behavior: 'smooth' });
+          return;
+        }
         if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key) &&
-            !(event.target instanceof Element && event.target.closest('button, a[href]'))) {
+            !target?.closest('button, a[href]')) {
           event.preventDefault();
           event.stopImmediatePropagation();
         }

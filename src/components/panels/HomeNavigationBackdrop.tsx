@@ -66,3 +66,37 @@ export default function HomeNavigationBackdrop({ progress, mobile = false }: { p
     </div>
   );
 }
+
+// The same progressive blur turned upside down: strongest at the bottom edge
+// of its positioned container, fading out upward. It separates the expanded
+// mobile bio's pinned Projects row from the text scrolling behind it. Placed
+// in the hero rather than fixed, it lines up with that row however the
+// browser's own bars sit.
+export function BottomBlurBackdrop({ opacity, height, className = '' }: {
+  opacity: MotionValue<number>;
+  height: MotionValue<number>;
+  className?: string;
+}) {
+  const maskFor = ({ solid, clear }: { solid: number; clear: number }) =>
+    `linear-gradient(to top, black 0%, black ${solid}%, transparent ${clear}%)`;
+  return (
+    <motion.div
+      aria-hidden="true"
+      className={`pointer-events-none absolute inset-x-0 bottom-0 ${className}`}
+      style={{ opacity, height }}
+    >
+      {LAYERS.map((layer) => (
+        <div
+          key={layer.blur}
+          className="absolute inset-0"
+          style={{
+            backdropFilter: `blur(${layer.blur}px)`,
+            WebkitBackdropFilter: `blur(${layer.blur}px)`,
+            maskImage: maskFor(layer),
+            WebkitMaskImage: maskFor(layer),
+          }}
+        />
+      ))}
+    </motion.div>
+  );
+}

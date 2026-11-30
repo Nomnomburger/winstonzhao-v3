@@ -48,13 +48,20 @@ function needsNativeTouch(target: EventTarget | null) {
     'input, textarea, select, [role="textbox"], [contenteditable]:not([contenteditable="false"]), ' +
     '[data-lenis-prevent], [data-lenis-prevent-touch], [data-lenis-prevent-vertical]',
   )) return true;
-  // Scrollable menus and other nested scroll areas retain their own gestures.
+  return isInNestedScroller(target);
+}
+
+// Scrollable menus and other nested scroll areas (such as the expanded
+// mobile bio) retain their own gestures. A touch can pan either way; a
+// vertical wheel only belongs to an area that scrolls vertically.
+export function isInNestedScroller(target: EventTarget | null, verticalOnly = false) {
+  if (!(target instanceof Element)) return false;
   for (let element: Element | null = target;
     element && element !== document.body && element !== document.documentElement;
     element = element.parentElement) {
     const style = getComputedStyle(element);
     if ((/(auto|scroll)/.test(style.overflowY) && element.scrollHeight > element.clientHeight) ||
-        (/(auto|scroll)/.test(style.overflowX) && element.scrollWidth > element.clientWidth)) return true;
+        (!verticalOnly && /(auto|scroll)/.test(style.overflowX) && element.scrollWidth > element.clientWidth)) return true;
   }
   return false;
 }

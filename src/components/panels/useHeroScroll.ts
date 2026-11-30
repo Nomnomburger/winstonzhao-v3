@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from 'react';
 import { animate, useMotionValue, useReducedMotion, type AnimationPlaybackControls } from 'framer-motion';
 import { getSmoothScroll, scrollInstantly } from '@/lib/smooth-scroll';
-import { createHeroTouchScroll } from '@/lib/hero-touch-scroll';
+import { createHeroTouchScroll, isInNestedScroller } from '@/lib/hero-touch-scroll';
 import {
   DOCK_TOLERANCE, SNAP_DURATION, SNAP_EASE, UPWARD_INTENT_MS, WHEEL_GESTURE_IDLE_MS,
   isEditable, isKeyboardControl, trackWheelGesture, wheelDistance,
@@ -452,7 +452,9 @@ export function useHeroScroll({ heroRef, headingRef, enabled, ready, touchEnable
     const onWheel = (event: WheelEvent) => {
       if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey ||
           event.shiftKey || isEditable(event.target) ||
-          Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+          Math.abs(event.deltaY) <= Math.abs(event.deltaX) ||
+          // A scroll area inside the hero (the expanded mobile bio) scrolls itself.
+          isInNestedScroller(event.target, true)) return;
       touchInputRef.current = false;
       touchScrollRef.current?.cancel();
       const direction = event.deltaY < 0 ? -1 : 1;

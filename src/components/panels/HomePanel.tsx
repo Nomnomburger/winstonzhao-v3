@@ -24,8 +24,9 @@ import type { ProjectCardData } from '@/components/projects/types';
 import { useHeroScroll } from './useHeroScroll';
 import HomeNavigationBackdrop from './HomeNavigationBackdrop';
 import MorphingBio, { HERO_BIO_LAYOUT_TRANSITION } from './MorphingBio';
-import { expandedBioLines } from './bio-copy';
-import HomeMenuLinks, { MenuRevealText } from './HomeMenuLinks';
+import { expandedBioLines, moreBioParagraphs } from './bio-copy';
+import BioMore, { useBioScroll } from './BioMore';
+import HomeMenuLinks, { MENU_BLUR_REVEAL, MENU_BLUR_TRANSITION, MenuRevealText } from './HomeMenuLinks';
 import TextRevealMask from './TextRevealMask';
 import { useNavigationNameHandoff, useNavigationNameHoverBlock, useNavigationToggle } from '@/components/NavigationProvider';
 import { useHomeMenu, useMenuHeaderHandoff } from './useHomeMenu';
@@ -100,6 +101,17 @@ const HOVER_BIO_WORDS: Record<number, { key: HoverKey; word: Record<Language, st
   3: { key: 'newly', word: { en: 'ocad', sv: 'ocad', zh: 'OCAD' } },
 };
 
+// Scrolled to the end, the menu's longer bio rests this far above the bottom
+// of the screen: the page margin, the footer row (logo and time) and a gutter.
+const BIO_SCROLL_BOTTOM = 36 + 17 + 24;
+
+// The roles under the hero bio leave while the menu's longer bio is up, the
+// same way the menu's own text leaves, and come back as it closes.
+const ROLES_MENU_VARIANTS = {
+  shown: { y: ['0.4em', '0em'], opacity: [0, 1], filter: MENU_BLUR_REVEAL },
+  hidden: { y: '-0.4em', opacity: 0, filter: 'blur(5px)' },
+};
+
 // After a language switch the keyword lines render as one unit so the full-line
 // scramble plays; once it settles they swap to their static, hoverable form.
 const SCRAMBLE_SETTLE_MS = 1100;
@@ -157,10 +169,12 @@ export default function HomePanel({
     () => false,
   );
   const menuScrollY = useMotionValue(0);
-  const menuBioScaleTarget = useMotionValue(1);
-  const menuBioScale = useTransform(() => menuOpen && !menuFromHero
-    ? menuBioScaleTarget.get() : 1 + (menuBioScaleTarget.get() - 1) * menuProgress.get());
-  const bioRef = useRef<HTMLDivElement>(null);
+  // While the menu is up, the bio is lifted out of the flow into its own
+  // scroll area, so the longer read scrolls beside the fixed menu links.
+  const bioLayer = menuOpen || menuActive;
+  const bioScrollRef = useRef<HTMLDivElement>(null);
+  // Reopening part-way through a close counts as an opening too.
+  useBioScroll(bioScrollRef, menuOpen && !menuClosing, menuFromHero && menuClosing);
   const menuFooterY = useMotionValue(0);
   const rolesY = useTransform(() => menuOpen && !menuFromHero ? menuFooterY.get() : 0);
   const rolesRef = useRef<HTMLDivElement>(null);
@@ -206,17 +220,6 @@ export default function HomePanel({
       void projectsReveal.start({ opacity: 1, y: 0, filter: 'blur(0px)', transition: { duration: reducedMotion ? 0 : 0.9, ease: [0.4, 0, 0.2, 1] } });
     } else projectsReveal.set({ opacity: 1, y: 0, filter: 'blur(0px)' });
   }, [menuOpen, menuClosing, menuFromHero, carryProjects, projectsReveal, closingProgress, reducedMotion]);
-  useLayoutEffect(() => {
-    if (!menuOpen) return;
-    const fitBio = () => {
-      const fontSize = bioRef.current ? parseFloat(getComputedStyle(bioRef.current).fontSize) : 64;
-      const available = window.innerHeight - parseFloat(shrunkFontSize) - 72 - 112;
-      menuBioScaleTarget.set(Math.min(1, Math.max(24, available / 8) / fontSize));
-    };
-    fitBio();
-    window.addEventListener('resize', fitBio);
-    return () => window.removeEventListener('resize', fitBio);
-  }, [menuOpen, shrunkFontSize, menuBioScaleTarget]);
   const toggleMenu = () => {
     if (menuClosing) { cancelClose(); return; }
     if (menuOpen) { closeMenu(); return; }
@@ -623,11 +626,16 @@ export default function HomePanel({
     ? 'tracking-[-0.8px] lg:tracking-[-1.04px] xl:tracking-[-1.28px]'
     : 'tracking-[-1.6px] lg:tracking-[-2.08px] xl:tracking-[-2.56px]';
 
+  // Where the bio and the projects link start down the screen at the hero
+  const heroTop = parseFloat(shrunkFontSize) + 72;
+  // The roles under the bio step aside while the menu shows the longer bio.
+  const rolesHidden = menuOpen && !menuClosing;
+
   useNavigationToggle({
     enabled: hasShrunk && showContent,
     progress,
     menuProgress,
-    heroTop: parseFloat(shrunkFontSize) + 72,
+    heroTop,
     triggerRef,
     open: menuOpen,
     closing: menuClosing,
@@ -821,7 +829,9 @@ export default function HomePanel({
                 {/* Work and Bio - 3 column grid (5 columns below lg) */}
                 <div className="grid grid-cols-5 lg:grid-cols-3 gap-x-6 w-full">
                   {/* Column 1: Work Link */}
-                  <motion.div ref={headingRef} className="relative z-20 col-span-1 self-start" style={{ y: menuHeadingY }}>
+                  {/* Above the bio's scroll area while the menu is up: on
+                      narrower screens a link can run up to the bio's edge. */}
+                  <motion.div ref={headingRef} className={`relative ${menuOpen ? 'z-30' : 'z-20'} col-span-1 self-start`} style={{ y: menuHeadingY }}>
                     <motion.h2 initial={false} animate={projectsReveal}>
                     <a
                       href="#work"
@@ -897,28 +907,57 @@ export default function HomePanel({
                   {/* Columns 2-3: Bio */}
                   <div className="relative col-span-4 lg:col-span-2 flex items-start justify-between">
                     <motion.div
-                      ref={bioRef}
-                      style={{ y: menuBioY, scale: menuBioScale, transformOrigin: 'top left', visibility: menuOpen || (menuFromHero && menuActive) ? 'visible' : bioVisibility, pointerEvents: menuOpen && !menuClosing ? 'auto' : bioPointerEvents, position: menuOpen || menuActive ? 'absolute' : 'relative' }}
-                      className={`z-20 ${bigTextWeight} leading-none text-[40px] lg:text-[52px] xl:text-[64px] whitespace-nowrap ${bigTextTracking} transition-[font-weight,letter-spacing] duration-700 ease-in-out cursor-default`}
+                      style={{ y: menuBioY, visibility: menuOpen || (menuFromHero && menuActive) ? 'visible' : bioVisibility, pointerEvents: menuOpen && !menuClosing ? 'auto' : bioPointerEvents, position: bioLayer ? 'absolute' : 'relative' }}
+                      className={`z-20 ${bioLayer ? 'inset-x-0 top-0' : ''} ${bigTextWeight} leading-none text-[40px] lg:text-[52px] xl:text-[64px] whitespace-nowrap ${bigTextTracking} transition-[font-weight,letter-spacing] duration-700 ease-in-out cursor-default`}
                     >
-                      <MorphingBio
-                        lines={t.bioLines}
-                        expandedLines={expandedBioLines[language]}
-                        expanded={menuOpen}
-                        closing={menuClosing}
-                        revealAll={!menuFromHero}
-                        progress={progress}
-                        renderLine={(line, index) => renderBioLine(line, index, fromT.bioLines[index])}
-                        renderWord={(word) => {
-                          const key: HoverKey | undefined = word.toLowerCase() === 'toronto'
-                            ? 'stockholm' : word.toLowerCase() === 'ocad' ? 'newly' : undefined;
-                          return key ? (
-                            <span onMouseEnter={(event) => beginHover(key, event)} onMouseMove={moveHover} onMouseLeave={endHover}>
-                              {word}
-                            </span>
-                          ) : word;
-                        }}
-                      />
+                      {/* Spans the full height of the screen, so the text
+                          scrolls right off the top and bottom edges. Padding
+                          starts it at the bio's place and lets the last line
+                          rest clear of the footer row. It reaches 8px past
+                          the text's left edge (short of the menu links) so
+                          the reveal blur isn't clipped. Wheel and arrow keys
+                          anywhere in the menu scroll it (useHomeMenu). */}
+                      <div
+                        ref={bioScrollRef}
+                        data-home-menu-scroll={bioLayer ? 'primary' : undefined}
+                        data-lenis-prevent={bioLayer || undefined}
+                        // Browsers make scroll areas Tab stops; this one is
+                        // scrolled by keys from anywhere in the menu instead,
+                        // so it stays out of the menu's focus loop.
+                        tabIndex={bioLayer ? -1 : undefined}
+                        className={bioLayer ? 'no-scrollbar -ml-2 h-svh overflow-x-hidden overflow-y-auto overscroll-contain pl-2' : undefined}
+                        style={bioLayer ? { marginTop: -heroTop, paddingTop: heroTop, paddingBottom: BIO_SCROLL_BOTTOM } : undefined}
+                      >
+                        <MorphingBio
+                          lines={t.bioLines}
+                          expandedLines={expandedBioLines[language]}
+                          expanded={menuOpen}
+                          closing={menuClosing}
+                          revealAll={!menuFromHero}
+                          progress={progress}
+                          renderLine={(line, index) => renderBioLine(line, index, fromT.bioLines[index])}
+                          renderWord={(word) => {
+                            const key: HoverKey | undefined = word.toLowerCase() === 'toronto'
+                              ? 'stockholm' : word.toLowerCase() === 'ocad' ? 'newly' : undefined;
+                            return key ? (
+                              <span onMouseEnter={(event) => beginHover(key, event)} onMouseMove={moveHover} onMouseLeave={endHover}>
+                                {word}
+                              </span>
+                            ) : word;
+                          }}
+                        />
+                        {/* From the hero the new lines start at 0.36s; opened
+                            further down, the bio sweeps in word by word first. */}
+                        {bioLayer && (
+                          <BioMore
+                            paragraphs={moreBioParagraphs[language]}
+                            open={menuOpen && !menuClosing}
+                            openDelay={menuFromHero ? 0.5 : 1.2}
+                            scrollRef={bioScrollRef}
+                            className="mt-[1em] max-w-[10.5em] gap-[0.5em]"
+                          />
+                        )}
+                      </div>
                     </motion.div>
                     {(menuOpen || menuActive) && <div aria-hidden="true" className={`invisible ${bigTextWeight} leading-none text-[40px] lg:text-[52px] xl:text-[64px]`}>
                       {t.bioLines.map((line, index) => <p key={index}>{line}</p>)}
@@ -937,25 +976,41 @@ export default function HomePanel({
                     className="text-reveal-mask-open-right col-span-3 lg:col-span-1"
                     {...revealMaskAnimation(rolesDelay, 0.9, instant, true)}
                   >
-                    {showContent ? (
-                      <motion.div
-                        initial={instant ? false : { y: '40%', opacity: 0 }}
-                        animate={{ y: '0%', opacity: 1 }}
-                        transition={{
-                          duration: 0.9,
-                          delay: rolesDelay,
+                    <motion.div
+                      aria-hidden={rolesHidden}
+                      inert={rolesHidden}
+                      initial={false}
+                      variants={ROLES_MENU_VARIANTS}
+                      animate={rolesHidden ? 'hidden' : 'shown'}
+                      transition={rolesHidden
+                        ? { duration: reducedMotion ? 0 : 0.32, ease: [0.4, 0, 0.2, 1] }
+                        : {
+                          duration: reducedMotion ? 0 : 0.9,
+                          delay: reducedMotion ? 0 : 0.35,
                           ease: [0.4, 0, 0.2, 1],
+                          filter: { ...MENU_BLUR_TRANSITION, duration: reducedMotion ? 0 : 0.9, delay: reducedMotion ? 0 : 0.35 },
                         }}
-                        className="flex flex-wrap gap-x-3 gap-y-1 items-center"
-                      >
-                        <FigmaRole large label={roleLabel(t.campusLeaderAt, fromT.campusLeaderAt)} />
-                        <PrevDesignRole large label={roleLabel(t.prevDesignAt, fromT.prevDesignAt)} separator={t.listSeparator} />
-                      </motion.div>
-                    ) : (
-                      <div className="opacity-0 flex gap-3 items-center">
-                        <p className="font-normal text-[14px] tracking-[-0.28px] leading-[1.2] whitespace-nowrap">Campus Leader at Figma</p>
-                      </div>
-                    )}
+                    >
+                      {showContent ? (
+                        <motion.div
+                          initial={instant ? false : { y: '40%', opacity: 0 }}
+                          animate={{ y: '0%', opacity: 1 }}
+                          transition={{
+                            duration: 0.9,
+                            delay: rolesDelay,
+                            ease: [0.4, 0, 0.2, 1],
+                          }}
+                          className="flex flex-wrap gap-x-3 gap-y-1 items-center"
+                        >
+                          <FigmaRole large label={roleLabel(t.campusLeaderAt, fromT.campusLeaderAt)} />
+                          <PrevDesignRole large label={roleLabel(t.prevDesignAt, fromT.prevDesignAt)} separator={t.listSeparator} />
+                        </motion.div>
+                      ) : (
+                        <div className="opacity-0 flex gap-3 items-center">
+                          <p className="font-normal text-[14px] tracking-[-0.28px] leading-[1.2] whitespace-nowrap">Campus Leader at Figma</p>
+                        </div>
+                      )}
+                    </motion.div>
                   </motion.div>
 
                   {/* Last column: Time and language globe */}

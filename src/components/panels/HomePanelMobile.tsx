@@ -18,14 +18,15 @@ import {
 import { Language, translations } from './translations';
 import HomeProjects from '@/components/projects/HomeProjects';
 import type { ProjectCardData } from '@/components/projects/types';
-import HomeNavigationBackdrop from './HomeNavigationBackdrop';
+import HomeNavigationBackdrop, { BottomBlurBackdrop } from './HomeNavigationBackdrop';
 import { useNavigationNameHandoff, useNavigationToggle } from '@/components/NavigationProvider';
 import { documentTop, useHeroScroll } from './useHeroScroll';
 import MorphingBio, { HERO_BIO_LAYOUT_TRANSITION, heroBioSpaceProgress } from './MorphingBio';
 import HomeMenuLinks, { MENU_BLUR_TRANSITION, MenuRevealText } from './HomeMenuLinks';
 import { HeroBioWordRevealContext } from './HeroBioLine';
 import TextRevealMask from './TextRevealMask';
-import { expandedBioLines } from './bio-copy';
+import { expandedBioLines, moreBioParagraphs } from './bio-copy';
+import BioMore, { useBioScroll } from './BioMore';
 import { useHomeMenu, useMenuHeaderHandoff } from './useHomeMenu';
 import { revealMaskAnimation } from './text-reveal';
 import { scrollInstantly } from '@/lib/smooth-scroll';
@@ -47,6 +48,13 @@ const PROJECTS_RISE_START = 0.05;
 const PROJECTS_RISE_EASE_END = 0.6;
 const BIO_NAME_LEAD = 0.18;
 const BIO_NAME_RETURN_DELAY = 0.3;
+// The hero's padding (p-6) and the gaps either side of the bio (gap-12).
+const HERO_PADDING = 24;
+const BIO_GAP = 48;
+// The bio's distance below the title space
+const BIO_TITLE_CLEARANCE = HERO_PADDING + BIO_GAP;
+// Scrolling the expanded bio this far brings in the navigation's backdrop.
+const BIO_BACKDROP_SCROLL = 40;
 
 type BioReturnPhase = 'idle' | 'hidden' | 'revealing';
 
@@ -113,7 +121,6 @@ export default function HomePanelMobile({
   const [carryProjects, setCarryProjects] = useState(true);
   const [bioExpanded, setBioExpanded] = useState(false);
   const bioId = useId();
-  const rolesId = useId();
   const reducedMotion = useReducedMotion();
   const compactProgress = useMotionValue(0);
   const menuHeadingOffset = useMotionValue(0);
@@ -181,6 +188,70 @@ export default function HomePanelMobile({
   // one curve keeps their combined height, and Projects below, monotonic.
   const titleSpaceHeight = useTransform(() => titleBaseHeight.get() * (1 - bioSpaceProgress.get()) + 24 * bioSpaceProgress.get());
   const expandedBioTopOffset = useTransform(titleBaseHeight, (height) => 24 - height);
+  // From the moment the bio starts expanding until it has fully collapsed,
+  // it's its own scroll area: it fills the hero down to Projects, which
+  // settles just above the time, and its box reaches the top of the screen
+  // so the text scrolls right off that edge.
+  const bioLayoutActive = useSyncExternalStore(
+    (listener) => bioLayoutProgress.on('change', listener),
+    () => bioLayoutProgress.get() > 0.001,
+    () => false,
+  );
+  const bioScrolling = bioExpanded || bioLayoutActive;
+  const bioScrollRef = useRef<HTMLDivElement>(null);
+  useBioScroll(bioScrollRef, bioExpanded, bioScrolling && !bioExpanded);
+  // The WZ, time and globe row steps aside while the bio is open, sliding
+  // off the bottom so Projects can settle there instead.
+  const heroFooterHeight = useMotionValue(0);
+  const heroFooterRef = useRef<HTMLDivElement>(null);
+  const heroFooterMargin = useTransform(() => -heroFooterHeight.get() * bioSpaceProgress.get());
+  // The hero locks to the screen's height so the bio has a definite space to
+  // fill. One already taller than the screen (a short or landscape phone)
+  // starts from its own height and gives up only the space the name and the
+  // footer row free, so nothing gets squeezed as the bio opens.
+  const collapsedHeroHeight = useMotionValue(0);
+  const heroLockHeight = useTransform(() => {
+    const freed = titleBaseHeight.get() - titleSpaceHeight.get() + heroFooterHeight.get() * bioSpaceProgress.get();
+    return `max(var(--hero-viewport-height, 100svh), ${collapsedHeroHeight.get() - freed}px)`;
+  });
+  // flex-grow below 1 hands the bio that share of the hero's free space, so
+  // it opens in step with the title space it takes over.
+  const bioFillGrow = useTransform(bioSpaceProgress, (value) => `${value}`);
+  const bioScrollInset = useTransform(titleSpaceHeight, (height) => height + BIO_TITLE_CLEARANCE);
+  const bioScrollMargin = useTransform(bioScrollInset, (inset) => -inset);
+  // The scroll area also reaches down past Projects to the bottom of the
+  // screen, so the text runs on behind that row and its blur. A matching
+  // padding keeps the reach out of the bio's own height, so Projects still
+  // moves only with the opening. The same space, from the bottom up to a gap
+  // above Projects, is what the blur covers and where the read comes to
+  // rest at its end, clear of the blur.
+  const bioBelowSpace = useMotionValue(0);
+  const bioScrollReach = useTransform(bioBelowSpace, (space) => -space);
+  const projectsBlockRef = useRef<HTMLDivElement>(null);
+  const bioScrollProgress = useMotionValue(0);
+  useEffect(() => {
+    if (!bioScrolling) bioScrollProgress.set(0);
+  }, [bioScrolling, bioScrollProgress]);
+  // When the bio comes back from behind the nav menu its words reveal one
+  // after another; the longer read waits for them, then replays its own
+  // reveal. Any later opening of the bio starts the usual way.
+  const [bioMoreReplay, setBioMoreReplay] = useState({ phase: bioReturnPhase, expanded: bioExpanded, active: false });
+  if (bioMoreReplay.phase !== bioReturnPhase || bioMoreReplay.expanded !== bioExpanded) {
+    setBioMoreReplay({
+      phase: bioReturnPhase,
+      expanded: bioExpanded,
+      active: bioReturnPhase === 'revealing' && (bioMoreReplay.phase === 'hidden' ||
+        bioMoreReplay.active && bioMoreReplay.expanded === bioExpanded),
+    });
+  }
+  // Same word split as MorphingBio, whose return reveal staggers each word
+  // by 0.03s (MobileBioMenuRevealWord).
+  const expandedBioWords = useMemo(() => fullBio[0].match(/[\p{Script=Han}]|[^\s\p{Script=Han}]+/gu)?.length ?? 0, [fullBio]);
+  const bioMoreOpenDelay = bioMoreReplay.active ? expandedBioWords * 0.03 : 0.6;
+  // Text scrolled under the name gets the same backdrop as the projects do.
+  const navigationBackdropProgress = useTransform(() => Math.max(progress.get(), bioScrollProgress.get()));
+  // The longer read leaves with the bio when the page moves on to Projects.
+  const bioMoreOpacity = useTransform(bioExitProgress, [0, 1], [1, 0]);
   // Give the return a long slowdown before its early stop. Match the slope
   // into the remaining lift so Projects still docks with the images.
   const projectsRise = useTransform(
@@ -204,6 +275,10 @@ export default function HomePanelMobile({
   const heroOpacity = useTransform(progress, [0, 0.7], [1, 0]);
   const menuHeroOpacity = useTransform(() => heroOpacity.get() * menuContentOpacity.get());
   const menuBioOpacity = useTransform(() => menuBioReveal.get() === 'hidden' ? 0 : menuContentOpacity.get());
+  // The footer row fades out over the first half of its slide.
+  const heroFooterOpacity = useTransform(() => menuHeroOpacity.get() * (1 - Math.min(1, bioSpaceProgress.get() * 2)));
+  // The blur behind the pinned Projects row comes in as the bio opens.
+  const bottomBlurOpacity = useTransform(() => menuHeroOpacity.get() * bioSpaceProgress.get());
   const heroVisibility = useTransform(progress, (value) => value >= 0.7 ? 'hidden' : 'visible');
   const bioVisibility = useTransform(bioExitProgress, (value) => value >= 1 ? 'hidden' : 'visible');
   const nameColor = useTransform(retainedScrollProgress, (value) => value >= 0.7 ? 'var(--navigation-name-color, var(--navigation-foreground))' : 'var(--foreground)');
@@ -312,6 +387,19 @@ export default function HomePanelMobile({
   const scrollToWork = (e: React.MouseEvent) => {
     e.preventDefault();
     scrollToProjects(true);
+  };
+
+  const toggleBio = () => {
+    // The hero's resting height, before it locks for the expanded bio; the
+    // footer row's height, which it gives up; and the space below the bio
+    // once it's open: the gap, Projects and the hero's padding. A bio still
+    // closing keeps what it measured.
+    if (!bioScrolling) {
+      collapsedHeroHeight.set(heroRef.current?.offsetHeight ?? 0);
+      heroFooterHeight.set(heroFooterRef.current?.offsetHeight ?? 0);
+      bioBelowSpace.set(BIO_GAP + (projectsBlockRef.current?.offsetHeight ?? 0) + HERO_PADDING);
+    }
+    setBioExpanded((value) => !value);
   };
 
   const navigateToProjects = (event: React.MouseEvent<HTMLAnchorElement>) => {
@@ -640,7 +728,7 @@ export default function HomePanelMobile({
       aria-owns={menuOpen ? 'site-navigation-toggle' : undefined}
       className="theme-root bg-background min-h-dvh w-full relative overflow-x-clip"
     >
-      <HomeNavigationBackdrop progress={progress} mobile />
+      <HomeNavigationBackdrop progress={navigationBackdropProgress} mobile />
       {/* Background column guides - 2 column mobile grid (currently hidden) */}
       {SHOW_COLUMN_GUIDES && (
         <div
@@ -664,17 +752,18 @@ export default function HomePanelMobile({
         {/* Fit the content to the visible viewport, with blank clearance below
             Safari's floating controls. Freeze both during scrolling so work
             moves fully off screen on return without shifting the footer. */}
-        <div
+        <motion.div
           ref={heroRef}
           className={`relative flex flex-col ${
             hasShrunk ? 'min-h-svh' : 'h-svh overflow-hidden'
           } shrink-0 items-start p-6 w-full`}
           style={hasShrunk ? {
             minHeight: 'var(--hero-viewport-height, 100svh)',
+            height: bioScrolling ? heroLockHeight : 'auto',
             marginBottom: 'var(--hero-bottom-clearance, 0px)',
           } : undefined}
         >
-          <div className="flex flex-col flex-1 gap-12 items-start w-full">
+          <div className={`flex flex-col flex-1 gap-12 items-start w-full ${bioScrolling ? 'min-h-0' : ''}`}>
             {/* Header Content */}
             <motion.div
               ref={titleSpaceRef}
@@ -817,54 +906,104 @@ export default function HomePanelMobile({
             <AnimatePresence>
               {hasShrunk && (
                 <motion.div
-                  className="flex flex-col flex-1 w-full"
+                  className={`flex flex-col flex-1 w-full ${bioScrolling ? 'min-h-0' : ''}`}
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: reducedMotion ? 0 : 0.3 }}
                 >
-                  <div className="flex flex-col gap-12 w-full">
+                  <div className={`flex flex-col gap-12 w-full ${bioScrolling ? 'flex-1 min-h-0' : ''}`}>
                     {/* Bio */}
                     <motion.div
                       id={bioId}
                       aria-hidden={menuOpen}
                       inert={menuOpen}
-                      style={{ y: headingY, visibility: bioVisibility, opacity: menuBioOpacity }}
-                      className={`${bigTextWeight} leading-none text-[32px] ${bigTextTracking} transition-[font-weight,letter-spacing] duration-700 ease-in-out cursor-default`}
+                      style={{ y: headingY, visibility: bioVisibility, opacity: menuBioOpacity, flexGrow: bioScrolling ? bioFillGrow : 0 }}
+                      className={`${bioScrolling ? 'flex min-h-0 flex-col' : ''} ${bigTextWeight} leading-none text-[32px] ${bigTextTracking} transition-[font-weight,letter-spacing] duration-700 ease-in-out cursor-default`}
                     >
-                      <HeroBioWordRevealContext.Provider value={(children, order) => (
-                        <MobileBioMenuRevealWord order={order} phase={bioReturnPhase} reducedMotion={!!reducedMotion}>
-                          {children}
-                        </MobileBioMenuRevealWord>
-                      )}>
-                        <MorphingBio
-                          lines={t.bioLines}
-                          expandedLines={fullBio}
-                          expanded={bioExpanded}
-                          freezeExit={false}
-                          animateHeight
-                          layoutProgress={bioLayoutProgress}
-                          expandedParentOffset={expandedBioTopOffset}
-                          progress={bioExitProgress}
-                          renderLine={(line, index) => langSwitched ? (
-                            <ScrambleText
-                              from={fromT.bioLines[index]}
-                              charDelay={switchCharDelay}
-                              className="whitespace-nowrap"
+                      {/* The box always reaches up to the top of the screen
+                          (its padding keeps the text in place); expanded, it
+                          also reaches down to the bottom and across the full
+                          width, and scrolls, with Projects and the time
+                          sitting over it. The longer read hangs below the
+                          morphing bio, outside its flow, so the bio's own
+                          height still drives the opening. */}
+                      <motion.div
+                        ref={bioScrollRef}
+                        data-lenis-prevent={bioScrolling || undefined}
+                        onScroll={(event) => bioScrollProgress.set(Math.min(1, event.currentTarget.scrollTop / BIO_BACKDROP_SCROLL))}
+                        className={bioScrolling ? 'no-scrollbar -mx-6 min-h-0 flex-1 overflow-y-auto overscroll-contain px-6' : undefined}
+                        style={{
+                          marginTop: bioScrollMargin,
+                          paddingTop: bioScrollInset,
+                          marginBottom: bioScrolling ? bioScrollReach : 0,
+                          paddingBottom: bioScrolling ? bioBelowSpace : 0,
+                        }}
+                      >
+                        <div className="relative">
+                          <HeroBioWordRevealContext.Provider value={(children, order) => (
+                            <MobileBioMenuRevealWord order={order} phase={bioReturnPhase} reducedMotion={!!reducedMotion}>
+                              {children}
+                            </MobileBioMenuRevealWord>
+                          )}>
+                            <MorphingBio
+                              lines={t.bioLines}
+                              expandedLines={fullBio}
+                              expanded={bioExpanded}
+                              freezeExit={false}
+                              animateHeight
+                              layoutProgress={bioLayoutProgress}
+                              expandedParentOffset={expandedBioTopOffset}
+                              progress={bioExitProgress}
+                              renderLine={(line, index) => langSwitched ? (
+                                <ScrambleText
+                                  from={fromT.bioLines[index]}
+                                  charDelay={switchCharDelay}
+                                  className="whitespace-nowrap"
+                                >
+                                  {line}
+                                </ScrambleText>
+                              ) : showContent ? (
+                                <AnimatedText baseDelay={bioIntroDelays[index]} staggerDelay={0.03}>
+                                  {line}
+                                </AnimatedText>
+                              ) : (
+                                <span className="opacity-0">{line}</span>
+                              )}
+                            />
+                          </HeroBioWordRevealContext.Provider>
+                          {bioScrolling && (
+                            <motion.div
+                              className="absolute inset-x-0 top-full"
+                              style={{ opacity: bioMoreOpacity, paddingBottom: bioBelowSpace }}
                             >
-                              {line}
-                            </ScrambleText>
-                          ) : showContent ? (
-                            <AnimatedText baseDelay={bioIntroDelays[index]} staggerDelay={0.03}>
-                              {line}
-                            </AnimatedText>
-                          ) : (
-                            <span className="opacity-0">{line}</span>
+                              <BioMore
+                                paragraphs={moreBioParagraphs[language]}
+                                open={bioExpanded && bioReturnPhase !== 'hidden'}
+                                openDelay={bioMoreOpenDelay}
+                                scrollRef={bioScrollRef}
+                                className="gap-[0.5em] pt-[1em]"
+                              >
+                                {/* The roles close the longer read */}
+                                <div className="flex flex-col items-start gap-1.5 pt-[0.5em]">
+                                  <FigmaRole label={langSwitched ? (
+                                    <ScrambleText from={fromT.campusLeaderAt} charDelay={switchCharDelay}>
+                                      {t.campusLeaderAt}
+                                    </ScrambleText>
+                                  ) : t.campusLeaderAt} />
+                                  <PrevDesignRole separator={t.listSeparator} label={langSwitched ? (
+                                    <ScrambleText from={fromT.prevDesignAt} charDelay={switchCharDelay}>
+                                      {t.prevDesignAt}
+                                    </ScrambleText>
+                                  ) : t.prevDesignAt} />
+                                </div>
+                              </BioMore>
+                            </motion.div>
                           )}
-                        />
-                      </HeroBioWordRevealContext.Provider>
+                        </div>
+                      </motion.div>
                     </motion.div>
 
-                    <div className="w-full">
+                    <div ref={projectsBlockRef} className="w-full">
                       {/* Work + Icon */}
                       <motion.div
                         className="relative z-30 flex gap-9 items-center justify-between w-full"
@@ -954,9 +1093,9 @@ export default function HomePanelMobile({
                             >
                               <button
                                 type="button"
-                                onClick={() => setBioExpanded((value) => !value)}
+                                onClick={toggleBio}
                                 aria-expanded={bioExpanded}
-                                aria-controls={`${bioId} ${rolesId}`}
+                                aria-controls={bioId}
                                 aria-label={bioExpanded ? 'Collapse biography' : 'Expand biography'}
                                 className="block h-full w-full cursor-pointer"
                               >
@@ -984,44 +1123,19 @@ export default function HomePanelMobile({
                           </div>
                         )}
                       </motion.div>
-
-                      <motion.div
-                        id={rolesId}
-                        aria-hidden={!bioExpanded || menuOpen}
-                        inert={!bioExpanded || menuOpen}
-                        className="overflow-hidden w-full"
-                        style={{ y: headingY, opacity: menuHeroOpacity, visibility: heroVisibility }}
-                        initial={false}
-                        animate={{ height: bioExpanded ? 'auto' : 0, marginTop: bioExpanded ? 48 : 0 }}
-                        transition={{ duration: reducedMotion ? 0 : 0.45, ease: [0.4, 0, 0.2, 1] }}
-                      >
-                        <motion.div
-                          className="flex flex-col items-start gap-1.5"
-                          initial={false}
-                          animate={{ opacity: bioExpanded ? 1 : 0 }}
-                          transition={{ duration: reducedMotion ? 0 : 0.3 }}
-                        >
-                          <FigmaRole label={langSwitched ? (
-                            <ScrambleText from={fromT.campusLeaderAt} charDelay={switchCharDelay}>
-                              {t.campusLeaderAt}
-                            </ScrambleText>
-                          ) : t.campusLeaderAt} />
-                          <PrevDesignRole separator={t.listSeparator} label={langSwitched ? (
-                            <ScrambleText from={fromT.prevDesignAt} charDelay={switchCharDelay}>
-                              {t.prevDesignAt}
-                            </ScrambleText>
-                          ) : t.prevDesignAt} />
-                        </motion.div>
-                      </motion.div>
                     </div>
                   </div>
 
-                  {/* Initials and time - aligned along the bottom of the hero */}
+                  {/* Initials and time - aligned along the bottom of the hero.
+                      While the bio is open the row slides off the bottom
+                      (its negative margin hands its space to the bio) and
+                      fades, so Projects can take its place. */}
                   <motion.div
+                    ref={heroFooterRef}
                     className="flex items-end justify-between gap-5 mt-auto pt-12 w-full"
-                    aria-hidden={menuOpen}
-                    inert={menuOpen}
-                    style={{ opacity: menuHeroOpacity, visibility: heroVisibility }}
+                    aria-hidden={menuOpen || bioExpanded}
+                    inert={menuOpen || bioExpanded}
+                    style={{ opacity: heroFooterOpacity, visibility: heroVisibility, marginBottom: bioScrolling ? heroFooterMargin : 0 }}
                   >
                     <div className="w-[27px] h-[17px] shrink-0">
                       <WZLogo className="w-full h-full" draw show={showContent} instant={instant} delay={initialsDelay} />
@@ -1069,7 +1183,12 @@ export default function HomePanelMobile({
               )}
             </AnimatePresence>
           </div>
-        </div>
+          {/* Separates the pinned Projects row (above it) from the bio text
+              scrolling behind it, the navigation's blur turned upside down. */}
+          {bioScrolling && (
+            <BottomBlurBackdrop opacity={bottomBlurOpacity} height={bioBelowSpace} className="z-20" />
+          )}
+        </motion.div>
 
         {/* Work remains visible throughout the snap; the hero's clearance
             carries it fully below the screen before the return settles. */}

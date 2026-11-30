@@ -32,7 +32,7 @@ const BIO_BLUR_EASE = [0.25, 0.1, 0.25, 1] as const;
 
 // Animate the named CSS filter in both bios so Motion uses the browser's
 // native filter animation. The hero keeps its own row delays and movement.
-function bioBlurTransition(revealing: boolean, reducedMotion: boolean | null, delay: number, enabled = true) {
+export function bioBlurTransition(revealing: boolean, reducedMotion: boolean | null, delay: number, enabled = true) {
   return {
     duration: !enabled || reducedMotion ? 0 : revealing ? 1.08 : 0.38,
     delay: !enabled || reducedMotion ? 0 : delay,
