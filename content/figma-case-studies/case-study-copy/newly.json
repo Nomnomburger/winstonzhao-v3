@@ -201,6 +201,11 @@
             "poster": "sidebar-collapse-poster",
             "caption": "Collapsing the sidebar gives the chat and the preview panel more room."
           },
+          {
+            "video": "preview-collapse",
+            "poster": "preview-collapse-poster",
+            "caption": "Closing the preview panel lets the chat fill the window, and a button in the same spot opens it again."
+          },
           "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code.",
           "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar.",
           {
@@ -434,7 +439,7 @@
           {
             "video": "sim-hover-clip",
             "poster": "sim-hover-clip-poster",
-            "caption": "The controls coming out on hover, in the preview panel."
+            "caption": "The controls on hover, then the switcher: your Android simulator, then Agent and Media, each opening while the others fold away."
           },
           "The panel works in landscape too.",
           {
@@ -874,6 +879,21 @@
       ],
       "note": "The first frame of the clip."
     },
+    "preview-collapse": {
+      "path": "assets/newly-cs3-preview-collapse.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "284:28193"
+      ],
+      "note": "Open window 336:8149 to the chat filling the window, as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and back. Closed with the preview column’s SidebarSimple (336:8308) and reopened with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. The motion itself isn’t in the file and mirrors the sidebar collapse. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "preview-collapse-poster": {
+      "path": "assets/newly-cs3-preview-collapse-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
+    },
     "mode-switch": {
       "path": "assets/newly-cs3-mode-switch.mp4",
       "sourceNodeIds": [
@@ -959,9 +979,11 @@
       "path": "assets/newly-cs3-sim-hover.mp4",
       "sourceNodeIds": [
         "336:8149",
-        "336:7832"
+        "336:7832",
+        "336:8310",
+        "284:11584"
       ],
-      "note": "Resting 336:8149 to hover 336:7832 and back. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills (nothing outside the panel changes between the two frames). Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected switcher is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310, with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
     },
     "sim-hover-clip-poster": {
       "path": "assets/newly-cs3-sim-hover-poster.jpg",
