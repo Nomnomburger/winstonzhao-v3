@@ -572,7 +572,7 @@
               "localAssetKey": "preview-collapse-poster"
             },
             "autoplay": true,
-            "caption": "Closing the preview panel lets the chat fill the window, and a button in the same spot opens it again.",
+            "caption": "Closing the preview panel gives the chat the rest of the window, and a button in the same spot opens it again.",
             "size": "full"
           },
           {
@@ -2724,7 +2724,7 @@
         "336:8149",
         "284:28193"
       ],
-      "note": "Open window 336:8149 to the chat filling the window, as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and back. Closed with the preview column’s SidebarSimple (336:8308) and reopened with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. The motion itself isn’t in the file and mirrors the sidebar collapse. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "Open window 336:8149 to the chat taking the preview panel’s space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and back. The start-screen content stays as in 336:8149. Closed with the preview column’s SidebarSimple (336:8308) and reopened with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. The motion itself isn’t in the file and mirrors the sidebar collapse. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
     },
     "preview-collapse-poster": {
       "path": "assets/newly-cs3-preview-collapse-poster.jpg",
@@ -2822,7 +2822,7 @@
         "336:8310",
         "284:11584"
       ],
-      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected switcher is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310, with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
     },
     "sim-hover-clip-poster": {
       "path": "assets/newly-cs3-sim-hover-poster.jpg",
