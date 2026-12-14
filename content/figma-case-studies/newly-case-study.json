@@ -172,49 +172,54 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-0-s",
                 "marks": [],
-                "text": "Some of Newly started as quick sketches: the board for the new desktop app, the deploy flow, the simulator selector and a few ways to get around the workspace."
+                "text": "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one."
               }
             ]
           },
           {
             "_type": "mediaGallery",
             "_key": "newly-s-1-b-1",
-            "caption": "A start screen, a board of new ideas, and sessions next to a chat and a preview, then the chat open or folded beside a rail.",
+            "caption": "Early sketches: a board of new ideas, and a chat with a phone preview beside it.",
             "images": [
               {
                 "_type": "image",
                 "_key": "newly-s-1-b-1-0",
                 "localAssetKey": "sketch-board",
-                "alt": "Sketches titled Newly Desktop 1: a start screen asking What would you like to do? with a prompt box and stats about the app, a New Ideas board of idea cards, and a layout with sessions, a chat with a Deploy button and a phone preview",
-                "label": "Desktop app"
+                "alt": "Sketch of a New Ideas board with four idea cards, one with a button to chat about the idea and one with View more",
+                "label": "Board"
               },
               {
                 "_type": "image",
                 "_key": "newly-s-1-b-1-1",
-                "localAssetKey": "sketch-nav",
-                "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder",
-                "label": "Getting around"
+                "localAssetKey": "sketch-chat",
+                "alt": "Sketch of a chat with a few messages and a prompt bar at the bottom, next to a tall phone preview",
+                "label": "Chat"
               }
             ]
           },
           {
-            "_type": "mediaGallery",
+            "_type": "stickyBoard",
             "_key": "newly-s-1-b-2",
-            "caption": "Deploy in six steps, starting with asking the agent, and the simulator selector as a scroll wheel.",
-            "images": [
+            "label": "Ways to work with the agent",
+            "notes": [
               {
-                "_type": "image",
-                "_key": "newly-s-1-b-2-0",
-                "localAssetKey": "sketch-deploy",
-                "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps from asking the agent to deploy to TestFlight and a new version",
-                "label": "Deploy flow"
+                "_type": "stickyNote",
+                "_key": "newly-s-1-b-2-n0",
+                "text": "A board where the agent proposes features you approve, build and deploy",
+                "color": "yellow"
               },
               {
-                "_type": "image",
-                "_key": "newly-s-1-b-2-1",
-                "localAssetKey": "sketch-sim",
-                "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
-                "label": "Simulator selector"
+                "_type": "stickyNote",
+                "_key": "newly-s-1-b-2-n1",
+                "text": "A prompt bar above the board",
+                "color": "blue"
+              },
+              {
+                "_type": "stickyNote",
+                "_key": "newly-s-1-b-2-n2",
+                "text": "Chat-first: just chat with the agent",
+                "color": "yellow",
+                "highlight": "Chosen"
               }
             ]
           },
@@ -228,35 +233,17 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-3-s",
                 "marks": [],
-                "text": "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one."
+                "text": "My first direction treated your app like a roadmap. The agent proposed features as cards and explained its reasoning. You approved, built and deployed each one from a board."
               }
             ]
           },
           {
-            "_type": "stickyBoard",
+            "_type": "mediaImage",
             "_key": "newly-s-1-b-4",
-            "label": "Ways to work with the agent",
-            "notes": [
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-4-n0",
-                "text": "A board where the agent proposes features you approve, build and deploy",
-                "color": "yellow"
-              },
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-4-n1",
-                "text": "A prompt bar above the board",
-                "color": "blue"
-              },
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-4-n2",
-                "text": "Chat-first: just chat with the agent",
-                "color": "yellow",
-                "highlight": "Chosen"
-              }
-            ]
+            "localAssetKey": "board-demo",
+            "alt": "Early Newly workspace with a board of proposed features, the agent’s reasoning panel for one feature, and a live iPhone preview",
+            "caption": "The board, with the agent’s reasoning open.",
+            "size": "full"
           },
           {
             "_type": "block",
@@ -268,16 +255,16 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-5-s",
                 "marks": [],
-                "text": "My first direction treated your app like a roadmap. The agent proposed features as cards and explained its reasoning. You approved, built and deployed each one from a board."
+                "text": "The board also made branching easy. Each feature card had a branch button, so you could split off a new idea with its own prompt. It worked a lot like a git worktree, but in a form non-technical people could understand more easily. Once a branch was accepted, it merged back into the card it came from."
               }
             ]
           },
           {
             "_type": "mediaImage",
             "_key": "newly-s-1-b-6",
-            "localAssetKey": "board-demo",
-            "alt": "Early Newly workspace with a board of proposed features, the agent’s reasoning panel for one feature, and a live iPhone preview",
-            "caption": "The board, with the agent’s reasoning open.",
+            "localAssetKey": "board-branching",
+            "alt": "The Newly board with feature cards joined by lines: Dedicated Profile Tab is complete and ready to merge, and a New Idea card with its own prompt branches off Liquid Glass Styling",
+            "caption": "A new idea branching off a card, next to one that’s ready to merge.",
             "size": "full"
           },
           {
@@ -290,53 +277,31 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-7-s",
                 "marks": [],
-                "text": "The board also made branching easy. Each feature card had a branch button, so you could split off a new idea with its own prompt. It worked a lot like a git worktree, but in a form non-technical people could understand more easily. Once a branch was accepted, it merged back into the card it came from."
-              }
-            ]
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-1-b-8",
-            "localAssetKey": "board-branching",
-            "alt": "The Newly board with feature cards joined by lines: Dedicated Profile Tab is complete and ready to merge, and a New Idea card with its own prompt branches off Liquid Glass Styling",
-            "caption": "A new idea branching off a card, next to one that’s ready to merge.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-9",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-s",
-                "marks": [],
                 "text": "Another version put a prompt bar above the board."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-1-b-10",
+            "_key": "newly-s-1-b-8",
             "caption": "Board, then board with a prompt bar, then the chat-first direction that shipped.",
             "arrows": true,
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-1-b-10-0",
+                "_key": "newly-s-1-b-8-0",
                 "localAssetKey": "board-flat",
                 "alt": "Newly home as a three-column board of proposed features"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-1-b-10-1",
+                "_key": "newly-s-1-b-8-1",
                 "localAssetKey": "board-hybrid",
                 "alt": "Newly home with a Welcome Back prompt bar above the feature board"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-1-b-10-2",
+                "_key": "newly-s-1-b-8-2",
                 "localAssetKey": "chat-first",
                 "alt": "The chat-first Newly workspace with sessions, conversation and a running iPhone simulator"
               }
@@ -344,13 +309,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-1-b-11",
+            "_key": "newly-s-1-b-9",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-11-s",
+                "_key": "newly-s-1-b-9-s",
                 "marks": [],
                 "text": "Why we went with chat"
               }
@@ -358,13 +323,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-1-b-12-0",
+            "_key": "newly-s-1-b-10-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-0-s",
+                "_key": "newly-s-1-b-10-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -372,7 +337,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-0-s1",
+                "_key": "newly-s-1-b-10-0-s1",
                 "marks": [],
                 "text": " They were more used to just chatting with an agent."
               }
@@ -382,13 +347,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-1-b-12-1",
+            "_key": "newly-s-1-b-10-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-1-s",
+                "_key": "newly-s-1-b-10-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -396,7 +361,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-1-s1",
+                "_key": "newly-s-1-b-10-1-s1",
                 "marks": [],
                 "text": " in the time we had."
               }
@@ -406,13 +371,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-1-b-12-2",
+            "_key": "newly-s-1-b-10-2",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-2-s",
+                "_key": "newly-s-1-b-10-2-s",
                 "marks": [
                   "strong"
                 ],
@@ -420,13 +385,41 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-1-b-12-2-s1",
+                "_key": "newly-s-1-b-10-2-s1",
                 "marks": [],
                 "text": " and I designed the workspace around it."
               }
             ],
             "listItem": "bullet",
             "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-1-b-11",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-1-b-11-s",
+                "marks": [],
+                "text": "I still think the board is a good picture of an agentic future, and it stays in the design files in case we come back to it."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-1-b-12",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-1-b-12-s",
+                "marks": [],
+                "text": "Marketing, too"
+              }
+            ]
           },
           {
             "_type": "block",
@@ -438,54 +431,26 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-13-s",
                 "marks": [],
-                "text": "I still think the board is a good picture of an agentic future, and it stays in the design files in case we come back to it."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-14",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-14-s",
-                "marks": [],
-                "text": "Marketing, too"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-15",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-15-s",
-                "marks": [],
                 "text": "The agent was also meant to make marketing content for your app, like graphics and videos. I explored that on the board first, where media lived in a Marketing column and opened on the right with Publish and Download. The direction we went with is the chat: the agent shares the media in the conversation, and a switcher at the bottom of the preview panel flips between App and Images."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-1-b-16",
+            "_key": "newly-s-1-b-14",
             "caption": "Marketing content on the board, then in the chat, with a media switcher in the preview panel.",
             "arrows": true,
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-1-b-16-0",
+                "_key": "newly-s-1-b-14-0",
                 "localAssetKey": "marketing-board",
                 "alt": "The Newly board with a Marketing column of IG Slideshow and Video cards, and an IG Slideshow panel on the right with Publish, Download, four images and the agent’s reasoning",
                 "label": "Board"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-1-b-16-1",
+                "_key": "newly-s-1-b-14-1",
                 "localAssetKey": "marketing-chat",
                 "alt": "The Newly chat with the agent sharing an Instagram carousel, and the preview panel showing one of its images above an App and Images switcher",
                 "label": "Chat"
@@ -515,16 +480,21 @@
             ]
           },
           {
-            "_type": "block",
+            "_type": "mediaGallery",
             "_key": "newly-s-2-b-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
+            "caption": "Early sketches of getting around: sessions next to the chat and a phone preview, the chat open or folded beside a rail, and tabs under a project switcher.",
+            "images": [
               {
-                "_type": "span",
-                "_key": "newly-s-2-b-1-s",
-                "marks": [],
-                "text": "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code."
+                "_type": "image",
+                "_key": "newly-s-2-b-1-0",
+                "localAssetKey": "sketch-sessions",
+                "alt": "Sketch of a workspace with a rail of icons, a Sessions list, a chat titled Chat Title with a Deploy button, and a phone preview"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-1-1",
+                "localAssetKey": "sketch-nav",
+                "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder"
               }
             ]
           },
@@ -538,7 +508,7 @@
                 "_type": "span",
                 "_key": "newly-s-2-b-2-s",
                 "marks": [],
-                "text": "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code."
+                "text": "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code."
               }
             ]
           },
@@ -552,25 +522,39 @@
                 "_type": "span",
                 "_key": "newly-s-2-b-3-s",
                 "marks": [],
+                "text": "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-4",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-4-s",
+                "marks": [],
                 "text": "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-2-b-4",
+            "_key": "newly-s-2-b-5",
             "caption": "Two collapsible panes, then one sidebar.",
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-2-b-4-0",
+                "_key": "newly-s-2-b-5-0",
                 "localAssetKey": "sidebar-before",
                 "alt": "Earlier Newly layout with an app navigation pane (Create, Deploy, Analytics, Settings) next to a separate Sessions pane",
                 "label": "Before"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-2-b-4-1",
+                "_key": "newly-s-2-b-5-1",
                 "localAssetKey": "sidebar-after",
                 "alt": "Final Newly layout with one sidebar: New Session, Search, Deploy and Configure above pinned sessions and the session list, next to the chat and app preview",
                 "label": "After"
@@ -579,7 +563,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-2-b-5",
+            "_key": "newly-s-2-b-6",
             "file": {
               "_type": "file",
               "localAssetKey": "panes"
@@ -719,56 +703,50 @@
                 "_type": "span",
                 "_key": "newly-s-4-b-0-s",
                 "marks": [],
-                "text": "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off. It didn’t always live in the main window, though."
+                "text": "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off."
               }
             ]
           },
           {
-            "_type": "block",
+            "_type": "mediaImage",
             "_key": "newly-s-4-b-1",
+            "localAssetKey": "sketch-start",
+            "alt": "Sketch of a start screen asking What would you like to do?, with a prompt box, three small boxes under it and a panel of stats about the app",
+            "caption": "An early sketch: a prompt box under “What would you like to do?”, with stats about the app below.",
+            "size": "content"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-4-b-2",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-1-s",
+                "_key": "newly-s-4-b-2-s",
                 "marks": [],
-                "text": "Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other."
+                "text": "It didn’t always live in the main window, though. Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-4-b-2",
+            "_key": "newly-s-4-b-3",
             "caption": "An earlier startup window, and the same window opening again over an open project.",
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-4-b-2-0",
+                "_key": "newly-s-4-b-3-0",
                 "localAssetKey": "startwin-alone",
                 "alt": "An early Newly startup window, Welcome to Newly, with a list of projects on the left and Create New Project and Open Existing Project on the right, floating on a blue wallpaper",
                 "label": "On its own"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-4-b-2-1",
+                "_key": "newly-s-4-b-3-1",
                 "localAssetKey": "startwin-over",
                 "alt": "The same startup window opened again on top of the Newly workspace with a project already open",
                 "label": "Over a project"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-3",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-3-s",
-                "marks": [],
-                "text": "We decided against it. We wanted everything in one window, and it was a bit confusing when the startup window opened again over a project that was already open."
               }
             ]
           },
@@ -782,19 +760,33 @@
                 "_type": "span",
                 "_key": "newly-s-4-b-4-s",
                 "marks": [],
+                "text": "We decided against it. We wanted everything in one window, and it was a bit confusing when the startup window opened again over a project that was already open."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-4-b-5",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-4-b-5-s",
+                "marks": [],
                 "text": "In the final design, the start screen lives in the main window, and onboarding ends there. It works with or without a project open, and the biggest difference between the two is the sidebar:"
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-4-b-5-0",
+            "_key": "newly-s-4-b-6-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-5-0-s",
+                "_key": "newly-s-4-b-6-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -802,7 +794,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-5-0-s1",
+                "_key": "newly-s-4-b-6-0-s1",
                 "marks": [],
                 "text": " Home, Open Existing Project and Docs, then Projects (All Projects, Created by me, Shared with me) and Recents."
               }
@@ -812,13 +804,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-4-b-5-1",
+            "_key": "newly-s-4-b-6-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-5-1-s",
+                "_key": "newly-s-4-b-6-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -826,27 +818,13 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-5-1-s1",
+                "_key": "newly-s-4-b-6-1-s1",
                 "marks": [],
                 "text": " the project, New Session, Search, Deploy and Configure, then pinned sessions and the session list."
               }
             ],
             "listItem": "bullet",
             "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-6",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-6-s",
-                "marks": [],
-                "text": "A project organizer that opens from the sidebar is planned for the future."
-              }
-            ]
           },
           {
             "_type": "block",
@@ -858,7 +836,7 @@
                 "_type": "span",
                 "_key": "newly-s-4-b-7-s",
                 "marks": [],
-                "text": "The prompt bar is taller here than mid-chat, to draw your attention and make starting a chat feel balanced and important."
+                "text": "A project organizer that opens from the sidebar is planned for the future."
               }
             ]
           },
@@ -872,25 +850,39 @@
                 "_type": "span",
                 "_key": "newly-s-4-b-8-s",
                 "marks": [],
+                "text": "The prompt bar is taller here than mid-chat, to draw your attention and make starting a chat feel balanced and important."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-4-b-9",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-4-b-9-s",
+                "marks": [],
                 "text": "Below it there’s room for a stack of cards: a way back into a recent project, or an action worth promoting, like getting the mobile app."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-4-b-9",
+            "_key": "newly-s-4-b-10",
             "caption": "Two cards from the stack: “Pick up where you left off” outside a project, “Try the Newly Mobile App” inside one.",
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-4-b-9-0",
+                "_key": "newly-s-4-b-10-0",
                 "localAssetKey": "start-home",
                 "alt": "Newly with no project open: a sidebar with Home, Open Existing Project, Docs, projects and recents, a tall prompt bar under Let’s make something new, and a Summer Project card to pick up where you left off",
                 "label": "No project"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-4-b-9-1",
+                "_key": "newly-s-4-b-10-1",
                 "localAssetKey": "start-project",
                 "alt": "Newly inside the Travel App project: a sidebar with New Session, Search, Deploy, Configure, pinned sessions and sessions, a tall prompt bar under Hey Winston! Ready to build?, and a card to try the Newly mobile app",
                 "label": "In a project"
@@ -899,13 +891,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-4-b-10",
+            "_key": "newly-s-4-b-11",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-4-b-10-s",
+                "_key": "newly-s-4-b-11-s",
                 "marks": [],
                 "text": "Where a session runs is a choice you only make here, because a session can’t switch between remote and local once it starts. Only the model can change, and people rarely change it. So in a new session, location and model sit under the bar where you can’t miss them. Mid-chat, the model moves into the + menu, out of the way, especially for non-technical people."
               }
@@ -1583,14 +1575,22 @@
             ]
           },
           {
-            "_type": "block",
+            "_type": "mediaImage",
             "_key": "newly-s-7-b-1",
+            "localAssetKey": "sketch-sim",
+            "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
+            "caption": "Early sketches of the simulator picker: a list of iPhones, and a scroll wheel for the device and iOS version.",
+            "size": "content"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-2",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-1-s",
+                "_key": "newly-s-7-b-2-s",
                 "marks": [],
                 "text": "Both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
               }
@@ -1598,7 +1598,7 @@
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-7-b-2",
+            "_key": "newly-s-7-b-3",
             "localAssetKey": "sim-switcher",
             "alt": "The switcher under the Newly simulator: iOS, Android and web tabs open on the left, with Agent and Media collapsed next to them",
             "caption": "Your simulators open, with Agent and Media folded away.",
@@ -1606,13 +1606,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-3",
+            "_key": "newly-s-7-b-4",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-3-s",
+                "_key": "newly-s-7-b-4-s",
                 "marks": [],
                 "text": "Controls when you need them"
               }
@@ -1620,13 +1620,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-4",
+            "_key": "newly-s-7-b-5",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-4-s",
+                "_key": "newly-s-7-b-5-s",
                 "marks": [],
                 "text": "The simulator also comes with a lot of controls, but you don’t always need them. So they’re hidden. Two small dots on the side of the phone hint that there’s something there to hover."
               }
@@ -1634,20 +1634,20 @@
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-7-b-5",
+            "_key": "newly-s-7-b-6",
             "caption": "Two dots at rest. On hover, the backplate expands with the controls.",
             "arrows": true,
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-7-b-5-0",
+                "_key": "newly-s-7-b-6-0",
                 "localAssetKey": "sim-resting",
                 "alt": "The Newly preview panel with an iPhone simulator and two small dots beside the phone",
                 "label": "Resting"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-7-b-5-1",
+                "_key": "newly-s-7-b-6-1",
                 "localAssetKey": "sim-hover",
                 "alt": "The same preview panel on hover: a backplate behind the phone has expanded, with a rail of controls on its right",
                 "label": "On hover"
@@ -1656,13 +1656,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-6",
+            "_key": "newly-s-7-b-7",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-6-s",
+                "_key": "newly-s-7-b-7-s",
                 "marks": [],
                 "text": "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it."
               }
@@ -1670,7 +1670,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-7-b-7",
+            "_key": "newly-s-7-b-8",
             "file": {
               "_type": "file",
               "localAssetKey": "sim-hover-clip"
@@ -1685,13 +1685,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-8",
+            "_key": "newly-s-7-b-9",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-8-s",
+                "_key": "newly-s-7-b-9-s",
                 "marks": [],
                 "text": "The panel works in landscape too."
               }
@@ -1699,7 +1699,7 @@
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-7-b-9",
+            "_key": "newly-s-7-b-10",
             "localAssetKey": "sim-landscape",
             "alt": "The Newly workspace with a landscape iPhone simulator in the preview panel, its backplate expanded and the control rail on the right",
             "caption": "In landscape, the rail stays on the right.",
@@ -1707,13 +1707,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-10",
+            "_key": "newly-s-7-b-11",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-10-s",
+                "_key": "newly-s-7-b-11-s",
                 "marks": [],
                 "text": "A clearer picker"
               }
@@ -1721,13 +1721,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-11",
+            "_key": "newly-s-7-b-12",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-11-s",
+                "_key": "newly-s-7-b-12-s",
                 "marks": [],
                 "text": "The simulator picker went through eight versions. Tester feedback and my own critique pointed to two problems:"
               }
@@ -1735,13 +1735,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-12-0",
+            "_key": "newly-s-7-b-13-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-12-0-s",
+                "_key": "newly-s-7-b-13-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -1749,7 +1749,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-12-0-s1",
+                "_key": "newly-s-7-b-13-0-s1",
                 "marks": [],
                 "text": " Cloud and Local got their own column, and the columns got labels: Type, Device, Version."
               }
@@ -1759,13 +1759,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-12-1",
+            "_key": "newly-s-7-b-13-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-12-1-s",
+                "_key": "newly-s-7-b-13-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -1773,7 +1773,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-12-1-s1",
+                "_key": "newly-s-7-b-13-1-s1",
                 "marks": [],
                 "text": " it re-runs the app, so Apply became Apply & Run."
               }
@@ -1783,7 +1783,7 @@
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-7-b-13",
+            "_key": "newly-s-7-b-14",
             "localAssetKey": "picker-versions",
             "alt": "Four versions of the iOS simulator picker, from a footer Cloud/Local toggle and an Apply button to labelled Type, Device and Version columns with Apply & Run",
             "caption": "Four of the eight versions.",
@@ -1791,7 +1791,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-7-b-14",
+            "_key": "newly-s-7-b-15",
             "file": {
               "_type": "file",
               "localAssetKey": "device-picker"
@@ -2162,14 +2162,22 @@
             ]
           },
           {
+            "_type": "mediaImage",
+            "_key": "newly-s-10-b-1",
+            "localAssetKey": "sketch-deploy",
+            "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps from asking the agent to deploy to TestFlight and a new version",
+            "caption": "An early deploy sketch: a Deploy page with version history, and an app deploy in six steps, starting with asking the agent.",
+            "size": "content"
+          },
+          {
             "_type": "block",
-            "_key": "newly-s-10-b-1-0",
+            "_key": "newly-s-10-b-2-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-1-0-s",
+                "_key": "newly-s-10-b-2-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -2177,7 +2185,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-1-0-s1",
+                "_key": "newly-s-10-b-2-0-s1",
                 "marks": [],
                 "text": " groups destinations by platform. The App Store card shows a short checklist and the details already filled in."
               }
@@ -2187,13 +2195,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-1-1",
+            "_key": "newly-s-10-b-2-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-1-1-s",
+                "_key": "newly-s-10-b-2-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -2201,7 +2209,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-1-1-s1",
+                "_key": "newly-s-10-b-2-1-s1",
                 "marks": [],
                 "text": " opens with a “Pick up where you left off” card to reopen your last project."
               }
@@ -2211,24 +2219,24 @@
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-10-b-2",
+            "_key": "newly-s-10-b-3",
             "caption": "The Deploy hub, the App Store release card and the web welcome screen.",
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-10-b-2-0",
+                "_key": "newly-s-10-b-3-0",
                 "localAssetKey": "deploy-hub",
                 "alt": "The Newly Deploy hub with iOS, Android and Web destinations"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-10-b-2-1",
+                "_key": "newly-s-10-b-3-1",
                 "localAssetKey": "deploy-release",
                 "alt": "The App Store release card with a checklist and an Automatically Completed list"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-10-b-2-2",
+                "_key": "newly-s-10-b-3-2",
                 "localAssetKey": "web-welcome",
                 "alt": "Newly on the web: the welcome screen with a filled prompt and a Pick up where you left off card"
               }
@@ -2654,7 +2662,22 @@
     "sketch-board": {
       "path": "assets/newly-cs3-sketch-board.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The desktop app sketches (start screen, New Ideas board, sessions layout), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+      "note": "The New Ideas board sketch, cropped from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, leaving out the plant and cup doodles, and padded with white to the chat sketch’s proportions so the pair lines up."
+    },
+    "sketch-chat": {
+      "path": "assets/newly-cs3-sketch-chat.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The chat-and-preview sketch from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own."
+    },
+    "sketch-start": {
+      "path": "assets/newly-cs3-sketch-start.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The start screen sketch (What would you like to do?) from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own without the page title."
+    },
+    "sketch-sessions": {
+      "path": "assets/newly-cs3-sketch-sessions.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The sessions, chat and preview layout sketch from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own and padded with white to 3:2."
     },
     "sketch-deploy": {
       "path": "assets/newly-cs3-sketch-deploy.jpg",
@@ -2664,12 +2687,12 @@
     "sketch-sim": {
       "path": "assets/newly-cs3-sketch-sim.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to the deploy sketch’s proportions so the pair lines up."
+      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
     },
     "sketch-nav": {
       "path": "assets/newly-cs3-sketch-nav.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to the desktop app sketch’s proportions so the pair lines up."
+      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to 3:2 to line up with the sessions sketch."
     },
     "mode-switch": {
       "path": "assets/newly-cs3-mode-switch.mp4",
