@@ -69,16 +69,25 @@
         ]
       },
       {
-        "title": "Ideation",
-        "heading": "Early sketches",
+        "title": "Exploration",
+        "heading": "Board or chat",
         "content": [
           "Some of Newly started as quick sketches: the board for the new desktop app, the deploy flow, the simulator selector and a few ways to get around the workspace.",
           {
-            "image": "sketch-board",
-            "alt": "Sketches titled Newly Desktop 1: a start screen asking What would you like to do? with a prompt box and stats about the app, a New Ideas board of idea cards, and a layout with sessions, a chat with a Deploy button and a phone preview",
-            "caption": "The new desktop app: a start screen, a board of new ideas, and sessions next to a chat and a preview."
+            "gallery": [
+              {
+                "image": "sketch-board",
+                "label": "Desktop app",
+                "alt": "Sketches titled Newly Desktop 1: a start screen asking What would you like to do? with a prompt box and stats about the app, a New Ideas board of idea cards, and a layout with sessions, a chat with a Deploy button and a phone preview"
+              },
+              {
+                "image": "sketch-nav",
+                "label": "Getting around",
+                "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder"
+              }
+            ],
+            "caption": "A start screen, a board of new ideas, and sessions next to a chat and a preview, then the chat open or folded beside a rail."
           },
-          "The board, my first direction for the desktop app, started here, with idea cards you could chat about or open.",
           {
             "gallery": [
               {
@@ -94,17 +103,6 @@
             ],
             "caption": "Deploy in six steps, starting with asking the agent, and the simulator selector as a scroll wheel."
           },
-          {
-            "image": "sketch-nav",
-            "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder",
-            "caption": "Getting around: the chat open or folded beside a rail, and an app icon that switches projects above Develop, Distribute and Actions tabs."
-          }
-        ]
-      },
-      {
-        "title": "Exploration",
-        "heading": "Board or chat",
-        "content": [
           "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one.",
           {
             "board": {
@@ -196,16 +194,6 @@
         "content": [
           "Once you’re inside a project, you need a way to get around it. The sidebar is where you start a new session, search, deploy and configure your project, with your pinned sessions and the session list right below. It’s also one of three panes that make up the workspace.",
           "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code.",
-          {
-            "video": "sidebar-collapse",
-            "poster": "sidebar-collapse-poster",
-            "caption": "Collapsing the sidebar gives the chat and the preview panel more room."
-          },
-          {
-            "video": "preview-collapse",
-            "poster": "preview-collapse-poster",
-            "caption": "Closing the preview panel gives the chat the rest of the window, and a button in the same spot opens it again."
-          },
           "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code.",
           "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar.",
           {
@@ -222,6 +210,11 @@
               }
             ],
             "caption": "Two collapsible panes, then one sidebar."
+          },
+          {
+            "video": "panes",
+            "poster": "panes-poster",
+            "caption": "The panes in motion: the sidebar collapses and comes back, then the preview panel closes and reopens from a button in the same spot."
           }
         ]
       },
@@ -324,11 +317,6 @@
             "caption": "Build, Plan and Ask. Only the active mode carries a label."
           },
           {
-            "video": "mode-switch",
-            "poster": "mode-switch-poster",
-            "caption": "Switching modes. The label and the placeholder follow the active mode, and the mic turns into send once you type."
-          },
-          {
             "image": "bar-layouts",
             "alt": "The Newly prompt bar in expanded, stacked and collapsed layouts",
             "caption": "Expanded, stacked, collapsed."
@@ -363,6 +351,11 @@
             "image": "bar-settings",
             "alt": "Three popovers from the Newly prompt bar: Remote or Local session, Effort and Model, and the + menu with the model submenu",
             "caption": "The location menu, and the effort and model menu, at the start; the + menu mid-chat."
+          },
+          {
+            "video": "mode-switch",
+            "poster": "mode-switch-poster",
+            "caption": "The bar in use: switching modes, then typing. The label and the placeholder follow the active mode, and the mic turns into send once you type."
           }
         ]
       },
@@ -857,42 +850,12 @@
     "sketch-sim": {
       "path": "assets/newly-cs3-sketch-sim.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to the deploy sketch’s proportions so the pair lines up."
     },
     "sketch-nav": {
       "path": "assets/newly-cs3-sketch-nav.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
-    },
-    "sidebar-collapse": {
-      "path": "assets/newly-cs3-sidebar-collapse.mp4",
-      "sourceNodeIds": [
-        "336:8149",
-        "336:8881"
-      ],
-      "note": "Expanded window 336:8149 to the collapsed layout 336:8881 and back. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
-    },
-    "sidebar-collapse-poster": {
-      "path": "assets/newly-cs3-sidebar-collapse-poster.jpg",
-      "sourceNodeIds": [
-        "336:8149"
-      ],
-      "note": "The first frame of the clip."
-    },
-    "preview-collapse": {
-      "path": "assets/newly-cs3-preview-collapse.mp4",
-      "sourceNodeIds": [
-        "336:8149",
-        "284:28193"
-      ],
-      "note": "Open window 336:8149 to the chat taking the preview panel’s space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and back. The start-screen content stays as in 336:8149. Closed with the preview column’s SidebarSimple (336:8308) and reopened with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. The motion itself isn’t in the file and mirrors the sidebar collapse. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
-    },
-    "preview-collapse-poster": {
-      "path": "assets/newly-cs3-preview-collapse-poster.jpg",
-      "sourceNodeIds": [
-        "336:8149"
-      ],
-      "note": "The first frame of the clip."
+      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to the desktop app sketch’s proportions so the pair lines up."
     },
     "mode-switch": {
       "path": "assets/newly-cs3-mode-switch.mp4",
@@ -930,7 +893,7 @@
         "284:29443",
         "336:8149"
       ],
-      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
     },
     "ds-atoms": {
       "path": "assets/newly-cs3-ds-atoms.jpg",
@@ -940,7 +903,7 @@
         "338:11493",
         "338:12045"
       ],
-      "note": "The atoms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+      "note": "The atoms board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
     },
     "ds-molecules": {
       "path": "assets/newly-cs3-ds-molecules.jpg",
@@ -948,7 +911,7 @@
         "284:29443",
         "336:8149"
       ],
-      "note": "The molecules board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+      "note": "The molecules board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
     },
     "ds-organisms": {
       "path": "assets/newly-cs3-ds-organisms.jpg",
@@ -957,7 +920,7 @@
         "338:11493",
         "284:29443"
       ],
-      "note": "The organisms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+      "note": "The organisms board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
     },
     "ds-states": {
       "path": "assets/newly-cs3-ds-states.mp4",
@@ -966,7 +929,7 @@
         "336:8149",
         "338:11493"
       ],
-      "note": "Hover and press states across buttons, the mode switch, sidebar rows, menu rows and chips. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "Hover and press states across buttons, the mode switch, sidebar rows, menu rows and chips. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps, on a plain light grey background instead of the wallpaper. Hover and press states that aren’t in the file are drawn to match."
     },
     "ds-states-poster": {
       "path": "assets/newly-cs3-ds-states-poster.jpg",
@@ -987,6 +950,22 @@
     },
     "sim-hover-clip-poster": {
       "path": "assets/newly-cs3-sim-hover-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "panes": {
+      "path": "assets/newly-cs3-panes.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:8881",
+        "284:28193"
+      ],
+      "note": "One clip of the workspace panes. The sidebar collapses from 336:8149 to the collapsed layout 336:8881 (chat 616 + preview 646, the portrait phone centred in the wider preview column) and comes back, then the preview panel closes to the chat taking its space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and reopens. The start-screen content stays as in 336:8149. The preview closes with its own SidebarSimple (336:8308) and reopens with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. Rebuilt one-for-one in HTML from the Figma frames and recorded frame by frame at 30 fps; the motion between the states isn’t in the file. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "panes-poster": {
+      "path": "assets/newly-cs3-panes-poster.jpg",
       "sourceNodeIds": [
         "336:8149"
       ],
