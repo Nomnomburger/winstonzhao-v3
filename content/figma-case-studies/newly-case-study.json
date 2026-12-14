@@ -482,7 +482,7 @@
           {
             "_type": "mediaGallery",
             "_key": "newly-s-2-b-1",
-            "caption": "Early sketches of getting around: sessions next to the chat and a phone preview, the chat open or folded beside a rail, and tabs under a project switcher.",
+            "caption": "Early sketches of getting around: sessions next to the chat and a phone preview, tabs under a project switcher, and the chat beside a rail, with an Ask newly box or just a chat button.",
             "images": [
               {
                 "_type": "image",
@@ -494,7 +494,19 @@
                 "_type": "image",
                 "_key": "newly-s-2-b-1-1",
                 "localAssetKey": "sketch-nav",
-                "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder"
+                "alt": "Sketch of a workspace with a rail: an app icon as the project switcher, then tabs A, B and C for Develop, Distribute and Actions, and a red D where a future website builder can go, next to a list, a second rail of circles and a phone preview"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-1-2",
+                "localAssetKey": "sketch-chat-open",
+                "alt": "Sketch of a pane titled Chat with an Ask newly box at the bottom, next to a rail of five squares"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-1-3",
+                "localAssetKey": "sketch-chat-folded",
+                "alt": "The same sketch with a small chat button at the bottom in place of the Ask newly box"
               }
             ]
           },
@@ -1592,7 +1604,7 @@
                 "_type": "span",
                 "_key": "newly-s-7-b-2-s",
                 "marks": [],
-                "text": "Both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
+                "text": "The agent’s simulator and yours both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
               }
             ]
           },
@@ -2165,7 +2177,7 @@
             "_type": "mediaImage",
             "_key": "newly-s-10-b-1",
             "localAssetKey": "sketch-deploy",
-            "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps from asking the agent to deploy to TestFlight and a new version",
+            "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps: ask the agent to deploy, the agent goes through the deploy, screenshots, the app icon, deploy to TestFlight, and a new version",
             "caption": "An early deploy sketch: a Deploy page with version history, and an app deploy in six steps, starting with asking the agent.",
             "size": "content"
           },
@@ -2672,7 +2684,7 @@
     "sketch-start": {
       "path": "assets/newly-cs3-sketch-start.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The start screen sketch (What would you like to do?) from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own without the page title."
+      "note": "The start screen sketch (What would you like to do?) from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own without the page title, and padded with white on the right to the picker sketch’s proportions so it draws at about the same size as the other sketches."
     },
     "sketch-sessions": {
       "path": "assets/newly-cs3-sketch-sessions.jpg",
@@ -2682,7 +2694,7 @@
     "sketch-deploy": {
       "path": "assets/newly-cs3-sketch-deploy.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The deploy sketches (Deploy page and the six App Deploy steps), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+      "note": "The deploy sketches (Deploy page and the six App Deploy steps), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide. Padded with a white margin to match the other sketches."
     },
     "sketch-sim": {
       "path": "assets/newly-cs3-sketch-sim.jpg",
@@ -2692,7 +2704,17 @@
     "sketch-nav": {
       "path": "assets/newly-cs3-sketch-nav.jpg",
       "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
-      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide, padded with white to 3:2 to line up with the sessions sketch."
+      "note": "The tab rail sketch (app icon as project switcher, tabs for Develop, Distribute and Actions, a future website builder), cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
+    },
+    "sketch-chat-open": {
+      "path": "assets/newly-cs3-sketch-chat-open.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The chat pane with an Ask newly box beside a rail, cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
+    },
+    "sketch-chat-folded": {
+      "path": "assets/newly-cs3-sketch-chat-folded.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The same chat pane with a small chat button in place of the Ask newly box, cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
     },
     "mode-switch": {
       "path": "assets/newly-cs3-mode-switch.mp4",
