@@ -69,6 +69,39 @@
         ]
       },
       {
+        "title": "Ideation",
+        "heading": "Early sketches",
+        "content": [
+          "Some of Newly started as quick sketches: the board for the new desktop app, the deploy flow, the simulator selector and a few ways to get around the workspace.",
+          {
+            "image": "sketch-board",
+            "alt": "Sketches titled Newly Desktop 1: a start screen asking What would you like to do? with a prompt box and stats about the app, a New Ideas board of idea cards, and a layout with sessions, a chat with a Deploy button and a phone preview",
+            "caption": "The new desktop app: a start screen, a board of new ideas, and sessions next to a chat and a preview."
+          },
+          "The board, my first direction for the desktop app, started here, with idea cards you could chat about or open.",
+          {
+            "gallery": [
+              {
+                "image": "sketch-deploy",
+                "label": "Deploy flow",
+                "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps from asking the agent to deploy to TestFlight and a new version"
+              },
+              {
+                "image": "sketch-sim",
+                "label": "Simulator selector",
+                "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run"
+              }
+            ],
+            "caption": "Deploy in six steps, starting with asking the agent, and the simulator selector as a scroll wheel."
+          },
+          {
+            "image": "sketch-nav",
+            "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder",
+            "caption": "Getting around: the chat open or folded beside a rail, and an app icon that switches projects above Develop, Distribute and Actions tabs."
+          }
+        ]
+      },
+      {
         "title": "Exploration",
         "heading": "Board or chat",
         "content": [
@@ -163,6 +196,11 @@
         "content": [
           "Once you’re inside a project, you need a way to get around it. The sidebar is where you start a new session, search, deploy and configure your project, with your pinned sessions and the session list right below. It’s also one of three panes that make up the workspace.",
           "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code.",
+          {
+            "video": "sidebar-collapse",
+            "poster": "sidebar-collapse-poster",
+            "caption": "Collapsing the sidebar gives the chat and the preview panel more room."
+          },
           "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code.",
           "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar.",
           {
@@ -281,6 +319,11 @@
             "caption": "Build, Plan and Ask. Only the active mode carries a label."
           },
           {
+            "video": "mode-switch",
+            "poster": "mode-switch-poster",
+            "caption": "Switching modes. The label and the placeholder follow the active mode, and the mic turns into send once you type."
+          },
+          {
             "image": "bar-layouts",
             "alt": "The Newly prompt bar in expanded, stacked and collapsed layouts",
             "caption": "Expanded, stacked, collapsed."
@@ -389,9 +432,9 @@
           },
           "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it.",
           {
-            "image": "sim-portrait",
-            "alt": "The Newly workspace on a pale yellow-green wallpaper: the sidebar, a new chat, and the preview panel with the simulator’s backplate and control rail out",
-            "caption": "The controls out, in the preview panel."
+            "video": "sim-hover-clip",
+            "poster": "sim-hover-clip-poster",
+            "caption": "The controls coming out on hover, in the preview panel."
           },
           "The panel works in landscape too.",
           {
@@ -413,6 +456,11 @@
             "image": "picker-versions",
             "alt": "Four versions of the iOS simulator picker, from a footer Cloud/Local toggle and an Apply button to labelled Type, Device and Version columns with Apply & Run",
             "caption": "Four of the eight versions."
+          },
+          {
+            "video": "device-picker",
+            "poster": "device-picker-poster",
+            "caption": "The final picker. Scroll the Device and Version columns, then Apply & Run."
           }
         ]
       },
@@ -434,6 +482,57 @@
             "image": "craft",
             "alt": "Four close-ups of Newly: a smoothed corner, glass panes with the wallpaper coming through, a window over a blue wallpaper, and the Build, Plan and Ask control next to the send button, with nested corners and a soft shadow",
             "caption": "Smoothed corners, the wallpaper through the glass, and concentric corners with light shadows."
+          }
+        ]
+      },
+      {
+        "title": "Design system",
+        "heading": "From atoms to screens",
+        "content": [
+          "Behind the screens is a small set of parts that repeat everywhere. I pulled them out of the final designs and sorted them the atomic way, from foundations up to whole parts of the workspace. Everything you can click comes with rest, hover and pressed states.",
+          {
+            "h3": "Foundations"
+          },
+          "Colour, type, spacing, corners, shadows, glass and icons. Most of the interface is black at different strengths on white glass, and each mode gets its own colour. Type is Inter from 12 to 16 px, and the icons are Phosphor.",
+          {
+            "image": "ds-foundations",
+            "alt": "Newly foundations: mode and ink colours, black at eight strengths on glass, window controls and white surfaces; the Inter type scale; spacing from 2 to 48 and corner radii from 4 to 52; four shadow levels and glass; and the icon set",
+            "caption": "Colour, type, spacing, radius, elevation and icons."
+          },
+          {
+            "h3": "Atoms"
+          },
+          "The smallest parts: buttons, the mode switch, platform tabs, the effort control, chips, selectors and the app’s identity.",
+          {
+            "image": "ds-atoms",
+            "alt": "Newly atoms: primary, ghost, icon, send, add and voice buttons at rest, on hover and pressed; the mode switch, platform tabs, effort control and picker row; suggestion chips and selectors; the avatar, project and Newly glyphs and window controls",
+            "caption": "Buttons at rest, on hover and pressed, then switches, tabs, chips and identity."
+          },
+          {
+            "h3": "Molecules"
+          },
+          "Atoms put together into rows and bubbles: sidebar and session rows, menus and their options, and the parts of a conversation.",
+          {
+            "image": "ds-molecules",
+            "alt": "Newly molecules: sidebar rows at rest, hovered and selected, session rows, the project header and profile; the + menu with a hovered row and the effort and model menu; the chat header, user bubbles and the agent’s reply with its folded work",
+            "caption": "Sidebar rows, menus and the conversation."
+          },
+          {
+            "h3": "Organisms"
+          },
+          "Molecules put together into the sidebar, the start screen prompt, and the prompt bar with its menus.",
+          {
+            "image": "ds-organisms",
+            "alt": "Newly organisms: the full sidebar, the start screen prompt with its suggestion chips, and the prompt bar with the + menu and the effort and model menu open",
+            "caption": "The sidebar, the start screen prompt, and the bar with its menus."
+          },
+          {
+            "h3": "States in motion"
+          },
+          {
+            "video": "ds-states",
+            "poster": "ds-states-poster",
+            "caption": "Hover and press on buttons, the mode switch, sidebar rows, menu rows and chips."
           }
         ]
       },
@@ -691,13 +790,6 @@
       ],
       "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583)."
     },
-    "sim-portrait": {
-      "path": "assets/newly-cs2-sim-portrait.png",
-      "sourceNodeIds": [
-        "336:7832"
-      ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens."
-    },
     "sim-landscape": {
       "path": "assets/newly-cs2-sim-landscape.png",
       "sourceNodeIds": [
@@ -746,6 +838,137 @@
         "336:8149"
       ],
       "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through)."
+    },
+    "sketch-board": {
+      "path": "assets/newly-cs3-sketch-board.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The desktop app sketches (start screen, New Ideas board, sessions layout), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-deploy": {
+      "path": "assets/newly-cs3-sketch-deploy.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The deploy sketches (Deploy page and the six App Deploy steps), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-sim": {
+      "path": "assets/newly-cs3-sketch-sim.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-nav": {
+      "path": "assets/newly-cs3-sketch-nav.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sidebar-collapse": {
+      "path": "assets/newly-cs3-sidebar-collapse.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:8881"
+      ],
+      "note": "Expanded window 336:8149 to the collapsed layout 336:8881 and back. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "sidebar-collapse-poster": {
+      "path": "assets/newly-cs3-sidebar-collapse-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "mode-switch": {
+      "path": "assets/newly-cs3-mode-switch.mp4",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The start screen prompt from 338:11493 switching Build, Plan and Ask, then typing. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "mode-switch-poster": {
+      "path": "assets/newly-cs3-mode-switch-poster.jpg",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "device-picker": {
+      "path": "assets/newly-cs3-device-picker.mp4",
+      "sourceNodeIds": [
+        "336:8467",
+        "338:11623",
+        "338:12045"
+      ],
+      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "device-picker-poster": {
+      "path": "assets/newly-cs3-device-picker-poster.jpg",
+      "sourceNodeIds": [
+        "336:8467"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "ds-foundations": {
+      "path": "assets/newly-cs3-ds-foundations.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-atoms": {
+      "path": "assets/newly-cs3-ds-atoms.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493",
+        "338:12045"
+      ],
+      "note": "The atoms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-molecules": {
+      "path": "assets/newly-cs3-ds-molecules.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The molecules board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-organisms": {
+      "path": "assets/newly-cs3-ds-organisms.jpg",
+      "sourceNodeIds": [
+        "336:8149",
+        "338:11493",
+        "284:29443"
+      ],
+      "note": "The organisms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-states": {
+      "path": "assets/newly-cs3-ds-states.mp4",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493"
+      ],
+      "note": "Hover and press states across buttons, the mode switch, sidebar rows, menu rows and chips. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "ds-states-poster": {
+      "path": "assets/newly-cs3-ds-states-poster.jpg",
+      "sourceNodeIds": [
+        "284:29443"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "sim-hover-clip": {
+      "path": "assets/newly-cs3-sim-hover.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:7832"
+      ],
+      "note": "Resting 336:8149 to hover 336:7832 and back. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills (nothing outside the panel changes between the two frames). Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "sim-hover-clip-poster": {
+      "path": "assets/newly-cs3-sim-hover-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
     }
   }
 }

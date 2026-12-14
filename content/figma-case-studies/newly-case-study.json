@@ -159,8 +159,8 @@
       {
         "_type": "projectSection",
         "_key": "newly-section-1",
-        "title": "Exploration",
-        "heading": "Board or chat",
+        "title": "Ideation",
+        "heading": "Early sketches",
         "content": [
           {
             "_type": "block",
@@ -172,35 +172,17 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-0-s",
                 "marks": [],
-                "text": "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one."
+                "text": "Some of Newly started as quick sketches: the board for the new desktop app, the deploy flow, the simulator selector and a few ways to get around the workspace."
               }
             ]
           },
           {
-            "_type": "stickyBoard",
+            "_type": "mediaImage",
             "_key": "newly-s-1-b-1",
-            "label": "Ways to work with the agent",
-            "notes": [
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-1-n0",
-                "text": "A board where the agent proposes features you approve, build and deploy",
-                "color": "yellow"
-              },
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-1-n1",
-                "text": "A prompt bar above the board",
-                "color": "blue"
-              },
-              {
-                "_type": "stickyNote",
-                "_key": "newly-s-1-b-1-n2",
-                "text": "Chat-first: just chat with the agent",
-                "color": "yellow",
-                "highlight": "Chosen"
-              }
-            ]
+            "localAssetKey": "sketch-board",
+            "alt": "Sketches titled Newly Desktop 1: a start screen asking What would you like to do? with a prompt box and stats about the app, a New Ideas board of idea cards, and a layout with sessions, a chat with a Deploy button and a phone preview",
+            "caption": "The new desktop app: a start screen, a board of new ideas, and sessions next to a chat and a preview.",
+            "size": "full"
           },
           {
             "_type": "block",
@@ -212,237 +194,46 @@
                 "_type": "span",
                 "_key": "newly-s-1-b-2-s",
                 "marks": [],
-                "text": "My first direction treated your app like a roadmap. The agent proposed features as cards and explained its reasoning. You approved, built and deployed each one from a board."
+                "text": "The board, my first direction for the desktop app, started here, with idea cards you could chat about or open."
               }
             ]
           },
           {
-            "_type": "mediaImage",
+            "_type": "mediaGallery",
             "_key": "newly-s-1-b-3",
-            "localAssetKey": "board-demo",
-            "alt": "Early Newly workspace with a board of proposed features, the agent’s reasoning panel for one feature, and a live iPhone preview",
-            "caption": "The board, with the agent’s reasoning open.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-4",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
+            "caption": "Deploy in six steps, starting with asking the agent, and the simulator selector as a scroll wheel.",
+            "images": [
               {
-                "_type": "span",
-                "_key": "newly-s-1-b-4-s",
-                "marks": [],
-                "text": "The board also made branching easy. Each feature card had a branch button, so you could split off a new idea with its own prompt. It worked a lot like a git worktree, but in a form non-technical people could understand more easily. Once a branch was accepted, it merged back into the card it came from."
+                "_type": "image",
+                "_key": "newly-s-1-b-3-0",
+                "localAssetKey": "sketch-deploy",
+                "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps from asking the agent to deploy to TestFlight and a new version",
+                "label": "Deploy flow"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-1-b-3-1",
+                "localAssetKey": "sketch-sim",
+                "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
+                "label": "Simulator selector"
               }
             ]
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-1-b-5",
-            "localAssetKey": "board-branching",
-            "alt": "The Newly board with feature cards joined by lines: Dedicated Profile Tab is complete and ready to merge, and a New Idea card with its own prompt branches off Liquid Glass Styling",
-            "caption": "A new idea branching off a card, next to one that’s ready to merge.",
+            "_key": "newly-s-1-b-4",
+            "localAssetKey": "sketch-nav",
+            "alt": "Navigation sketches: the chat open with an Ask newly box and folded into a small chat button beside a rail of icons, and a rail with an app icon project switcher above tabs A, B, C and D for Develop, Distribute, Actions and a future website builder",
+            "caption": "Getting around: the chat open or folded beside a rail, and an app icon that switches projects above Develop, Distribute and Actions tabs.",
             "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-6",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-6-s",
-                "marks": [],
-                "text": "Another version put a prompt bar above the board."
-              }
-            ]
-          },
-          {
-            "_type": "mediaGallery",
-            "_key": "newly-s-1-b-7",
-            "caption": "Board, then board with a prompt bar, then the chat-first direction that shipped.",
-            "arrows": true,
-            "images": [
-              {
-                "_type": "image",
-                "_key": "newly-s-1-b-7-0",
-                "localAssetKey": "board-flat",
-                "alt": "Newly home as a three-column board of proposed features"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-1-b-7-1",
-                "localAssetKey": "board-hybrid",
-                "alt": "Newly home with a Welcome Back prompt bar above the feature board"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-1-b-7-2",
-                "localAssetKey": "chat-first",
-                "alt": "The chat-first Newly workspace with sessions, conversation and a running iPhone simulator"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-8",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-8-s",
-                "marks": [],
-                "text": "Why we went with chat"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-9-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "People found the board slightly confusing."
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-0-s1",
-                "marks": [],
-                "text": " They were more used to just chatting with an agent."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-9-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "It was too much to build"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-1-s1",
-                "marks": [],
-                "text": " in the time we had."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-9-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "The founders and team chose chat-first,"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-9-2-s1",
-                "marks": [],
-                "text": " and I designed the workspace around it."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-10",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-10-s",
-                "marks": [],
-                "text": "I still think the board is a good picture of an agentic future, and it stays in the design files in case we come back to it."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-11",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-11-s",
-                "marks": [],
-                "text": "Marketing, too"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-1-b-12",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-1-b-12-s",
-                "marks": [],
-                "text": "The agent was also meant to make marketing content for your app, like graphics and videos. I explored that on the board first, where media lived in a Marketing column and opened on the right with Publish and Download. The direction we went with is the chat: the agent shares the media in the conversation, and a switcher at the bottom of the preview panel flips between App and Images."
-              }
-            ]
-          },
-          {
-            "_type": "mediaGallery",
-            "_key": "newly-s-1-b-13",
-            "caption": "Marketing content on the board, then in the chat, with a media switcher in the preview panel.",
-            "arrows": true,
-            "images": [
-              {
-                "_type": "image",
-                "_key": "newly-s-1-b-13-0",
-                "localAssetKey": "marketing-board",
-                "alt": "The Newly board with a Marketing column of IG Slideshow and Video cards, and an IG Slideshow panel on the right with Publish, Download, four images and the agent’s reasoning",
-                "label": "Board"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-1-b-13-1",
-                "localAssetKey": "marketing-chat",
-                "alt": "The Newly chat with the agent sharing an Instagram carousel, and the preview panel showing one of its images above an App and Images switcher",
-                "label": "Chat"
-              }
-            ]
           }
         ]
       },
       {
         "_type": "projectSection",
         "_key": "newly-section-2",
-        "title": "Sidebar",
-        "heading": "Simpler navigation",
+        "title": "Exploration",
+        "heading": "Board or chat",
         "content": [
           {
             "_type": "block",
@@ -454,21 +245,33 @@
                 "_type": "span",
                 "_key": "newly-s-2-b-0-s",
                 "marks": [],
-                "text": "Once you’re inside a project, you need a way to get around it. The sidebar is where you start a new session, search, deploy and configure your project, with your pinned sessions and the session list right below. It’s also one of three panes that make up the workspace."
+                "text": "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one."
               }
             ]
           },
           {
-            "_type": "block",
+            "_type": "stickyBoard",
             "_key": "newly-s-2-b-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
+            "label": "Ways to work with the agent",
+            "notes": [
               {
-                "_type": "span",
-                "_key": "newly-s-2-b-1-s",
-                "marks": [],
-                "text": "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code."
+                "_type": "stickyNote",
+                "_key": "newly-s-2-b-1-n0",
+                "text": "A board where the agent proposes features you approve, build and deploy",
+                "color": "yellow"
+              },
+              {
+                "_type": "stickyNote",
+                "_key": "newly-s-2-b-1-n1",
+                "text": "A prompt bar above the board",
+                "color": "blue"
+              },
+              {
+                "_type": "stickyNote",
+                "_key": "newly-s-2-b-1-n2",
+                "text": "Chat-first: just chat with the agent",
+                "color": "yellow",
+                "highlight": "Chosen"
               }
             ]
           },
@@ -482,42 +285,227 @@
                 "_type": "span",
                 "_key": "newly-s-2-b-2-s",
                 "marks": [],
-                "text": "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code."
+                "text": "My first direction treated your app like a roadmap. The agent proposed features as cards and explained its reasoning. You approved, built and deployed each one from a board."
               }
             ]
           },
           {
-            "_type": "block",
+            "_type": "mediaImage",
             "_key": "newly-s-2-b-3",
+            "localAssetKey": "board-demo",
+            "alt": "Early Newly workspace with a board of proposed features, the agent’s reasoning panel for one feature, and a live iPhone preview",
+            "caption": "The board, with the agent’s reasoning open.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-4",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-2-b-3-s",
+                "_key": "newly-s-2-b-4-s",
                 "marks": [],
-                "text": "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar."
+                "text": "The board also made branching easy. Each feature card had a branch button, so you could split off a new idea with its own prompt. It worked a lot like a git worktree, but in a form non-technical people could understand more easily. Once a branch was accepted, it merged back into the card it came from."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-2-b-5",
+            "localAssetKey": "board-branching",
+            "alt": "The Newly board with feature cards joined by lines: Dedicated Profile Tab is complete and ready to merge, and a New Idea card with its own prompt branches off Liquid Glass Styling",
+            "caption": "A new idea branching off a card, next to one that’s ready to merge.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-6",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-6-s",
+                "marks": [],
+                "text": "Another version put a prompt bar above the board."
               }
             ]
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-2-b-4",
-            "caption": "Two collapsible panes, then one sidebar.",
+            "_key": "newly-s-2-b-7",
+            "caption": "Board, then board with a prompt bar, then the chat-first direction that shipped.",
+            "arrows": true,
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-2-b-4-0",
-                "localAssetKey": "sidebar-before",
-                "alt": "Earlier Newly layout with an app navigation pane (Create, Deploy, Analytics, Settings) next to a separate Sessions pane",
-                "label": "Before"
+                "_key": "newly-s-2-b-7-0",
+                "localAssetKey": "board-flat",
+                "alt": "Newly home as a three-column board of proposed features"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-2-b-4-1",
-                "localAssetKey": "sidebar-after",
-                "alt": "Final Newly layout with one sidebar: New Session, Search, Deploy and Configure above pinned sessions and the session list, next to the chat and app preview",
-                "label": "After"
+                "_key": "newly-s-2-b-7-1",
+                "localAssetKey": "board-hybrid",
+                "alt": "Newly home with a Welcome Back prompt bar above the feature board"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-7-2",
+                "localAssetKey": "chat-first",
+                "alt": "The chat-first Newly workspace with sessions, conversation and a running iPhone simulator"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-8",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-8-s",
+                "marks": [],
+                "text": "Why we went with chat"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-9-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "People found the board slightly confusing."
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-0-s1",
+                "marks": [],
+                "text": " They were more used to just chatting with an agent."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-9-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "It was too much to build"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-1-s1",
+                "marks": [],
+                "text": " in the time we had."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-9-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "The founders and team chose chat-first,"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-9-2-s1",
+                "marks": [],
+                "text": " and I designed the workspace around it."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-10",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-10-s",
+                "marks": [],
+                "text": "I still think the board is a good picture of an agentic future, and it stays in the design files in case we come back to it."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-11",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-11-s",
+                "marks": [],
+                "text": "Marketing, too"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-2-b-12",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-2-b-12-s",
+                "marks": [],
+                "text": "The agent was also meant to make marketing content for your app, like graphics and videos. I explored that on the board first, where media lived in a Marketing column and opened on the right with Publish and Download. The direction we went with is the chat: the agent shares the media in the conversation, and a switcher at the bottom of the preview panel flips between App and Images."
+              }
+            ]
+          },
+          {
+            "_type": "mediaGallery",
+            "_key": "newly-s-2-b-13",
+            "caption": "Marketing content on the board, then in the chat, with a media switcher in the preview panel.",
+            "arrows": true,
+            "images": [
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-13-0",
+                "localAssetKey": "marketing-board",
+                "alt": "The Newly board with a Marketing column of IG Slideshow and Video cards, and an IG Slideshow panel on the right with Publish, Download, four images and the agent’s reasoning",
+                "label": "Board"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-2-b-13-1",
+                "localAssetKey": "marketing-chat",
+                "alt": "The Newly chat with the agent sharing an Instagram carousel, and the preview panel showing one of its images above an App and Images switcher",
+                "label": "Chat"
               }
             ]
           }
@@ -526,8 +514,8 @@
       {
         "_type": "projectSection",
         "_key": "newly-section-3",
-        "title": "Onboarding",
-        "heading": "Sign-up to first prompt",
+        "title": "Sidebar",
+        "heading": "Simpler navigation",
         "content": [
           {
             "_type": "block",
@@ -539,7 +527,7 @@
                 "_type": "span",
                 "_key": "newly-s-3-b-0-s",
                 "marks": [],
-                "text": "Newly’s first few screens have plenty to do. Onboarding takes you from signing up to your first prompt: it gets to know you a little, shows you how Newly works and, if you want to build locally, gets your Mac ready to run iOS apps."
+                "text": "Once you’re inside a project, you need a way to get around it. The sidebar is where you start a new session, search, deploy and configure your project, with your pinned sessions and the session list right below. It’s also one of three panes that make up the workspace."
               }
             ]
           },
@@ -553,13 +541,113 @@
                 "_type": "span",
                 "_key": "newly-s-3-b-1-s",
                 "marks": [],
-                "text": "A lot of that flow was designed and then prototyped in Claude Design before it shipped. The clips below are recorded from that prototype, so you can see its micro-interactions and animations."
+                "text": "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code."
               }
             ]
           },
           {
             "_type": "mediaVideo",
             "_key": "newly-s-3-b-2",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "sidebar-collapse"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "sidebar-collapse-poster"
+            },
+            "autoplay": true,
+            "caption": "Collapsing the sidebar gives the chat and the preview panel more room.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-3-b-3",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-3-b-3-s",
+                "marks": [],
+                "text": "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-3-b-4",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-3-b-4-s",
+                "marks": [],
+                "text": "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar."
+              }
+            ]
+          },
+          {
+            "_type": "mediaGallery",
+            "_key": "newly-s-3-b-5",
+            "caption": "Two collapsible panes, then one sidebar.",
+            "images": [
+              {
+                "_type": "image",
+                "_key": "newly-s-3-b-5-0",
+                "localAssetKey": "sidebar-before",
+                "alt": "Earlier Newly layout with an app navigation pane (Create, Deploy, Analytics, Settings) next to a separate Sessions pane",
+                "label": "Before"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-3-b-5-1",
+                "localAssetKey": "sidebar-after",
+                "alt": "Final Newly layout with one sidebar: New Session, Search, Deploy and Configure above pinned sessions and the session list, next to the chat and app preview",
+                "label": "After"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "projectSection",
+        "_key": "newly-section-4",
+        "title": "Onboarding",
+        "heading": "Sign-up to first prompt",
+        "content": [
+          {
+            "_type": "block",
+            "_key": "newly-s-4-b-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-4-b-0-s",
+                "marks": [],
+                "text": "Newly’s first few screens have plenty to do. Onboarding takes you from signing up to your first prompt: it gets to know you a little, shows you how Newly works and, if you want to build locally, gets your Mac ready to run iOS apps."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-4-b-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-4-b-1-s",
+                "marks": [],
+                "text": "A lot of that flow was designed and then prototyped in Claude Design before it shipped. The clips below are recorded from that prototype, so you can see its micro-interactions and animations."
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "newly-s-4-b-2",
             "file": {
               "_type": "file",
               "localAssetKey": "onb-welcome"
@@ -574,13 +662,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-3-b-3",
+            "_key": "newly-s-4-b-3",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-3-b-3-s",
+                "_key": "newly-s-4-b-3-s",
                 "marks": [],
                 "text": "Two quick questions come next: what you want to build, and how much of this you’ve done before. Either one can be skipped. Then a three-card tour: say it once in plain English, change anything by asking, ship it to the App Store."
               }
@@ -588,7 +676,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-3-b-4",
+            "_key": "newly-s-4-b-4",
             "file": {
               "_type": "file",
               "localAssetKey": "onb-setup"
@@ -603,13 +691,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-3-b-5",
+            "_key": "newly-s-4-b-5",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-3-b-5-s",
+                "_key": "newly-s-4-b-5-s",
                 "marks": [],
                 "text": "Local development needs Xcode and an iPhone simulator. Newly installs Xcode and boots the simulator for you, one step at a time, and shows each step as it runs. “Set this up later” skips straight to the workspace."
               }
@@ -617,7 +705,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-3-b-6",
+            "_key": "newly-s-4-b-6",
             "file": {
               "_type": "file",
               "localAssetKey": "onb-local"
@@ -634,219 +722,9 @@
       },
       {
         "_type": "projectSection",
-        "_key": "newly-section-4",
+        "_key": "newly-section-5",
         "title": "Start screen",
         "heading": "Where chats begin",
-        "content": [
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-0-s",
-                "marks": [],
-                "text": "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off. It didn’t always live in the main window, though."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-1-s",
-                "marks": [],
-                "text": "Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other."
-              }
-            ]
-          },
-          {
-            "_type": "mediaGallery",
-            "_key": "newly-s-4-b-2",
-            "caption": "An earlier startup window, and the same window opening again over an open project.",
-            "images": [
-              {
-                "_type": "image",
-                "_key": "newly-s-4-b-2-0",
-                "localAssetKey": "startwin-alone",
-                "alt": "An early Newly startup window, Welcome to Newly, with a list of projects on the left and Create New Project and Open Existing Project on the right, floating on a blue wallpaper",
-                "label": "On its own"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-4-b-2-1",
-                "localAssetKey": "startwin-over",
-                "alt": "The same startup window opened again on top of the Newly workspace with a project already open",
-                "label": "Over a project"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-3",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-3-s",
-                "marks": [],
-                "text": "We decided against it. We wanted everything in one window, and it was a bit confusing when the startup window opened again over a project that was already open."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-4",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-4-s",
-                "marks": [],
-                "text": "In the final design, the start screen lives in the main window, and onboarding ends there. It works with or without a project open, and the biggest difference between the two is the sidebar:"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-5-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-5-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "No project open:"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-5-0-s1",
-                "marks": [],
-                "text": " Home, Open Existing Project and Docs, then Projects (All Projects, Created by me, Shared with me) and Recents."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-5-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-5-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Inside a project:"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-5-1-s1",
-                "marks": [],
-                "text": " the project, New Session, Search, Deploy and Configure, then pinned sessions and the session list."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-6",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-6-s",
-                "marks": [],
-                "text": "A project organizer that opens from the sidebar is planned for the future."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-7",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-7-s",
-                "marks": [],
-                "text": "The prompt bar is taller here than mid-chat, to draw your attention and make starting a chat feel balanced and important."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-8",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-8-s",
-                "marks": [],
-                "text": "Below it there’s room for a stack of cards: a way back into a recent project, or an action worth promoting, like getting the mobile app."
-              }
-            ]
-          },
-          {
-            "_type": "mediaGallery",
-            "_key": "newly-s-4-b-9",
-            "caption": "Two cards from the stack: “Pick up where you left off” outside a project, “Try the Newly Mobile App” inside one.",
-            "images": [
-              {
-                "_type": "image",
-                "_key": "newly-s-4-b-9-0",
-                "localAssetKey": "start-home",
-                "alt": "Newly with no project open: a sidebar with Home, Open Existing Project, Docs, projects and recents, a tall prompt bar under Let’s make something new, and a Summer Project card to pick up where you left off",
-                "label": "No project"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-4-b-9-1",
-                "localAssetKey": "start-project",
-                "alt": "Newly inside the Travel App project: a sidebar with New Session, Search, Deploy, Configure, pinned sessions and sessions, a tall prompt bar under Hey Winston! Ready to build?, and a card to try the Newly mobile app",
-                "label": "In a project"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-4-b-10",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-4-b-10-s",
-                "marks": [],
-                "text": "Where a session runs is a choice you only make here, because a session can’t switch between remote and local once it starts. Only the model can change, and people rarely change it. So in a new session, location and model sit under the bar where you can’t miss them. Mid-chat, the model moves into the + menu, out of the way, especially for non-technical people."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "_type": "projectSection",
-        "_key": "newly-section-5",
-        "title": "Prompt bar",
-        "heading": "Dynamic prompt bar",
         "content": [
           {
             "_type": "block",
@@ -858,7 +736,7 @@
                 "_type": "span",
                 "_key": "newly-s-5-b-0-s",
                 "marks": [],
-                "text": "If Newly has a steering wheel, it’s the prompt bar. It’s where you describe what you want built or changed, attach files and images or record a voice message, pick a mode and send it off. While the agent works, the bar shows what’s happening and lets you stop it or line up your next message. It shows up all over the workspace, so it had to work at every size."
+                "text": "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off. It didn’t always live in the main window, though."
               }
             ]
           },
@@ -872,21 +750,28 @@
                 "_type": "span",
                 "_key": "newly-s-5-b-1-s",
                 "marks": [],
-                "text": "I also built parts of its frontend, mostly with Claude Code and Cursor."
+                "text": "Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other."
               }
             ]
           },
           {
-            "_type": "block",
+            "_type": "mediaGallery",
             "_key": "newly-s-5-b-2",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
+            "caption": "An earlier startup window, and the same window opening again over an open project.",
+            "images": [
               {
-                "_type": "span",
-                "_key": "newly-s-5-b-2-s",
-                "marks": [],
-                "text": "Modes people can find"
+                "_type": "image",
+                "_key": "newly-s-5-b-2-0",
+                "localAssetKey": "startwin-alone",
+                "alt": "An early Newly startup window, Welcome to Newly, with a list of projects on the left and Create New Project and Open Existing Project on the right, floating on a blue wallpaper",
+                "label": "On its own"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-5-b-2-1",
+                "localAssetKey": "startwin-over",
+                "alt": "The same startup window opened again on top of the Newly workspace with a project already open",
+                "label": "Over a project"
               }
             ]
           },
@@ -900,7 +785,7 @@
                 "_type": "span",
                 "_key": "newly-s-5-b-3-s",
                 "marks": [],
-                "text": "In the old product, Build, Plan and Ask sat in a dropdown. PostHog showed people rarely used Plan or Ask, and some support requests asked for a mode that only answers questions without editing anything. That mode already existed. People just couldn’t find it."
+                "text": "We decided against it. We wanted everything in one window, and it was a bit confusing when the startup window opened again over a project that was already open."
               }
             ]
           },
@@ -914,7 +799,7 @@
                 "_type": "span",
                 "_key": "newly-s-5-b-4-s",
                 "marks": [],
-                "text": "So the modes moved into the bar as a segmented control, and only the active one shows its label:"
+                "text": "In the final design, the start screen lives in the main window, and onboarding ends there. It works with or without a project open, and the biggest difference between the two is the sidebar:"
               }
             ]
           },
@@ -930,13 +815,13 @@
                 "marks": [
                   "strong"
                 ],
-                "text": "It stays narrow"
+                "text": "No project open:"
               },
               {
                 "_type": "span",
                 "_key": "newly-s-5-b-5-0-s1",
                 "marks": [],
-                "text": " enough for every width."
+                "text": " Home, Open Existing Project and Docs, then Projects (All Projects, Created by me, Shared with me) and Recents."
               }
             ],
             "listItem": "bullet",
@@ -954,13 +839,13 @@
                 "marks": [
                   "strong"
                 ],
-                "text": "It always says what will happen"
+                "text": "Inside a project:"
               },
               {
                 "_type": "span",
                 "_key": "newly-s-5-b-5-1-s1",
                 "marks": [],
-                "text": " when you send."
+                "text": " the project, New Session, Search, Deploy and Configure, then pinned sessions and the session list."
               }
             ],
             "listItem": "bullet",
@@ -968,271 +853,88 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-5-b-5-2",
+            "_key": "newly-s-5-b-6",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-5-b-5-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "There’s less noise"
-              },
+                "_key": "newly-s-5-b-6-s",
+                "marks": [],
+                "text": "A project organizer that opens from the sidebar is planned for the future."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-5-b-7",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-5-b-5-2-s1",
+                "_key": "newly-s-5-b-7-s",
                 "marks": [],
-                "text": " next to what you’re typing."
+                "text": "The prompt bar is taller here than mid-chat, to draw your attention and make starting a chat feel balanced and important."
               }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-5-b-6",
-            "localAssetKey": "bar-modes",
-            "alt": "Three Newly prompt bars in Build, Plan and Ask mode, with only the active mode labelled",
-            "caption": "Build, Plan and Ask. Only the active mode carries a label.",
-            "size": "full"
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-5-b-7",
-            "localAssetKey": "bar-layouts",
-            "alt": "The Newly prompt bar in expanded, stacked and collapsed layouts",
-            "caption": "Expanded, stacked, collapsed.",
-            "size": "full"
+            ]
           },
           {
             "_type": "block",
             "_key": "newly-s-5-b-8",
-            "style": "h3",
+            "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
                 "_key": "newly-s-5-b-8-s",
                 "marks": [],
-                "text": "While the agent works"
+                "text": "Below it there’s room for a stack of cards: a way back into a recent project, or an action worth promoting, like getting the mobile app."
+              }
+            ]
+          },
+          {
+            "_type": "mediaGallery",
+            "_key": "newly-s-5-b-9",
+            "caption": "Two cards from the stack: “Pick up where you left off” outside a project, “Try the Newly Mobile App” inside one.",
+            "images": [
+              {
+                "_type": "image",
+                "_key": "newly-s-5-b-9-0",
+                "localAssetKey": "start-home",
+                "alt": "Newly with no project open: a sidebar with Home, Open Existing Project, Docs, projects and recents, a tall prompt bar under Let’s make something new, and a Summer Project card to pick up where you left off",
+                "label": "No project"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-5-b-9-1",
+                "localAssetKey": "start-project",
+                "alt": "Newly inside the Travel App project: a sidebar with New Session, Search, Deploy, Configure, pinned sessions and sessions, a tall prompt bar under Hey Winston! Ready to build?, and a card to try the Newly mobile app",
+                "label": "In a project"
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-5-b-9-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-0-s",
-                "marks": [],
-                "text": "A "
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-0-s1",
-                "marks": [
-                  "strong"
-                ],
-                "text": "stop"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-0-s2",
-                "marks": [],
-                "text": " button while it runs."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-9-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-1-s",
-                "marks": [],
-                "text": "A "
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-1-s1",
-                "marks": [
-                  "strong"
-                ],
-                "text": "status line"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-1-s2",
-                "marks": [],
-                "text": " while it connects or fixes a bug."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-9-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-2-s",
-                "marks": [],
-                "text": "A "
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-2-s1",
-                "marks": [
-                  "strong"
-                ],
-                "text": "queue"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-9-2-s2",
-                "marks": [],
-                "text": ", so you don’t lose your next thought. Runs can take minutes, and people wanted to line up their next change instead of waiting. Queued messages sit above the bar, where you can see and remove them."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "mediaImage",
             "_key": "newly-s-5-b-10",
-            "localAssetKey": "bar-states",
-            "alt": "Eight states of the Newly prompt bar: drop files, attached images, audio message, stop, connecting, fixing bugs, and messages in queue",
-            "caption": "Drop files, images, voice, stop, connecting, fixing bugs and the queue.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-11",
-            "style": "h3",
+            "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-5-b-11-s",
+                "_key": "newly-s-5-b-10-s",
                 "marks": [],
-                "text": "Short copy in the menus"
+                "text": "Where a session runs is a choice you only make here, because a session can’t switch between remote and local once it starts. Only the model can change, and people rarely change it. So in a new session, location and model sit under the bar where you can’t miss them. Mid-chat, the model moves into the + menu, out of the way, especially for non-technical people."
               }
             ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-12",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-12-s",
-                "marks": [],
-                "text": "The menus around the bar had to give clear information without much text. Most options get a name and, at most, one short line:"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-13-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Location"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-0-s1",
-                "marks": [],
-                "text": " explains its trade-off: “Runs in the cloud, accessible on any device” or “Runs on your computer, device must stay awake”."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-13-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Models"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-1-s1",
-                "marks": [],
-                "text": " say what you’re picking: Newly Agent is “Best all around”, and Codex and Claude each say “Uses your own subscription”. If you haven’t linked one yet, a small “+ LINK” next to it prompts you to link your own."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-5-b-13-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Effort"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-5-b-13-2-s1",
-                "marks": [],
-                "text": " is a slider with one word for the current level, like “Medium”."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-5-b-14",
-            "localAssetKey": "bar-settings",
-            "alt": "Three popovers from the Newly prompt bar: Remote or Local session, Effort and Model, and the + menu with the model submenu",
-            "caption": "The location menu, and the effort and model menu, at the start; the + menu mid-chat.",
-            "size": "full"
           }
         ]
       },
       {
         "_type": "projectSection",
         "_key": "newly-section-6",
-        "title": "Conversation",
-        "heading": "Chatting with the agent",
+        "title": "Prompt bar",
+        "heading": "Dynamic prompt bar",
         "content": [
           {
             "_type": "block",
@@ -1244,7 +946,7 @@
                 "_type": "span",
                 "_key": "newly-s-6-b-0-s",
                 "marks": [],
-                "text": "You ask, and the agent talks back. In the chat, it explains what it’s doing, shows the work behind each change, like the commands it ran and the code it wrote, and asks you questions when it needs a decision. Fitting all of that into one chat starts with what you see first."
+                "text": "If Newly has a steering wheel, it’s the prompt bar. It’s where you describe what you want built or changed, attach files and images or record a voice message, pick a mode and send it off. While the agent works, the bar shows what’s happening and lets you stop it or line up your next message. It shows up all over the workspace, so it had to work at every size."
               }
             ]
           },
@@ -1258,137 +960,71 @@
                 "_type": "span",
                 "_key": "newly-s-6-b-1-s",
                 "marks": [],
-                "text": "The agent’s work folds into one line, like “Worked for 3m, used 3 tools”."
+                "text": "I also built parts of its frontend, mostly with Claude Code and Cursor."
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-6-b-2-0",
-            "style": "normal",
+            "_key": "newly-s-6-b-2",
+            "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-2-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Not everyone needs the commands."
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-2-0-s1",
+                "_key": "newly-s-6-b-2-s",
                 "marks": [],
-                "text": " Newly is for non-technical people too."
+                "text": "Modes people can find"
               }
-            ],
-            "listItem": "bullet",
-            "level": 1
+            ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-6-b-2-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-2-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "The chat stays readable"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-2-1-s1",
-                "marks": [],
-                "text": " instead of turning into a log."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-6-b-2-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-2-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "It’s still there to check."
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-2-2-s1",
-                "marks": [],
-                "text": " Expanded, each step gets an icon, and code and commands sit in their own containers."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "mediaImage",
             "_key": "newly-s-6-b-3",
-            "localAssetKey": "conversation",
-            "alt": "The Newly chat panel on the blue wallpaper: the user’s message, the agent’s reply with its work folded into Worked for 3m, used 3 tools, and the prompt bar at the bottom",
-            "caption": "The agent’s work, folded into one line, with the prompt bar below.",
-            "size": "full"
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-3-s",
+                "marks": [],
+                "text": "In the old product, Build, Plan and Ask sat in a dropdown. PostHog showed people rarely used Plan or Ask, and some support requests asked for a mode that only answers questions without editing anything. That mode already existed. People just couldn’t find it."
+              }
+            ]
           },
           {
             "_type": "block",
             "_key": "newly-s-6-b-4",
-            "style": "h3",
+            "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
                 "_key": "newly-s-6-b-4-s",
                 "marks": [],
-                "text": "Prototyped in Claude Design"
+                "text": "So the modes moved into the bar as a segmented control, and only the active one shows its label:"
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-6-b-5",
+            "_key": "newly-s-6-b-5-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-5-s",
-                "marks": [],
-                "text": "I used Claude Design to prototype the chat’s interactions and layouts, because I could simulate typing and chatting with the agent while I iterated on the designs. The four experiments below all shipped:"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-6-b-6-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-6-0-s",
+                "_key": "newly-s-6-b-5-0-s",
                 "marks": [
                   "strong"
                 ],
-                "text": "Markdown"
+                "text": "It stays narrow"
               },
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-6-0-s1",
+                "_key": "newly-s-6-b-5-0-s1",
                 "marks": [],
-                "text": " in replies: headings, lists, inline code, tables and links."
+                "text": " enough for every width."
               }
             ],
             "listItem": "bullet",
@@ -1396,23 +1032,23 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-6-b-6-1",
+            "_key": "newly-s-6-b-5-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-6-1-s",
+                "_key": "newly-s-6-b-5-1-s",
                 "marks": [
                   "strong"
                 ],
-                "text": "Code and terminal"
+                "text": "It always says what will happen"
               },
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-6-1-s1",
+                "_key": "newly-s-6-b-5-1-s1",
                 "marks": [],
-                "text": " blocks: a live terminal, code with its filename, and diffs."
+                "text": " when you send."
               }
             ],
             "listItem": "bullet",
@@ -1420,47 +1056,23 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-6-b-6-2",
+            "_key": "newly-s-6-b-5-2",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-6-2-s",
+                "_key": "newly-s-6-b-5-2-s",
                 "marks": [
                   "strong"
                 ],
-                "text": "The tool list, expanded:"
+                "text": "There’s less noise"
               },
               {
                 "_type": "span",
-                "_key": "newly-s-6-b-6-2-s1",
+                "_key": "newly-s-6-b-5-2-s1",
                 "marks": [],
-                "text": " each tool with an icon and how long it took, and steps still running."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-6-b-6-3",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-6-3-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Questions in the prompt bar:"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-6-b-6-3-s1",
-                "marks": [],
-                "text": " when the agent needs an answer, the bar turns into options to pick from."
+                "text": " next to what you’re typing."
               }
             ],
             "listItem": "bullet",
@@ -1468,10 +1080,253 @@
           },
           {
             "_type": "mediaImage",
+            "_key": "newly-s-6-b-6",
+            "localAssetKey": "bar-modes",
+            "alt": "Three Newly prompt bars in Build, Plan and Ask mode, with only the active mode labelled",
+            "caption": "Build, Plan and Ask. Only the active mode carries a label.",
+            "size": "full"
+          },
+          {
+            "_type": "mediaVideo",
             "_key": "newly-s-6-b-7",
-            "localAssetKey": "chat-experiments",
-            "alt": "Four Newly chat experiments as selected frames on a dot grid: markdown in a reply, code and terminal blocks, the expanded tool list, and a question in the prompt bar",
-            "caption": "The four chat experiments in Claude Design.",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "mode-switch"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "mode-switch-poster"
+            },
+            "autoplay": true,
+            "caption": "Switching modes. The label and the placeholder follow the active mode, and the mic turns into send once you type.",
+            "size": "full"
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-6-b-8",
+            "localAssetKey": "bar-layouts",
+            "alt": "The Newly prompt bar in expanded, stacked and collapsed layouts",
+            "caption": "Expanded, stacked, collapsed.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-9",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-9-s",
+                "marks": [],
+                "text": "While the agent works"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-10-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-0-s",
+                "marks": [],
+                "text": "A "
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-0-s1",
+                "marks": [
+                  "strong"
+                ],
+                "text": "stop"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-0-s2",
+                "marks": [],
+                "text": " button while it runs."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-10-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-1-s",
+                "marks": [],
+                "text": "A "
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-1-s1",
+                "marks": [
+                  "strong"
+                ],
+                "text": "status line"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-1-s2",
+                "marks": [],
+                "text": " while it connects or fixes a bug."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-10-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-2-s",
+                "marks": [],
+                "text": "A "
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-2-s1",
+                "marks": [
+                  "strong"
+                ],
+                "text": "queue"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-10-2-s2",
+                "marks": [],
+                "text": ", so you don’t lose your next thought. Runs can take minutes, and people wanted to line up their next change instead of waiting. Queued messages sit above the bar, where you can see and remove them."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-6-b-11",
+            "localAssetKey": "bar-states",
+            "alt": "Eight states of the Newly prompt bar: drop files, attached images, audio message, stop, connecting, fixing bugs, and messages in queue",
+            "caption": "Drop files, images, voice, stop, connecting, fixing bugs and the queue.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-12",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-12-s",
+                "marks": [],
+                "text": "Short copy in the menus"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-13",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-13-s",
+                "marks": [],
+                "text": "The menus around the bar had to give clear information without much text. Most options get a name and, at most, one short line:"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-14-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Location"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-0-s1",
+                "marks": [],
+                "text": " explains its trade-off: “Runs in the cloud, accessible on any device” or “Runs on your computer, device must stay awake”."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-14-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Models"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-1-s1",
+                "marks": [],
+                "text": " say what you’re picking: Newly Agent is “Best all around”, and Codex and Claude each say “Uses your own subscription”. If you haven’t linked one yet, a small “+ LINK” next to it prompts you to link your own."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-6-b-14-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Effort"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-6-b-14-2-s1",
+                "marks": [],
+                "text": " is a slider with one word for the current level, like “Medium”."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-6-b-15",
+            "localAssetKey": "bar-settings",
+            "alt": "Three popovers from the Newly prompt bar: Remote or Local session, Effort and Model, and the + menu with the model submenu",
+            "caption": "The location menu, and the effort and model menu, at the start; the + menu mid-chat.",
             "size": "full"
           }
         ]
@@ -1479,8 +1334,8 @@
       {
         "_type": "projectSection",
         "_key": "newly-section-7",
-        "title": "Simulators",
-        "heading": "One panel for every simulator",
+        "title": "Conversation",
+        "heading": "Chatting with the agent",
         "content": [
           {
             "_type": "block",
@@ -1492,7 +1347,7 @@
                 "_type": "span",
                 "_key": "newly-s-7-b-0-s",
                 "marks": [],
-                "text": "Nothing beats seeing your app actually run. The simulators panel sits in the preview panel and shows two things: what the agent is testing on its own simulator, and your own simulator for trying the app yourself, on iOS, Android or the web."
+                "text": "You ask, and the agent talks back. In the chat, it explains what it’s doing, shows the work behind each change, like the commands it ran and the code it wrote, and asks you questions when it needs a decision. Fitting all of that into one chat starts with what you see first."
               }
             ]
           },
@@ -1506,194 +1361,220 @@
                 "_type": "span",
                 "_key": "newly-s-7-b-1-s",
                 "marks": [],
-                "text": "Both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
+                "text": "The agent’s work folds into one line, like “Worked for 3m, used 3 tools”."
               }
             ]
           },
           {
-            "_type": "mediaImage",
-            "_key": "newly-s-7-b-2",
-            "localAssetKey": "sim-switcher",
-            "alt": "The switcher under the Newly simulator: iOS, Android and web tabs open on the left, with Agent and Media collapsed next to them",
-            "caption": "Your simulators open, with Agent and Media folded away.",
-            "size": "content"
-          },
-          {
             "_type": "block",
-            "_key": "newly-s-7-b-3",
-            "style": "h3",
+            "_key": "newly-s-7-b-2-0",
+            "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-3-s",
+                "_key": "newly-s-7-b-2-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Not everyone needs the commands."
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-2-0-s1",
                 "marks": [],
-                "text": "Controls when you need them"
+                "text": " Newly is for non-technical people too."
               }
-            ]
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-2-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-2-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "The chat stays readable"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-2-1-s1",
+                "marks": [],
+                "text": " instead of turning into a log."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-2-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-2-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "It’s still there to check."
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-2-2-s1",
+                "marks": [],
+                "text": " Expanded, each step gets an icon, and code and commands sit in their own containers."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-7-b-3",
+            "localAssetKey": "conversation",
+            "alt": "The Newly chat panel on the blue wallpaper: the user’s message, the agent’s reply with its work folded into Worked for 3m, used 3 tools, and the prompt bar at the bottom",
+            "caption": "The agent’s work, folded into one line, with the prompt bar below.",
+            "size": "full"
           },
           {
             "_type": "block",
             "_key": "newly-s-7-b-4",
-            "style": "normal",
+            "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
                 "_key": "newly-s-7-b-4-s",
                 "marks": [],
-                "text": "The simulator also comes with a lot of controls, but you don’t always need them. So they’re hidden. Two small dots on the side of the phone hint that there’s something there to hover."
-              }
-            ]
-          },
-          {
-            "_type": "mediaGallery",
-            "_key": "newly-s-7-b-5",
-            "caption": "Two dots at rest. On hover, the backplate expands with the controls.",
-            "arrows": true,
-            "images": [
-              {
-                "_type": "image",
-                "_key": "newly-s-7-b-5-0",
-                "localAssetKey": "sim-resting",
-                "alt": "The Newly preview panel with an iPhone simulator and two small dots beside the phone",
-                "label": "Resting"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-7-b-5-1",
-                "localAssetKey": "sim-hover",
-                "alt": "The same preview panel on hover: a backplate behind the phone has expanded, with a rail of controls on its right",
-                "label": "On hover"
+                "text": "Prototyped in Claude Design"
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-6",
+            "_key": "newly-s-7-b-5",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-6-s",
+                "_key": "newly-s-7-b-5-s",
                 "marks": [],
-                "text": "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it."
+                "text": "I used Claude Design to prototype the chat’s interactions and layouts, because I could simulate typing and chatting with the agent while I iterated on the designs. The four experiments below all shipped:"
               }
             ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-6-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Markdown"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-0-s1",
+                "marks": [],
+                "text": " in replies: headings, lists, inline code, tables and links."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-6-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Code and terminal"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-1-s1",
+                "marks": [],
+                "text": " blocks: a live terminal, code with its filename, and diffs."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-6-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "The tool list, expanded:"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-2-s1",
+                "marks": [],
+                "text": " each tool with an icon and how long it took, and steps still running."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-7-b-6-3",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-3-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Questions in the prompt bar:"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-7-b-6-3-s1",
+                "marks": [],
+                "text": " when the agent needs an answer, the bar turns into options to pick from."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
           },
           {
             "_type": "mediaImage",
             "_key": "newly-s-7-b-7",
-            "localAssetKey": "sim-portrait",
-            "alt": "The Newly workspace on a pale yellow-green wallpaper: the sidebar, a new chat, and the preview panel with the simulator’s backplate and control rail out",
-            "caption": "The controls out, in the preview panel.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-7-b-8",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-8-s",
-                "marks": [],
-                "text": "The panel works in landscape too."
-              }
-            ]
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-7-b-9",
-            "localAssetKey": "sim-landscape",
-            "alt": "The Newly workspace with a landscape iPhone simulator in the preview panel, its backplate expanded and the control rail on the right",
-            "caption": "In landscape, the rail stays on the right.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-7-b-10",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-10-s",
-                "marks": [],
-                "text": "A clearer picker"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-7-b-11",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-11-s",
-                "marks": [],
-                "text": "The simulator picker went through eight versions. Tester feedback and my own critique pointed to two problems:"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-7-b-12-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-12-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Unclear what was selected →"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-12-0-s1",
-                "marks": [],
-                "text": " Cloud and Local got their own column, and the columns got labels: Type, Device, Version."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-7-b-12-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-12-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Unclear what Apply did →"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-7-b-12-1-s1",
-                "marks": [],
-                "text": " it re-runs the app, so Apply became Apply & Run."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "mediaImage",
-            "_key": "newly-s-7-b-13",
-            "localAssetKey": "picker-versions",
-            "alt": "Four versions of the iOS simulator picker, from a footer Cloud/Local toggle and an Apply button to labelled Type, Device and Version columns with Apply & Run",
-            "caption": "Four of the eight versions.",
+            "localAssetKey": "chat-experiments",
+            "alt": "Four Newly chat experiments as selected frames on a dot grid: markdown in a reply, code and terminal blocks, the expanded tool list, and a question in the prompt bar",
+            "caption": "The four chat experiments in Claude Design.",
             "size": "full"
           }
         ]
@@ -1701,8 +1582,8 @@
       {
         "_type": "projectSection",
         "_key": "newly-section-8",
-        "title": "Craft",
-        "heading": "Glass, corners, shadows",
+        "title": "Simulators",
+        "heading": "One panel for every simulator",
         "content": [
           {
             "_type": "block",
@@ -1714,126 +1595,230 @@
                 "_type": "span",
                 "_key": "newly-s-8-b-0-s",
                 "marks": [],
-                "text": "Some of the work doesn’t show up as a feature at all. It’s in the visual details that run through the whole workspace and shape how Newly feels to use. Here’s where most of the attention went:"
+                "text": "Nothing beats seeing your app actually run. The simulators panel sits in the preview panel and shows two things: what the agent is testing on its own simulator, and your own simulator for trying the app yourself, on iOS, Android or the web."
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-8-b-1-0",
+            "_key": "newly-s-8-b-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-8-b-1-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Glass."
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-0-s1",
+                "_key": "newly-s-8-b-1-s",
                 "marks": [],
-                "text": " I wanted your wallpaper to shine through the workspace nicely, so I played with different tinting methods until the blur tint felt right."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-8-b-1-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Corners"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-1-s1",
-                "marks": [],
-                "text": " are concentric, so shapes inside each other feel like they belong together, and everything lines up. They’re also smoothed, which makes the whole thing feel more polished."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-8-b-1-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Shadows"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-2-s1",
-                "marks": [],
-                "text": " are used lightly, just enough to give the important things a sense of depth."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-8-b-1-3",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-3-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Colour"
-              },
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-1-3-s1",
-                "marks": [],
-                "text": " is held back in the workspace. Blue only marks the active mode, the main action and anything running, so your own app stands out."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "newly-s-8-b-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "newly-s-8-b-2-s",
-                "marks": [],
-                "text": "Together, it all feels crisp."
+                "text": "Both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
               }
             ]
           },
           {
             "_type": "mediaImage",
+            "_key": "newly-s-8-b-2",
+            "localAssetKey": "sim-switcher",
+            "alt": "The switcher under the Newly simulator: iOS, Android and web tabs open on the left, with Agent and Media collapsed next to them",
+            "caption": "Your simulators open, with Agent and Media folded away.",
+            "size": "content"
+          },
+          {
+            "_type": "block",
             "_key": "newly-s-8-b-3",
-            "localAssetKey": "craft",
-            "alt": "Four close-ups of Newly: a smoothed corner, glass panes with the wallpaper coming through, a window over a blue wallpaper, and the Build, Plan and Ask control next to the send button, with nested corners and a soft shadow",
-            "caption": "Smoothed corners, the wallpaper through the glass, and concentric corners with light shadows.",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-3-s",
+                "marks": [],
+                "text": "Controls when you need them"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-4",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-4-s",
+                "marks": [],
+                "text": "The simulator also comes with a lot of controls, but you don’t always need them. So they’re hidden. Two small dots on the side of the phone hint that there’s something there to hover."
+              }
+            ]
+          },
+          {
+            "_type": "mediaGallery",
+            "_key": "newly-s-8-b-5",
+            "caption": "Two dots at rest. On hover, the backplate expands with the controls.",
+            "arrows": true,
+            "images": [
+              {
+                "_type": "image",
+                "_key": "newly-s-8-b-5-0",
+                "localAssetKey": "sim-resting",
+                "alt": "The Newly preview panel with an iPhone simulator and two small dots beside the phone",
+                "label": "Resting"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-8-b-5-1",
+                "localAssetKey": "sim-hover",
+                "alt": "The same preview panel on hover: a backplate behind the phone has expanded, with a rail of controls on its right",
+                "label": "On hover"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-6",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-6-s",
+                "marks": [],
+                "text": "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it."
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "newly-s-8-b-7",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "sim-hover-clip"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "sim-hover-clip-poster"
+            },
+            "autoplay": true,
+            "caption": "The controls coming out on hover, in the preview panel.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-8",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-8-s",
+                "marks": [],
+                "text": "The panel works in landscape too."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-8-b-9",
+            "localAssetKey": "sim-landscape",
+            "alt": "The Newly workspace with a landscape iPhone simulator in the preview panel, its backplate expanded and the control rail on the right",
+            "caption": "In landscape, the rail stays on the right.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-10",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-10-s",
+                "marks": [],
+                "text": "A clearer picker"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-11",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-11-s",
+                "marks": [],
+                "text": "The simulator picker went through eight versions. Tester feedback and my own critique pointed to two problems:"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-12-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-12-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Unclear what was selected →"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-12-0-s1",
+                "marks": [],
+                "text": " Cloud and Local got their own column, and the columns got labels: Type, Device, Version."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-8-b-12-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-12-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Unclear what Apply did →"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-8-b-12-1-s1",
+                "marks": [],
+                "text": " it re-runs the app, so Apply became Apply & Run."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-8-b-13",
+            "localAssetKey": "picker-versions",
+            "alt": "Four versions of the iOS simulator picker, from a footer Cloud/Local toggle and an Apply button to labelled Type, Device and Version columns with Apply & Run",
+            "caption": "Four of the eight versions.",
+            "size": "full"
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "newly-s-8-b-14",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "device-picker"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "device-picker-poster"
+            },
+            "autoplay": true,
+            "caption": "The final picker. Scroll the Device and Version columns, then Apply & Run.",
             "size": "full"
           }
         ]
@@ -1841,8 +1826,8 @@
       {
         "_type": "projectSection",
         "_key": "newly-section-9",
-        "title": "Also shipped",
-        "heading": "Deploy and web",
+        "title": "Craft",
+        "heading": "Glass, corners, shadows",
         "content": [
           {
             "_type": "block",
@@ -1854,7 +1839,7 @@
                 "_type": "span",
                 "_key": "newly-s-9-b-0-s",
                 "marks": [],
-                "text": "Building an app is only half the job; at some point it has to ship. Deploy is where your app leaves Newly, whether it’s headed to TestFlight and the App Store, Android or the web. Newly also runs in the browser, so you can get back to your projects without the desktop app. I designed and built the screens for both, and they’re live."
+                "text": "Some of the work doesn’t show up as a feature at all. It’s in the visual details that run through the whole workspace and shape how Newly feels to use. Here’s where most of the attention went:"
               }
             ]
           },
@@ -1870,13 +1855,13 @@
                 "marks": [
                   "strong"
                 ],
-                "text": "Deploy"
+                "text": "Glass."
               },
               {
                 "_type": "span",
                 "_key": "newly-s-9-b-1-0-s1",
                 "marks": [],
-                "text": " groups destinations by platform. The App Store card shows a short checklist and the details already filled in."
+                "text": " I wanted your wallpaper to shine through the workspace nicely, so I played with different tinting methods until the blur tint felt right."
               }
             ],
             "listItem": "bullet",
@@ -1894,50 +1879,95 @@
                 "marks": [
                   "strong"
                 ],
-                "text": "The web app"
+                "text": "Corners"
               },
               {
                 "_type": "span",
                 "_key": "newly-s-9-b-1-1-s1",
                 "marks": [],
-                "text": " opens with a “Pick up where you left off” card to reopen your last project."
+                "text": " are concentric, so shapes inside each other feel like they belong together, and everything lines up. They’re also smoothed, which makes the whole thing feel more polished."
               }
             ],
             "listItem": "bullet",
             "level": 1
           },
           {
-            "_type": "mediaGallery",
+            "_type": "block",
+            "_key": "newly-s-9-b-1-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-9-b-1-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Shadows"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-9-b-1-2-s1",
+                "marks": [],
+                "text": " are used lightly, just enough to give the important things a sense of depth."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-9-b-1-3",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-9-b-1-3-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Colour"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-9-b-1-3-s1",
+                "marks": [],
+                "text": " is held back in the workspace. Blue only marks the active mode, the main action and anything running, so your own app stands out."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
             "_key": "newly-s-9-b-2",
-            "caption": "The Deploy hub, the App Store release card and the web welcome screen.",
-            "images": [
+            "style": "normal",
+            "markDefs": [],
+            "children": [
               {
-                "_type": "image",
-                "_key": "newly-s-9-b-2-0",
-                "localAssetKey": "deploy-hub",
-                "alt": "The Newly Deploy hub with iOS, Android and Web destinations"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-9-b-2-1",
-                "localAssetKey": "deploy-release",
-                "alt": "The App Store release card with a checklist and an Automatically Completed list"
-              },
-              {
-                "_type": "image",
-                "_key": "newly-s-9-b-2-2",
-                "localAssetKey": "web-welcome",
-                "alt": "Newly on the web: the welcome screen with a filled prompt and a Pick up where you left off card"
+                "_type": "span",
+                "_key": "newly-s-9-b-2-s",
+                "marks": [],
+                "text": "Together, it all feels crisp."
               }
             ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-9-b-3",
+            "localAssetKey": "craft",
+            "alt": "Four close-ups of Newly: a smoothed corner, glass panes with the wallpaper coming through, a window over a blue wallpaper, and the Build, Plan and Ask control next to the send button, with nested corners and a soft shadow",
+            "caption": "Smoothed corners, the wallpaper through the glass, and concentric corners with light shadows.",
+            "size": "full"
           }
         ]
       },
       {
         "_type": "projectSection",
         "_key": "newly-section-10",
-        "title": "Outcome",
-        "heading": "Results and lessons",
+        "title": "Design system",
+        "heading": "From atoms to screens",
         "content": [
           {
             "_type": "block",
@@ -1949,7 +1979,7 @@
                 "_type": "span",
                 "_key": "newly-s-10-b-0-s",
                 "marks": [],
-                "text": "The workspace, onboarding, the prompt bar and its states, the new chat features, the deploy flow and the web app are all live."
+                "text": "Behind the screens is a small set of parts that repeat everywhere. I pulled them out of the final designs and sorted them the atomic way, from foundations up to whole parts of the workspace. Everything you can click comes with rest, hover and pressed states."
               }
             ]
           },
@@ -1963,19 +1993,309 @@
                 "_type": "span",
                 "_key": "newly-s-10-b-1-s",
                 "marks": [],
+                "text": "Foundations"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-2-s",
+                "marks": [],
+                "text": "Colour, type, spacing, corners, shadows, glass and icons. Most of the interface is black at different strengths on white glass, and each mode gets its own colour. Type is Inter from 12 to 16 px, and the icons are Phosphor."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-10-b-3",
+            "localAssetKey": "ds-foundations",
+            "alt": "Newly foundations: mode and ink colours, black at eight strengths on glass, window controls and white surfaces; the Inter type scale; spacing from 2 to 48 and corner radii from 4 to 52; four shadow levels and glass; and the icon set",
+            "caption": "Colour, type, spacing, radius, elevation and icons.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-4",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-4-s",
+                "marks": [],
+                "text": "Atoms"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-5",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-5-s",
+                "marks": [],
+                "text": "The smallest parts: buttons, the mode switch, platform tabs, the effort control, chips, selectors and the app’s identity."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-10-b-6",
+            "localAssetKey": "ds-atoms",
+            "alt": "Newly atoms: primary, ghost, icon, send, add and voice buttons at rest, on hover and pressed; the mode switch, platform tabs, effort control and picker row; suggestion chips and selectors; the avatar, project and Newly glyphs and window controls",
+            "caption": "Buttons at rest, on hover and pressed, then switches, tabs, chips and identity.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-7",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-7-s",
+                "marks": [],
+                "text": "Molecules"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-8",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-8-s",
+                "marks": [],
+                "text": "Atoms put together into rows and bubbles: sidebar and session rows, menus and their options, and the parts of a conversation."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-10-b-9",
+            "localAssetKey": "ds-molecules",
+            "alt": "Newly molecules: sidebar rows at rest, hovered and selected, session rows, the project header and profile; the + menu with a hovered row and the effort and model menu; the chat header, user bubbles and the agent’s reply with its folded work",
+            "caption": "Sidebar rows, menus and the conversation.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-10",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-10-s",
+                "marks": [],
+                "text": "Organisms"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-11",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-11-s",
+                "marks": [],
+                "text": "Molecules put together into the sidebar, the start screen prompt, and the prompt bar with its menus."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-10-b-12",
+            "localAssetKey": "ds-organisms",
+            "alt": "Newly organisms: the full sidebar, the start screen prompt with its suggestion chips, and the prompt bar with the + menu and the effort and model menu open",
+            "caption": "The sidebar, the start screen prompt, and the bar with its menus.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-10-b-13",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-10-b-13-s",
+                "marks": [],
+                "text": "States in motion"
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "newly-s-10-b-14",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "ds-states"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "ds-states-poster"
+            },
+            "autoplay": true,
+            "caption": "Hover and press on buttons, the mode switch, sidebar rows, menu rows and chips.",
+            "size": "full"
+          }
+        ]
+      },
+      {
+        "_type": "projectSection",
+        "_key": "newly-section-11",
+        "title": "Also shipped",
+        "heading": "Deploy and web",
+        "content": [
+          {
+            "_type": "block",
+            "_key": "newly-s-11-b-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-11-b-0-s",
+                "marks": [],
+                "text": "Building an app is only half the job; at some point it has to ship. Deploy is where your app leaves Newly, whether it’s headed to TestFlight and the App Store, Android or the web. Newly also runs in the browser, so you can get back to your projects without the desktop app. I designed and built the screens for both, and they’re live."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-11-b-1-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-11-b-1-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Deploy"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-11-b-1-0-s1",
+                "marks": [],
+                "text": " groups destinations by platform. The App Store card shows a short checklist and the details already filled in."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-11-b-1-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-11-b-1-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "The web app"
+              },
+              {
+                "_type": "span",
+                "_key": "newly-s-11-b-1-1-s1",
+                "marks": [],
+                "text": " opens with a “Pick up where you left off” card to reopen your last project."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaGallery",
+            "_key": "newly-s-11-b-2",
+            "caption": "The Deploy hub, the App Store release card and the web welcome screen.",
+            "images": [
+              {
+                "_type": "image",
+                "_key": "newly-s-11-b-2-0",
+                "localAssetKey": "deploy-hub",
+                "alt": "The Newly Deploy hub with iOS, Android and Web destinations"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-11-b-2-1",
+                "localAssetKey": "deploy-release",
+                "alt": "The App Store release card with a checklist and an Automatically Completed list"
+              },
+              {
+                "_type": "image",
+                "_key": "newly-s-11-b-2-2",
+                "localAssetKey": "web-welcome",
+                "alt": "Newly on the web: the welcome screen with a filled prompt and a Pick up where you left off card"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "projectSection",
+        "_key": "newly-section-12",
+        "title": "Outcome",
+        "heading": "Results and lessons",
+        "content": [
+          {
+            "_type": "block",
+            "_key": "newly-s-12-b-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-12-b-0-s",
+                "marks": [],
+                "text": "The workspace, onboarding, the prompt bar and its states, the new chat features, the deploy flow and the web app are all live."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "newly-s-12-b-1",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "newly-s-12-b-1-s",
+                "marks": [],
                 "text": "What feedback changed"
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-2-0",
+            "_key": "newly-s-12-b-2-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-2-0-s",
+                "_key": "newly-s-12-b-2-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -1983,7 +2303,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-2-0-s1",
+                "_key": "newly-s-12-b-2-0-s1",
                 "marks": [],
                 "text": " chat over the board, one sidebar instead of two, and Apply & Run in the simulator picker."
               }
@@ -1993,13 +2313,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-2-1",
+            "_key": "newly-s-12-b-2-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-2-1-s",
+                "_key": "newly-s-12-b-2-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -2007,7 +2327,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-2-1-s1",
+                "_key": "newly-s-12-b-2-1-s1",
                 "marks": [],
                 "text": " people stopped getting stuck on the simulator picker."
               }
@@ -2017,13 +2337,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-3",
+            "_key": "newly-s-12-b-3",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-3-s",
+                "_key": "newly-s-12-b-3-s",
                 "marks": [],
                 "text": "What I learned"
               }
@@ -2031,13 +2351,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-4-0",
+            "_key": "newly-s-12-b-4-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-4-0-s",
+                "_key": "newly-s-12-b-4-0-s",
                 "marks": [],
                 "text": "Designing for an agent is mostly states, not screens."
               }
@@ -2047,13 +2367,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-4-1",
+            "_key": "newly-s-12-b-4-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-4-1-s",
+                "_key": "newly-s-12-b-4-1-s",
                 "marks": [],
                 "text": "A good idea can still be wrong for the timeline. The board may come back."
               }
@@ -2063,13 +2383,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-5",
+            "_key": "newly-s-12-b-5",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-5-s",
+                "_key": "newly-s-12-b-5-s",
                 "marks": [],
                 "text": "Summary"
               }
@@ -2077,13 +2397,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-6",
+            "_key": "newly-s-12-b-6",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-6-s",
+                "_key": "newly-s-12-b-6-s",
                 "marks": [],
                 "text": "One prompt in Newly drives sessions, a simulator, models and App Store releases, for technical and non-technical people. As the only designer, I designed the workspace around that prompt bar, from onboarding to the preview panel. I also built parts of the frontend and prototyped the chat and much of the onboarding in Claude Design."
               }
@@ -2091,13 +2411,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-10-b-7",
+            "_key": "newly-s-12-b-7",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-10-b-7-s",
+                "_key": "newly-s-12-b-7-s",
                 "marks": [],
                 "text": "Feedback and the team’s priorities changed the plan more than once along the way. What shipped helped grow Newly’s revenue."
               }
@@ -2299,13 +2619,6 @@
       ],
       "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583)."
     },
-    "sim-portrait": {
-      "path": "assets/newly-cs2-sim-portrait.png",
-      "sourceNodeIds": [
-        "336:7832"
-      ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens."
-    },
     "sim-landscape": {
       "path": "assets/newly-cs2-sim-landscape.png",
       "sourceNodeIds": [
@@ -2354,6 +2667,137 @@
         "336:8149"
       ],
       "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through)."
+    },
+    "sketch-board": {
+      "path": "assets/newly-cs3-sketch-board.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The desktop app sketches (start screen, New Ideas board, sessions layout), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-deploy": {
+      "path": "assets/newly-cs3-sketch-deploy.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The deploy sketches (Deploy page and the six App Deploy steps), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-sim": {
+      "path": "assets/newly-cs3-sketch-sim.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-nav": {
+      "path": "assets/newly-cs3-sketch-nav.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The navigation sketches (chat open and folded, the tab rail and project switcher), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sidebar-collapse": {
+      "path": "assets/newly-cs3-sidebar-collapse.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:8881"
+      ],
+      "note": "Expanded window 336:8149 to the collapsed layout 336:8881 and back. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "sidebar-collapse-poster": {
+      "path": "assets/newly-cs3-sidebar-collapse-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "mode-switch": {
+      "path": "assets/newly-cs3-mode-switch.mp4",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The start screen prompt from 338:11493 switching Build, Plan and Ask, then typing. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "mode-switch-poster": {
+      "path": "assets/newly-cs3-mode-switch-poster.jpg",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "device-picker": {
+      "path": "assets/newly-cs3-device-picker.mp4",
+      "sourceNodeIds": [
+        "336:8467",
+        "338:11623",
+        "338:12045"
+      ],
+      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "device-picker-poster": {
+      "path": "assets/newly-cs3-device-picker-poster.jpg",
+      "sourceNodeIds": [
+        "336:8467"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "ds-foundations": {
+      "path": "assets/newly-cs3-ds-foundations.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-atoms": {
+      "path": "assets/newly-cs3-ds-atoms.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493",
+        "338:12045"
+      ],
+      "note": "The atoms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-molecules": {
+      "path": "assets/newly-cs3-ds-molecules.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The molecules board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-organisms": {
+      "path": "assets/newly-cs3-ds-organisms.jpg",
+      "sourceNodeIds": [
+        "336:8149",
+        "338:11493",
+        "284:29443"
+      ],
+      "note": "The organisms board. Components taken from the final screens and rebuilt in HTML at 2x, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-states": {
+      "path": "assets/newly-cs3-ds-states.mp4",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493"
+      ],
+      "note": "Hover and press states across buttons, the mode switch, sidebar rows, menu rows and chips. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "ds-states-poster": {
+      "path": "assets/newly-cs3-ds-states-poster.jpg",
+      "sourceNodeIds": [
+        "284:29443"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "sim-hover-clip": {
+      "path": "assets/newly-cs3-sim-hover.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:7832"
+      ],
+      "note": "Resting 336:8149 to hover 336:7832 and back. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills (nothing outside the panel changes between the two frames). Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "sim-hover-clip-poster": {
+      "path": "assets/newly-cs3-sim-hover-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
     }
   }
 }
