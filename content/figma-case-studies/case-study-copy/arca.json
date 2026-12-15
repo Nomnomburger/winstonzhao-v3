@@ -368,7 +368,7 @@
             "alt": "Two hand-drawn phone screens: Home with Your box, Art form arriving 28th March, Discover more and a Scan button, and the Art form page with a video, an order tracker from order received to shipping to delivered, Shipping to and Change address",
             "caption": "Home and the art form’s page, on paper."
           },
-          "In low fidelity, the whole flow fit in seven screens, from Welcome to Completion, each with one idea, like a catalogue-first Home, a kit page that paired the craft’s story with the order status, unlocking the kit by typing its code, reading the materials before starting and seeing several steps at once. The final direction kept the seven screens and reworked most of them.",
+          "In low fidelity, the whole flow fit in seven screens, from Welcome to Completion, each with one idea, like a catalogue-first Home, a Rogan Art page that paired the craft’s story with the order status, unlocking the kit by typing its code, reading the materials before starting and seeing several steps at once. The final direction kept the seven screens and reworked most of them.",
           "Home now leads with My Kits, and Discover more is one tap away. The Rogan Art card shows the delivery, and Scan Kit sits at the bottom of Home and the Rogan Art page, so you can go straight to the scanner from Home. The Rogan Art page explains the scan in three steps.",
           {
             "image": "wire-home",
@@ -425,7 +425,7 @@
               }
             ]
           },
-          "The low-fidelity guide listed the steps so you could compare them at a glance. The final direction shows one step at a time, with a progress bar, a photo and a pro tip, and your progress saves automatically. The finish adds three articles to learn more about Rogan art before Done.",
+          "The low-fidelity guide listed the steps so you could compare them at a glance. The final direction shows one step at a time, with a progress bar, a photo and a pro tip, and your progress saves automatically. The finish adds three articles about Rogan art above Done.",
           {
             "image": "wire-guide",
             "alt": "The guided step and the finish as wireframes, in low fidelity and in the final direction: a list of steps becomes one step with a progress bar and a pro tip, and Kit complete! gains three articles under Learn more about this art form",
@@ -782,7 +782,7 @@
         "605:1135",
         "605:1152"
       ],
-      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. The A, B and C alternative routes (605:931, 605:932, 605:933), four screens each, one route per row with its title as a label. The trade-offs in the copy are from each route’s “Design trade-off” card; the frame’s subtitle (601:48971) reads “Three reconstructed alternatives followed by the final direction, mapped from the finished app.”, so the copy doesn’t say when they were made."
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. The A, B and C alternative routes (605:931, 605:932, 605:933), four screens each, one route per row with its title as a label. The trade-offs in the copy are from each route’s “DESIGN TRADE-OFF” card (605:940, 605:1019, 605:1094); the frame’s subtitle (601:48971) reads “Three reconstructed alternatives followed by the final direction, mapped from the finished app.”, so the copy doesn’t say when they were made."
     },
     "clip-card": {
       "path": "assets/arca-cs4-clip-card.mp4",
@@ -790,7 +790,7 @@
         "601:620",
         "601:826"
       ],
-      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Home → Rogan Art → back. Fixes the recording’s doubled title and delivery row and the clipped description: the title moves as one layer and the description reflows line by line. The Home header and category chips fade before the card’s edge passes over them, so nothing is cut off on the way back."
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Home → Rogan Art → back. Fixes the recording’s doubled title and delivery row and the clipped description: the title moves as one layer and the description reflows line by line. The Home header and category chips fade before the card’s edge passes over them, the Ready to start panel shows only once both cards have cleared its text, and the tap ring rides with the back button, so nothing is cut off or left behind."
     },
     "clip-card-poster": {
       "path": "assets/arca-cs4-clip-card.jpg",
@@ -806,7 +806,7 @@
         "601:1395",
         "601:894"
       ],
-      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Rogan Art → Scan (the Scan Kit pill morphs into the shutter, Figma’s 2x spring) → the kit page slides up. Fixes the recording’s duplicate status bar and doubled text: the page dims to black before the camera fades in, so the two status bars cross-fade in place and no text overlaps; the status bar then rides up with the camera as the kit page (601:894, whose status bar is hidden in Figma) slides over it."
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Rogan Art → Scan (the Scan Kit pill morphs into the shutter, Figma’s 2x spring) → the kit page slides up. Fixes the recording’s duplicate status bar and doubled text: the page dims to black before the camera fades in, so the two status bars cross-fade in place and no text overlaps; the status bar then rides up with the camera as the kit page (601:894, whose status bar is hidden in Figma) slides over it, covering the tap ring with it."
     },
     "clip-scan-poster": {
       "path": "assets/arca-cs4-clip-scan.jpg",
@@ -818,12 +818,13 @@
     "clip-guide": {
       "path": "assets/arca-cs4-clip-guide.mp4",
       "sourceNodeIds": [
+        "601:894",
         "601:988",
         "601:1059",
         "601:1130",
         "601:1201"
       ],
-      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, fade out before the header grows over them, and the materials arrow fades while it crosses the Materials heading. These frames’ status bars are hidden in Figma, so the clip has none."
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, fade out before the header grows over them, the materials arrow fades while it crosses the Materials heading, the heading and arrow fade before they slide under the home indicator, and the Start Creating tap ring rides down with the button. These frames’ status bars are hidden in Figma, so the clip has none."
     },
     "clip-guide-poster": {
       "path": "assets/arca-cs4-clip-guide.jpg",
