@@ -55,7 +55,7 @@
     "coverImage": {
       "_type": "image",
       "localAssetKey": "cover",
-      "alt": "An iPhone showing the Arca home screen: a delivered Rogan Art kit card and a Scan Kit button"
+      "alt": "An iPhone leaning against a wall on a wooden shelf, showing the Arca home screen with a Rogan Art kit in transit and a Scan Kit button"
     },
     "hero": [
       {
@@ -934,8 +934,8 @@
       {
         "_type": "projectSection",
         "_key": "arca-section-6",
-        "title": "Scan",
-        "heading": "Scan to start",
+        "title": "Wireframes",
+        "heading": "Finding the flow",
         "content": [
           {
             "_type": "block",
@@ -947,45 +947,29 @@
                 "_type": "span",
                 "_key": "arca-s-6-b-0-s",
                 "marks": [],
-                "text": "Scan Kit is the main button on the home screen and the Rogan Art page, and it’s there for a reason: scanning the box unlocks the guide, so opening the box becomes the start of the experience."
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-6-b-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-6-b-1-s",
-                "marks": [],
-                "text": "In our flow, Sarah downloads the app before her box arrives. Until it does, the Rogan Art page tracks it. Once it’s delivered, the same page explains the scan in three steps: press Scan Kit, point your camera at the box, unlock step-by-step instructions."
+                "text": "Two of the paper sketches show Home and the art form’s page. Home has your box, “Arriving 28th March”, with Discover more underneath and a Scan button. The art form’s page has a video, then the order’s progress from received to shipping to delivered, and a way to change the address."
               }
             ]
           },
           {
             "_type": "mediaImage",
+            "_key": "arca-s-6-b-1",
+            "localAssetKey": "sketch",
+            "alt": "Two hand-drawn phone screens: Home with Your box, Art form arriving 28th March, Discover more and a Scan button, and the Art form page with a video, an order tracker from order received to shipping to delivered, Shipping to and Change address",
+            "caption": "Home and the art form’s page, on paper.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
             "_key": "arca-s-6-b-2",
-            "localAssetKey": "delivery",
-            "alt": "Two iPhones: the Rogan Art page with an In transit shipping bar, and the same page once delivered, with Ready to start this project? and three steps to scan the kit",
-            "caption": "The Rogan Art page while the box is on its way, and once it’s arrived.",
-            "size": "full",
-            "labels": [
+            "style": "normal",
+            "markDefs": [],
+            "children": [
               {
-                "_type": "imageLabel",
-                "_key": "arca-s-6-b-2-l0",
-                "text": "In transit",
-                "x": 0.358,
-                "y": 0.0434
-              },
-              {
-                "_type": "imageLabel",
-                "_key": "arca-s-6-b-2-l1",
-                "text": "Delivered",
-                "x": 0.642,
-                "y": 0.0434
+                "_type": "span",
+                "_key": "arca-s-6-b-2-s",
+                "marks": [],
+                "text": "In low fidelity, the whole flow fit in seven screens, from Welcome to Completion, each with one idea, like a catalogue-first Home, a Rogan Art page that paired the craft’s story with the order status, unlocking the kit by typing its code, reading the materials before starting and seeing several steps at once. The final direction kept the seven screens and reworked most of them."
               }
             ]
           },
@@ -999,17 +983,47 @@
                 "_type": "span",
                 "_key": "arca-s-6-b-3-s",
                 "marks": [],
-                "text": "Scanning opens the camera, with “Can’t scan? Enter code” underneath. After the scan, the kit opens: Start Creating, then the materials, split into what’s provided in the kit and what you bring yourself."
+                "text": "Home now leads with My Kits, and Discover more is one tap away. The Rogan Art card shows the delivery, and Scan Kit sits at the bottom of Home and the Rogan Art page, so you can go straight to the scanner from Home. The Rogan Art page explains the scan in three steps."
               }
             ]
           },
           {
             "_type": "mediaImage",
             "_key": "arca-s-6-b-4",
-            "localAssetKey": "scan",
-            "alt": "Two iPhones: the camera pointed at the Arca box with a shutter button and Can’t scan? Enter code, then the Rogan Art kit page with Start Creating and Materials",
-            "caption": "Scan the box, and the kit opens.",
-            "size": "full"
+            "localAssetKey": "wire-home",
+            "alt": "Home and the Rogan Art page as wireframes, each in low fidelity and in the final direction: Explore art kits with category chips becomes My Kits and Discover more with a Scan Kit button, and the Rogan Art page gains Ready to start this project? and Scan Kit",
+            "caption": "Home and the Rogan Art page.",
+            "size": "full",
+            "labels": [
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-4-l0",
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-4-l1",
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-4-l2",
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-4-l3",
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
           },
           {
             "_type": "block",
@@ -1021,7 +1035,242 @@
                 "_type": "span",
                 "_key": "arca-s-6-b-5-s",
                 "marks": [],
-                "text": "The brainstorm went one step further: the QR code could open an AR view. We kept that as an idea for later."
+                "text": "Unlocking flipped around. The low-fidelity screen asked for the code printed on the box, with the camera as a fallback. The final one points the camera at the box first, and the code moves to “Can’t scan? Enter code”. The materials checklist became two lists: what’s provided in the kit and what you bring yourself."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-6-b-6",
+            "localAssetKey": "wire-unlock",
+            "alt": "Unlocking and project prep as wireframes, in low fidelity and in the final direction: a kit code field becomes a camera scan area with Can’t scan? Enter code, and a materials checklist becomes Provided in the kit and Bring your own",
+            "caption": "Unlocking the kit and getting ready.",
+            "size": "full",
+            "labels": [
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-6-l0",
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-6-l1",
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-6-l2",
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-6-l3",
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-7",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-7-s",
+                "marks": [],
+                "text": "The low-fidelity guide listed the steps so you could compare them at a glance. The final direction shows one step at a time, with a progress bar, a photo and a pro tip, and your progress saves automatically. The finish adds three articles about Rogan art above Done."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-6-b-8",
+            "localAssetKey": "wire-guide",
+            "alt": "The guided step and the finish as wireframes, in low fidelity and in the final direction: a list of steps becomes one step with a progress bar and a pro tip, and Kit complete! gains three articles under Learn more about this art form",
+            "caption": "The guide and the finish.",
+            "size": "full",
+            "labels": [
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-8-l0",
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-8-l1",
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-8-l2",
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-8-l3",
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-9",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-9-s",
+                "marks": [],
+                "text": "Other routes"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-10",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-10-s",
+                "marks": [],
+                "text": "Three other routes through the flow each came with a trade-off:"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-11-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Browse before signing up."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-0-s1",
+                "marks": [],
+                "text": " The account prompt moves to Save kit. Exploring has less friction, but it needs guest browsing and has to keep the chosen kit through signup."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-11-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Start from the kit box."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-1-s1",
+                "marks": [],
+                "text": " Scan Kit comes first, on the welcome screen, and leads straight to prep. It’s faster for kit owners, but the welcome screen has to serve two different intents."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-11-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Pause and pick up later."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-11-2-s1",
+                "marks": [],
+                "text": " A maker can save and exit mid-step, then resume from My Kits. Recovery is visible, but progress has to tell the current step apart from finished ones."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-6-b-12",
+            "localAssetKey": "wire-routes",
+            "alt": "Three rows of four wireframes. Browse before signing up: guest catalogue, kit preview, account prompt and saved kit. Start from the kit box: direct entry, camera scan, manual code fallback and kit unlocked. Pause and pick up later: a step in progress, pause confirmation, continue making on My Kits and the restored step",
+            "caption": "Three other routes through the flow.",
+            "size": "full",
+            "labels": [
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-12-l0",
+                "text": "Browse before signing up",
+                "x": 0.5,
+                "y": 0.0219
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-12-l1",
+                "text": "Start from the kit box",
+                "x": 0.5,
+                "y": 0.3563
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-6-b-12-l2",
+                "text": "Pause and pick up later",
+                "x": 0.5,
+                "y": 0.6908
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-6-b-13",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-6-b-13-s",
+                "marks": [],
+                "text": "The final direction starts with signing up or logging in, separates My Kits from Discover more, and keeps Scan Kit on Home and the Rogan Art page."
               }
             ]
           }
@@ -1030,8 +1279,8 @@
       {
         "_type": "projectSection",
         "_key": "arca-section-7",
-        "title": "Guide",
-        "heading": "One step at a time",
+        "title": "Scan",
+        "heading": "Scan to start",
         "content": [
           {
             "_type": "block",
@@ -1043,137 +1292,47 @@
                 "_type": "span",
                 "_key": "arca-s-7-b-0-s",
                 "marks": [],
-                "text": "Everything so far leads here, to making the art. The guide walks you through the kit while the art stays in your hands, one step per screen:"
+                "text": "Scan Kit is the main button on the home screen and the Rogan Art page, and it’s there for a reason: scanning the box unlocks the guide, so opening the box becomes the start of the experience."
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "arca-s-7-b-1-0",
+            "_key": "arca-s-7-b-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-7-b-1-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "A progress bar"
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-0-s1",
+                "_key": "arca-s-7-b-1-s",
                 "marks": [],
-                "text": " across the top: Step 1 of 10."
+                "text": "In our flow, Sarah downloads the app before her box arrives. Until it does, the Rogan Art page tracks it. Once it’s delivered, the same page explains the scan in three steps: press Scan Kit, point your camera at the box, unlock step-by-step instructions."
               }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-7-b-1-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "One instruction,"
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-1-s1",
-                "marks": [],
-                "text": " with a photo to match."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-7-b-1-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "A pro tip,"
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-2-s1",
-                "marks": [],
-                "text": " like “Tight fabric makes smoother lines and cleaner designs.”"
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-7-b-1-3",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-3-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "“Your progress is saved automatically”"
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-3-s1",
-                "marks": [],
-                "text": " under the title. The button in the corner folds the guide away, back to the kit."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-7-b-1-4",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-4-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Next Step"
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-7-b-1-4-s1",
-                "marks": [],
-                "text": " at the bottom."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
+            ]
           },
           {
             "_type": "mediaImage",
             "_key": "arca-s-7-b-2",
-            "localAssetKey": "steps",
-            "alt": "Three iPhones showing the first three steps of the Rogan Art guide, each with a progress bar, one instruction, a photo, a pro tip and a Next Step button",
-            "caption": "The first three steps.",
-            "size": "full"
+            "localAssetKey": "delivery",
+            "alt": "Two iPhones: the Rogan Art page with an In transit shipping bar, and the same page once delivered, with Ready to start this project? and three steps to scan the kit",
+            "caption": "The Rogan Art page while the box is on its way, and once it’s arrived.",
+            "size": "full",
+            "labels": [
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-7-b-2-l0",
+                "text": "In transit",
+                "x": 0.358,
+                "y": 0.0434
+              },
+              {
+                "_type": "imageLabel",
+                "_key": "arca-s-7-b-2-l1",
+                "text": "Delivered",
+                "x": 0.642,
+                "y": 0.0434
+              }
+            ]
           },
           {
             "_type": "block",
@@ -1185,16 +1344,23 @@
                 "_type": "span",
                 "_key": "arca-s-7-b-3-s",
                 "marks": [],
-                "text": "The last screen celebrates with “Kit complete! Congratulations” and suggests three articles to learn more about the art form."
+                "text": "In the prototype, the kit card on Home opens into the Rogan Art page: its photo grows into the page’s header while the title and description move into place, and the back button folds it back into the card."
               }
             ]
           },
           {
-            "_type": "mediaImage",
+            "_type": "mediaVideo",
             "_key": "arca-s-7-b-4",
-            "localAssetKey": "done",
-            "alt": "An iPhone showing Kit complete! Congratulations over a Rogan art photo with confetti, a Done button and three articles under Learn more about this art form",
-            "caption": "The finish, with more to read about the craft.",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "clip-card"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "clip-card-poster"
+            },
+            "autoplay": true,
+            "caption": "Opening the Rogan Art page from Home, and back.",
             "size": "full"
           },
           {
@@ -1207,7 +1373,58 @@
                 "_type": "span",
                 "_key": "arca-s-7-b-5-s",
                 "marks": [],
-                "text": "The brainstorm also had a photo check: take a picture of your work to see if you’re on the right track. We kept that as a future idea too."
+                "text": "Scanning opens the camera, with “Can’t scan? Enter code” underneath. After the scan, the kit opens: Start Creating, then the materials, split into what’s provided in the kit and what you bring yourself."
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-7-b-6",
+            "localAssetKey": "scan",
+            "alt": "Two iPhones: the camera pointed at the Arca box with a shutter button and Can’t scan? Enter code, then the Rogan Art kit page with Start Creating and Materials",
+            "caption": "Scan the box, and the kit opens.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-7-b-7",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-7-b-7-s",
+                "marks": [],
+                "text": "Scan Kit turns into the camera’s shutter as the camera opens, and after the photo, the kit page slides up over it."
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "arca-s-7-b-8",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "clip-scan"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "clip-scan-poster"
+            },
+            "autoplay": true,
+            "caption": "Scan Kit becomes the shutter, then the kit opens.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-7-b-9",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-7-b-9-s",
+                "marks": [],
+                "text": "The brainstorm went one step further: the QR code could open an AR view. We kept that as an idea for later."
               }
             ]
           }
@@ -1216,8 +1433,8 @@
       {
         "_type": "projectSection",
         "_key": "arca-section-8",
-        "title": "Outcome",
-        "heading": "Results and lessons",
+        "title": "Guide",
+        "heading": "One step at a time",
         "content": [
           {
             "_type": "block",
@@ -1229,117 +1446,159 @@
                 "_type": "span",
                 "_key": "arca-s-8-b-0-s",
                 "marks": [],
-                "text": "We won Best Pitch at the UXL Designathon 2025, and the story is what carried it. We built the pitch around Sarah, and near the end, our script comes back to her: “With Arca, Sarah has found a new hobby that excites her and reconnects her with her love of art.”"
+                "text": "Everything so far leads here, to making the art. The guide walks you through the kit while the art stays in your hands, one step per screen:"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-1-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "A progress bar"
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-0-s1",
+                "marks": [],
+                "text": " across the top: Step 1 of 10."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-1-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "One instruction,"
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-1-s1",
+                "marks": [],
+                "text": " with a photo to match."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-1-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "A pro tip,"
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-2-s1",
+                "marks": [],
+                "text": " like “Tight fabric makes smoother lines and cleaner designs.”"
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-1-3",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-3-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "“Your progress is saved automatically”"
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-3-s1",
+                "marks": [],
+                "text": " under the title. The button in the corner folds the guide away, back to the kit."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-1-4",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-4-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Next Step"
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-1-4-s1",
+                "marks": [],
+                "text": " at the bottom."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-8-b-2",
+            "localAssetKey": "steps",
+            "alt": "Three iPhones showing the first three steps of the Rogan Art guide, each with a progress bar, one instruction, a photo, a pro tip and a Next Step button",
+            "caption": "The first three steps.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-3",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-3-s",
+                "marks": [],
+                "text": "The last screen celebrates with “Kit complete! Congratulations” and suggests three articles to learn more about the art form."
               }
             ]
           },
           {
             "_type": "mediaImage",
-            "_key": "arca-s-8-b-1",
-            "localAssetKey": "solution",
-            "alt": "The solution slide from our pitch: the Arca kit, the app on a phone, knowledge cards, step-by-step guidance and the Arca logo",
-            "caption": "The solution slide from our pitch deck.",
-            "size": "full"
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-8-b-2",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-2-s",
-                "marks": [],
-                "text": "What I learned"
-              }
-            ]
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-8-b-3-0",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-0-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Reframe the prompt."
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-0-s1",
-                "marks": [],
-                "text": " A broad prompt gets easier once you turn it into words you can design for, like “traditional artists” and “our parents”."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-8-b-3-1",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-1-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Design the whole journey."
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-1-s1",
-                "marks": [],
-                "text": " The app was one touchpoint of many, next to the site, the email, the box and the card."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
-            "_key": "arca-s-8-b-3-2",
-            "style": "normal",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-2-s",
-                "marks": [
-                  "strong"
-                ],
-                "text": "Story wins the room."
-              },
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-3-2-s1",
-                "marks": [],
-                "text": " A clear story built around one person, Sarah, carried the pitch."
-              }
-            ],
-            "listItem": "bullet",
-            "level": 1
-          },
-          {
-            "_type": "block",
             "_key": "arca-s-8-b-4",
-            "style": "h3",
-            "markDefs": [],
-            "children": [
-              {
-                "_type": "span",
-                "_key": "arca-s-8-b-4-s",
-                "marks": [],
-                "text": "Summary"
-              }
-            ]
+            "localAssetKey": "done",
+            "alt": "An iPhone showing Kit complete! Congratulations over a Rogan art photo with confetti, a Done button and three articles under Learn more about this art form",
+            "caption": "The finish, with more to read about the craft.",
+            "size": "full"
           },
           {
             "_type": "block",
@@ -1351,19 +1610,192 @@
                 "_type": "span",
                 "_key": "arca-s-8-b-5-s",
                 "marks": [],
+                "text": "In the prototype, the guide moves as one piece. Start Creating shrinks the kit’s header into a bar above the first step, and the materials tuck away at the bottom. Next Step slides each step across, and at the end the header grows into the finish, with confetti."
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "arca-s-8-b-6",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "clip-guide"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "clip-guide-poster"
+            },
+            "autoplay": true,
+            "caption": "From Start Creating to Kit complete.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-8-b-7",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-8-b-7-s",
+                "marks": [],
+                "text": "The brainstorm also had a photo check: take a picture of your work to see if you’re on the right track. We kept that as a future idea too."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_type": "projectSection",
+        "_key": "arca-section-9",
+        "title": "Outcome",
+        "heading": "Results and lessons",
+        "content": [
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-0-s",
+                "marks": [],
+                "text": "We won Best Pitch at the UXL Designathon 2025, and the story is what carried it. We built the pitch around Sarah, and near the end, our script comes back to her: “With Arca, Sarah has found a new hobby that excites her and reconnects her with her love of art.”"
+              }
+            ]
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "arca-s-9-b-1",
+            "localAssetKey": "solution",
+            "alt": "The solution slide from our pitch: the Arca kit, the app on a phone, knowledge cards, step-by-step guidance and the Arca logo",
+            "caption": "The solution slide from our pitch deck.",
+            "size": "full"
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-2",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-2-s",
+                "marks": [],
+                "text": "What I learned"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-3-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-0-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Reframe the prompt."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-0-s1",
+                "marks": [],
+                "text": " A broad prompt gets easier once you turn it into words you can design for, like “traditional artists” and “our parents”."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-3-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-1-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Design the whole journey."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-1-s1",
+                "marks": [],
+                "text": " The app was one touchpoint of many, next to the site, the email, the box and the card."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-3-2",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-2-s",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Story wins the room."
+              },
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-3-2-s1",
+                "marks": [],
+                "text": " A clear story built around one person, Sarah, carried the pitch."
+              }
+            ],
+            "listItem": "bullet",
+            "level": 1
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-4",
+            "style": "h3",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-4-s",
+                "marks": [],
+                "text": "Summary"
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-5",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-5-s",
+                "marks": [],
                 "text": "Arca started from a broad designathon prompt. My team of three reframed it around traditional artists, our parents and making the art yourself, and turned it into a monthly kit that teaches one craft at a time, demoed with Rogan art from Gujarat, India."
               }
             ]
           },
           {
             "_type": "block",
-            "_key": "arca-s-8-b-6",
+            "_key": "arca-s-9-b-6",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-8-b-6-s",
+                "_key": "arca-s-9-b-6-s",
                 "marks": [],
                 "text": "I designed three parts of Sarah’s journey: the website where she finds and buys the kit, the email that sends her to the app, and the app that tracks the box, starts with a scan and guides her one step at a time. Our pitch, built around her story, won Best Pitch at the UXL Designathon 2025."
               }
@@ -1375,11 +1807,9 @@
   },
   "assets": {
     "cover": {
-      "path": "assets/arca-cs4-cover.jpg",
-      "sourceNodeIds": [
-        "0:131"
-      ],
-      "note": "Winston’s live thumbnail (the in-transit home, 0:41, in a dark bezel on light grey) with the card and status row replaced by the delivered home (0:131), so the card shows the real Rogan art description instead of the Figma placeholder. Same framing and size as the live thumbnail (716×717)."
+      "path": "assets/arca-cover-live.jpg",
+      "existingAssetId": "image-618ab5954ae42a109c6f631488ff6968be7e201c-4096x3072-png",
+      "note": "Winston’s current home-page thumbnail in Sanity (“arca mockup 1.png”: an iPhone with the Arca home screen leaning on a wooden shelf), kept as is. The local file is a downscaled copy for the preview."
     },
     "hero": {
       "path": "assets/arca-cs4-hero.jpg",
@@ -1507,6 +1937,108 @@
         "358:31446"
       ],
       "note": "Final pitch deck slide 19 (the team’s deck, not Winston’s) at 2x, rounded with a dark grey outline, 256-colour palette."
+    },
+    "sketch": {
+      "path": "assets/arca-cs4-sketch.png",
+      "sourceUrl": "upload:pasted-image-9.jpg",
+      "note": "Winston’s photo of two app sketches (Home and the Art form page), made to read like a document scan: keystone straightened using the drawn phone frames, cropped to the two screens with every frame line kept whole (strokes that reach past the frames, like the page edges, the next page’s partial sketch and the frame below, are left out), lighting flattened, paper levelled to white and ink to black, dust specks removed; then rounded corners and a light grey outline like the whiteboard photo."
+    },
+    "wire-home": {
+      "path": "assets/arca-cs4-wire-home.png",
+      "sourceNodeIds": [
+        "601:48980",
+        "601:49004",
+        "601:48983",
+        "601:49007"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Home → Mid-fi Home, Lo-fi Kit detail → Mid-fi Kit detail. Labels: Low fidelity / Final direction."
+    },
+    "wire-unlock": {
+      "path": "assets/arca-cs4-wire-unlock.png",
+      "sourceNodeIds": [
+        "601:48986",
+        "601:49010",
+        "601:48989",
+        "601:49013"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Unlock → Mid-fi Unlock (D4 Scan kit), Lo-fi Project prep → Mid-fi Project prep."
+    },
+    "wire-guide": {
+      "path": "assets/arca-cs4-wire-guide.png",
+      "sourceNodeIds": [
+        "601:48992",
+        "601:49016",
+        "601:48995",
+        "601:49019"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Guided step → Mid-fi Guided step, Lo-fi Completion → Mid-fi Completion. Lo-fi Welcome and Mid-fi Welcome (601:48977, 601:49001) are left out."
+    },
+    "wire-routes": {
+      "path": "assets/arca-cs4-wire-routes.png",
+      "sourceNodeIds": [
+        "605:945",
+        "605:962",
+        "605:981",
+        "605:999",
+        "605:1024",
+        "605:1041",
+        "605:1055",
+        "605:1074",
+        "605:1099",
+        "605:1118",
+        "605:1135",
+        "605:1152"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. The A, B and C alternative routes (605:931, 605:932, 605:933), four screens each, one route per row with its title as a label. The trade-offs in the copy are from each route’s “DESIGN TRADE-OFF” card (605:940, 605:1019, 605:1094); the frame’s subtitle (601:48971) reads “Three reconstructed alternatives followed by the final direction, mapped from the finished app.”, so the copy doesn’t say when they were made."
+    },
+    "clip-card": {
+      "path": "assets/arca-cs4-clip-card.mp4",
+      "sourceNodeIds": [
+        "601:620",
+        "601:826"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Home → Rogan Art → back. Fixes the recording’s doubled title and delivery row and the clipped description: the title moves as one layer and the description reflows line by line. The Home header and category chips fade before the card’s edge passes over them, the Ready to start panel shows only once both cards have cleared its text, and the tap ring rides with the back button, so nothing is cut off or left behind."
+    },
+    "clip-card-poster": {
+      "path": "assets/arca-cs4-clip-card.jpg",
+      "sourceNodeIds": [
+        "601:620"
+      ],
+      "note": "First frame of clip-card."
+    },
+    "clip-scan": {
+      "path": "assets/arca-cs4-clip-scan.mp4",
+      "sourceNodeIds": [
+        "601:826",
+        "601:1395",
+        "601:894"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Rogan Art → Scan (the Scan Kit pill morphs into the shutter, Figma’s 2x spring) → the kit page slides up. Fixes the recording’s duplicate status bar and doubled text: the page dims to black before the camera fades in, so the two status bars cross-fade in place and no text overlaps; the status bar then rides up with the camera as the kit page (601:894, whose status bar is hidden in Figma) slides over it, covering the tap ring with it."
+    },
+    "clip-scan-poster": {
+      "path": "assets/arca-cs4-clip-scan.jpg",
+      "sourceNodeIds": [
+        "601:826"
+      ],
+      "note": "First frame of clip-scan."
+    },
+    "clip-guide": {
+      "path": "assets/arca-cs4-clip-guide.mp4",
+      "sourceNodeIds": [
+        "601:894",
+        "601:988",
+        "601:1059",
+        "601:1130",
+        "601:1201"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, fade out before the header grows over them, the materials arrow fades while it crosses the Materials heading, the heading and arrow fade before they slide under the home indicator, and the Start Creating tap ring rides down with the button. These frames’ status bars are hidden in Figma, so the clip has none."
+    },
+    "clip-guide-poster": {
+      "path": "assets/arca-cs4-clip-guide.jpg",
+      "sourceNodeIds": [
+        "601:988"
+      ],
+      "note": "First frame of clip-guide."
     }
   }
 }
