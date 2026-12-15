@@ -46,7 +46,7 @@
     ],
     "cover": {
       "asset": "cover",
-      "alt": "An iPhone showing the Arca home screen: a delivered Rogan Art kit card and a Scan Kit button"
+      "alt": "An iPhone leaning against a wall on a wooden shelf, showing the Arca home screen with a Rogan Art kit in transit and a Scan Kit button"
     },
     "hero": {
       "image": "hero",
@@ -598,11 +598,9 @@
   },
   "assets": {
     "cover": {
-      "path": "assets/arca-cs4-cover.jpg",
-      "sourceNodeIds": [
-        "0:131"
-      ],
-      "note": "Winston’s live thumbnail (the in-transit home, 0:41, in a dark bezel on light grey) with the card and status row replaced by the delivered home (0:131), so the card shows the real Rogan art description instead of the Figma placeholder. Same framing and size as the live thumbnail (716×717)."
+      "path": "assets/arca-cover-live.jpg",
+      "existingAssetId": "image-618ab5954ae42a109c6f631488ff6968be7e201c-4096x3072-png",
+      "note": "Winston’s current home-page thumbnail in Sanity (“arca mockup 1.png”: an iPhone with the Arca home screen leaning on a wooden shelf), kept as is. The local file is a downscaled copy for the preview."
     },
     "hero": {
       "path": "assets/arca-cs4-hero.jpg",
