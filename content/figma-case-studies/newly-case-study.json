@@ -1587,22 +1587,14 @@
             ]
           },
           {
-            "_type": "mediaImage",
-            "_key": "newly-s-7-b-1",
-            "localAssetKey": "sketch-sim",
-            "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
-            "caption": "Early sketches of the simulator picker: a list of iPhones, and a scroll wheel for the device and iOS version.",
-            "size": "content"
-          },
-          {
             "_type": "block",
-            "_key": "newly-s-7-b-2",
+            "_key": "newly-s-7-b-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-2-s",
+                "_key": "newly-s-7-b-1-s",
                 "marks": [],
                 "text": "The agent’s simulator and yours both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once."
               }
@@ -1610,7 +1602,7 @@
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-7-b-3",
+            "_key": "newly-s-7-b-2",
             "localAssetKey": "sim-switcher",
             "alt": "The switcher under the Newly simulator: iOS, Android and web tabs open on the left, with Agent and Media collapsed next to them",
             "caption": "Your simulators open, with Agent and Media folded away.",
@@ -1618,13 +1610,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-4",
+            "_key": "newly-s-7-b-3",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-4-s",
+                "_key": "newly-s-7-b-3-s",
                 "marks": [],
                 "text": "Controls when you need them"
               }
@@ -1632,13 +1624,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-5",
+            "_key": "newly-s-7-b-4",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-5-s",
+                "_key": "newly-s-7-b-4-s",
                 "marks": [],
                 "text": "The simulator also comes with a lot of controls, but you don’t always need them. So they’re hidden. Two small dots on the side of the phone hint that there’s something there to hover."
               }
@@ -1646,20 +1638,20 @@
           },
           {
             "_type": "mediaGallery",
-            "_key": "newly-s-7-b-6",
+            "_key": "newly-s-7-b-5",
             "caption": "Two dots at rest. On hover, the backplate expands with the controls.",
             "arrows": true,
             "images": [
               {
                 "_type": "image",
-                "_key": "newly-s-7-b-6-0",
+                "_key": "newly-s-7-b-5-0",
                 "localAssetKey": "sim-resting",
                 "alt": "The Newly preview panel with an iPhone simulator and two small dots beside the phone",
                 "label": "Resting"
               },
               {
                 "_type": "image",
-                "_key": "newly-s-7-b-6-1",
+                "_key": "newly-s-7-b-5-1",
                 "localAssetKey": "sim-hover",
                 "alt": "The same preview panel on hover: a backplate behind the phone has expanded, with a rail of controls on its right",
                 "label": "On hover"
@@ -1668,13 +1660,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-7",
+            "_key": "newly-s-7-b-6",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-7-s",
+                "_key": "newly-s-7-b-6-s",
                 "marks": [],
                 "text": "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it."
               }
@@ -1682,7 +1674,7 @@
           },
           {
             "_type": "mediaVideo",
-            "_key": "newly-s-7-b-8",
+            "_key": "newly-s-7-b-7",
             "file": {
               "_type": "file",
               "localAssetKey": "sim-hover-clip"
@@ -1697,13 +1689,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-9",
+            "_key": "newly-s-7-b-8",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-9-s",
+                "_key": "newly-s-7-b-8-s",
                 "marks": [],
                 "text": "The panel works in landscape too."
               }
@@ -1711,7 +1703,7 @@
           },
           {
             "_type": "mediaImage",
-            "_key": "newly-s-7-b-10",
+            "_key": "newly-s-7-b-9",
             "localAssetKey": "sim-landscape",
             "alt": "The Newly workspace with a landscape iPhone simulator in the preview panel, its backplate expanded and the control rail on the right",
             "caption": "In landscape, the rail stays on the right.",
@@ -1719,13 +1711,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-11",
+            "_key": "newly-s-7-b-10",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-11-s",
+                "_key": "newly-s-7-b-10-s",
                 "marks": [],
                 "text": "A clearer picker"
               }
@@ -1733,13 +1725,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-12",
+            "_key": "newly-s-7-b-11",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-12-s",
+                "_key": "newly-s-7-b-11-s",
                 "marks": [],
                 "text": "The simulator picker went through eight versions. Tester feedback and my own critique pointed to two problems:"
               }
@@ -1747,13 +1739,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-13-0",
+            "_key": "newly-s-7-b-12-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-13-0-s",
+                "_key": "newly-s-7-b-12-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -1761,7 +1753,7 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-13-0-s1",
+                "_key": "newly-s-7-b-12-0-s1",
                 "marks": [],
                 "text": " Cloud and Local got their own column, and the columns got labels: Type, Device, Version."
               }
@@ -1771,13 +1763,13 @@
           },
           {
             "_type": "block",
-            "_key": "newly-s-7-b-13-1",
+            "_key": "newly-s-7-b-12-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-13-1-s",
+                "_key": "newly-s-7-b-12-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -1785,13 +1777,21 @@
               },
               {
                 "_type": "span",
-                "_key": "newly-s-7-b-13-1-s1",
+                "_key": "newly-s-7-b-12-1-s1",
                 "marks": [],
                 "text": " it re-runs the app, so Apply became Apply & Run."
               }
             ],
             "listItem": "bullet",
             "level": 1
+          },
+          {
+            "_type": "mediaImage",
+            "_key": "newly-s-7-b-13",
+            "localAssetKey": "sketch-sim",
+            "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
+            "caption": "Early sketches of the simulator picker: a list of iPhones, and a scroll wheel for the device and iOS version.",
+            "size": "content"
           },
           {
             "_type": "mediaImage",
