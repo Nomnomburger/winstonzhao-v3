@@ -1648,8 +1648,8 @@
       {
         "_type": "projectSection",
         "_key": "arca-section-9",
-        "title": "Outcome",
-        "heading": "Results and lessons",
+        "title": "Prototype",
+        "heading": "Start to finish",
         "content": [
           {
             "_type": "block",
@@ -1661,13 +1661,64 @@
                 "_type": "span",
                 "_key": "arca-s-9-b-0-s",
                 "marks": [],
+                "text": "Here’s one take through the prototype, once the kit has arrived. Sarah opens Rogan Art from Home, scans the kit, starts creating and works through the first three steps to Kit complete."
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "arca-s-9-b-1",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-9-b-1-s",
+                "marks": [],
+                "text": "The step pages scroll too. The header with “Your progress is saved automatically” stays at the top while the step slides up under it, down to the materials: what’s provided in the kit, like the cotton fabric, Rogan paste and palette, and what to bring yourself, like scissors and a pencil."
+              }
+            ]
+          },
+          {
+            "_type": "mediaVideo",
+            "_key": "arca-s-9-b-2",
+            "file": {
+              "_type": "file",
+              "localAssetKey": "clip-flow"
+            },
+            "poster": {
+              "_type": "image",
+              "localAssetKey": "clip-flow-poster"
+            },
+            "autoplay": true,
+            "caption": "One take from Home to Kit complete, with a scroll down to the materials on the first step.",
+            "size": "full"
+          }
+        ]
+      },
+      {
+        "_type": "projectSection",
+        "_key": "arca-section-10",
+        "title": "Outcome",
+        "heading": "Results and lessons",
+        "content": [
+          {
+            "_type": "block",
+            "_key": "arca-s-10-b-0",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "arca-s-10-b-0-s",
+                "marks": [],
                 "text": "We won Best Pitch at the UXL Designathon 2025, and the story is what carried it. We built the pitch around Sarah, and near the end, our script comes back to her: “With Arca, Sarah has found a new hobby that excites her and reconnects her with her love of art.”"
               }
             ]
           },
           {
             "_type": "mediaImage",
-            "_key": "arca-s-9-b-1",
+            "_key": "arca-s-10-b-1",
             "localAssetKey": "solution",
             "alt": "The solution slide from our pitch: the Arca kit, the app on a phone, knowledge cards, step-by-step guidance and the Arca logo",
             "caption": "The solution slide from our pitch deck.",
@@ -1675,13 +1726,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-2",
+            "_key": "arca-s-10-b-2",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-2-s",
+                "_key": "arca-s-10-b-2-s",
                 "marks": [],
                 "text": "What I learned"
               }
@@ -1689,13 +1740,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-3-0",
+            "_key": "arca-s-10-b-3-0",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-0-s",
+                "_key": "arca-s-10-b-3-0-s",
                 "marks": [
                   "strong"
                 ],
@@ -1703,7 +1754,7 @@
               },
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-0-s1",
+                "_key": "arca-s-10-b-3-0-s1",
                 "marks": [],
                 "text": " A broad prompt gets easier once you turn it into words you can design for, like “traditional artists” and “our parents”."
               }
@@ -1713,13 +1764,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-3-1",
+            "_key": "arca-s-10-b-3-1",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-1-s",
+                "_key": "arca-s-10-b-3-1-s",
                 "marks": [
                   "strong"
                 ],
@@ -1727,7 +1778,7 @@
               },
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-1-s1",
+                "_key": "arca-s-10-b-3-1-s1",
                 "marks": [],
                 "text": " The app was one touchpoint of many, next to the site, the email, the box and the card."
               }
@@ -1737,13 +1788,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-3-2",
+            "_key": "arca-s-10-b-3-2",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-2-s",
+                "_key": "arca-s-10-b-3-2-s",
                 "marks": [
                   "strong"
                 ],
@@ -1751,7 +1802,7 @@
               },
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-3-2-s1",
+                "_key": "arca-s-10-b-3-2-s1",
                 "marks": [],
                 "text": " A clear story built around one person, Sarah, carried the pitch."
               }
@@ -1761,13 +1812,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-4",
+            "_key": "arca-s-10-b-4",
             "style": "h3",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-4-s",
+                "_key": "arca-s-10-b-4-s",
                 "marks": [],
                 "text": "Summary"
               }
@@ -1775,13 +1826,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-5",
+            "_key": "arca-s-10-b-5",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-5-s",
+                "_key": "arca-s-10-b-5-s",
                 "marks": [],
                 "text": "Arca started from a broad designathon prompt. My team of three reframed it around traditional artists, our parents and making the art yourself, and turned it into a monthly kit that teaches one craft at a time, demoed with Rogan art from Gujarat, India."
               }
@@ -1789,13 +1840,13 @@
           },
           {
             "_type": "block",
-            "_key": "arca-s-9-b-6",
+            "_key": "arca-s-10-b-6",
             "style": "normal",
             "markDefs": [],
             "children": [
               {
                 "_type": "span",
-                "_key": "arca-s-9-b-6-s",
+                "_key": "arca-s-10-b-6-s",
                 "marks": [],
                 "text": "I designed three parts of Sarah’s journey: the website where she finds and buys the kit, the email that sends her to the app, and the app that tracks the box, starts with a scan and guides her one step at a time. Our pitch, built around her story, won Best Pitch at the UXL Designathon 2025."
               }
@@ -2031,14 +2082,35 @@
         "601:1130",
         "601:1201"
       ],
-      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, fade out before the header grows over them, the materials arrow fades while it crosses the Materials heading, the heading and arrow fade before they slide under the home indicator, and the Start Creating tap ring rides down with the button. These frames’ status bars are hidden in Figma, so the clip has none."
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, stay in place while the header grows down over them, as in the recording (the header’s own content, Learn more included, is revealed by its growing edge), the materials arrow fades while it crosses the Materials heading, the heading and arrow fade before they slide under the home indicator, and the Start Creating tap ring rides down with the button. These frames’ status bars are hidden in Figma, so the clip has none."
     },
     "clip-guide-poster": {
       "path": "assets/arca-cs4-clip-guide.jpg",
       "sourceNodeIds": [
-        "601:988"
+        "601:894"
       ],
       "note": "First frame of clip-guide."
+    },
+    "clip-flow": {
+      "path": "assets/arca-cs4-clip-flow.mp4",
+      "sourceNodeIds": [
+        "601:620",
+        "601:826",
+        "601:1395",
+        "601:894",
+        "601:988",
+        "601:1059",
+        "601:1130",
+        "601:1201"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. One take through the prototype from the delivered Home (601:620; the prototype’s Flow 1 starts on the in-transit Home 601:530 and reaches 601:620 through the kit page’s close button), following its interactions: Home → Rogan Art (Product Card) → Scan (Scan Kit) → kit page (shutter) → step 1 (Start Creating) → steps 2 and 3 → Kit complete (Next Step), reusing the fixed transitions of clip-card, clip-scan and clip-guide. On step 1 the page scrolls to the bottom of its scroll range (Main Content scrolls vertically in Figma; Product Card 1554 tall, 680 pt of scroll) and back: the header stays at the top, as in the recording, and the step card, Next Step and the materials panel (601:1011) slide under it. The Materials heading (601:1017, box at panel y 124) is placed from Figma; the Provided in the kit / Bring your own list (601:1018) is cut from the recording at 51.0 s, because Figma clips it to the screen frame on export, colour-matched to the render and placed where it sits in the recording’s panel, which puts Frame 35 at its Figma position (panel y 228). At Kit complete the step card stays in place while the header grows down over it, as in the recording."
+    },
+    "clip-flow-poster": {
+      "path": "assets/arca-cs4-clip-flow.jpg",
+      "sourceNodeIds": [
+        "601:620"
+      ],
+      "note": "First frame of clip-flow."
     }
   }
 }
