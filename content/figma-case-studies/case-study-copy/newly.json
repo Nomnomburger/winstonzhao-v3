@@ -8,7 +8,7 @@
       "https://www.figma.com/design/qDdxlqtBxVpaAOUMITle4W/Winston-Design-Demo?node-id=284-16034",
       "https://www.figma.com/design/qDdxlqtBxVpaAOUMITle4W/Winston-Design-Demo?node-id=284-16320"
     ],
-    "facts": "Confirmed by Winston (Nov 2026): contract Design Engineer, May–Oct 2026, only designer; founders + a team of 6+ (roles not stated); built the prompt bar, workspace layout, deploy and web screens in React/TypeScript, mostly with Claude Code and Cursor; the board was his idea, people found it slightly confusing (more used to chatting with an agent), it was too much to build, and the founders/team chose chat-first; the board may return; dual sidebar consolidated after people found two collapsible panes a bit confusing; 8 picker frames are 8 iterations, changed after tester feedback and own critique (unclear what Apply did, unclear what was selected); after the changes shipped people stopped hitting those problems; colour restraint was his call; workspace, prompt bar, deploy and web app are live; the work helped grow ARR (user count private); audience is technical and non-technical people. Takeaways he chose: 'states, not screens' and 'right idea, wrong time'. Depth round (Nov 2026): modes moved out of a dropdown after PostHog showed Plan/Ask were rarely used and support asked for an ask-only mode that already existed; only the active mode is labelled to stay narrow, say what will happen and reduce noise; agent work is folded for non-technical users and readability, expanded logs give each step an icon and code/commands their own containers; remote/local can't change after a session starts and the model rarely changes, so both sit under the bar only at the start; new sessions get a taller bar to feel balanced and important; the queue exists because runs take minutes, people wanted to line up the next change, and it keeps them in control. Title: Winston asked for 'Newly Desktop App' (Nov 2026); the slug stays as is. Copy round (Nov 2026): never say 'assumed' or that numbers are missing; just leave it out. Each case ends with a short Summary that doesn't mention what's missing or assumed. Layout (Nov 2026): per Winston's V3 design, the How might we statement is the heading of the first content section, titled 'Problem Statement'; the summary field is a short line on what he did. Round 2 (Nov 17 2026): the board-with-prompt-bar image is shown without its wallpaper; the board caption is removed. Start screen (335:7662 no project, 284:37196 in a project): the sidebar differs in and out of a project; the taller prompt bar is for attention; there is space for a card stack to resume projects or promote actions like downloading the mobile app. Menus had to give clear information without much text: one-line location trade-offs, the effort slider, and a small LINK button that prompts people to link their own agents. He used Claude Design to prototype the chat interactions and layouts, because he could simulate typing and chatting with the agent while iterating (canvas: Chat screen design experiments). A lot of the onboarding was designed and then prototyped in Claude Design (canvas: Newly App Onboarding Flow); the clips are recorded from that prototype. Round 3 (Nov 17 2026): the onboarding shipped, and the four chat experiments (markdown, code and terminal blocks, the expanded tool list, questions in the chat bar) shipped. Simulator controls (336:7831): there are a lot of controls but they are not always used, so they are hidden under two dots on the side, telling people they can hover there; on hover the backplate under the phone expands and a rail of controls shows on its right, with Home in the centre where the mouse already is; the top half holds app controls (reload, screenshot), the bottom half phone controls (app switcher, rotate); the panel works in landscape. Screens are white. The agent is meant to generate marketing content like graphics and videos; one design was explored as a board (284:13664), and the one used is the chat with the media switcher in the preview panel (284:11583). The right side panel is the “preview panel”: it previews the app, media content, and in the future websites and code. The board allowed easy branching of ideas and prompts, similar to worktrees but easier for non-technical people to understand; an accepted branch is merged back into what it branched off (284:6704). The board was never used in production; Winston still sees it as a good design of an agentic future, and it stays in the design files for potential future use. Style: tell it like a story, concise where it can be, expanding on important details, especially visual design decisions. Start screen history: earlier iterations had a secondary small startup window like Xcode or Android Studio (284:19691); decided against it because they wanted everything in one window, and it was confusing when it opened again over an open project (284:18965). A project organizer, opened from the sidebar, is to be implemented in the future (do not mention that it has no design). Round 4 (Nov 17 2026): the simulator picker and controls are one section, “Simulators panel”, with the picker last. Craft: attention to detail in the blur and glass; the user’s wallpaper should shine through nicely, so he played with different tinting methods to get the blur tint right; corners are concentric so they feel like they belong, and things are aligned properly; shadows are used lightly but give important things a sense of depth; corners are smoothed to feel more polished; everything feels very crisp. Colour restraint moved into Craft. Image: 284:21940. Round 5 (Nov 17 2026): every section opens with a one-paragraph description of what that part of Newly is for, casual but professional, leading smoothly into the section’s story. The summary line never says “I”; it starts with a verb ending in -ing (Nov 2026). Simulators panel (Nov 17 2026): the switcher under the simulator lets you see what the agent is testing on its own simulator, and use your own simulator to test, on iOS, Android and the web. It is a set of expandable/collapsible tabs: clicking Agent expands it to switch between the agent’s iOS or Android simulator and collapses your own simulator options, so there are never too many things at once. No frame shows Agent expanded. Company line: Newly · Small Scale Labs AB. Discipline: Product Design Engineering. Never mention React or TypeScript; say he built parts of the frontend (Nov 2026)."
+    "facts": "Confirmed by Winston (Nov 2026): contract Design Engineer, May–Oct 2026, only designer; founders + a team of 6+ (roles not stated); built the prompt bar, workspace layout, deploy and web screens in React/TypeScript, mostly with Claude Code and Cursor; the board was his idea, people found it slightly confusing (more used to chatting with an agent), it was too much to build, and the founders/team chose chat-first; the board may return; dual sidebar consolidated after people found two collapsible panes a bit confusing; 8 picker frames are 8 iterations, changed after tester feedback and own critique (unclear what Apply did, unclear what was selected); after the changes shipped people stopped hitting those problems; colour restraint was his call; workspace, prompt bar, deploy and web app are live; the work helped grow ARR (user count private); audience is technical and non-technical people. Takeaways he chose: 'states, not screens' and 'right idea, wrong time'. Depth round (Nov 2026): modes moved out of a dropdown after PostHog showed Plan/Ask were rarely used and support asked for an ask-only mode that already existed; only the active mode is labelled to stay narrow, say what will happen and reduce noise; agent work is folded for non-technical users and readability, expanded logs give each step an icon and code/commands their own containers; remote/local can't change after a session starts and the model rarely changes, so both sit under the bar only at the start; new sessions get a taller bar to feel balanced and important; the queue exists because runs take minutes, people wanted to line up the next change, and it keeps them in control. Title: Winston asked for 'Newly Desktop App' (Nov 2026); the slug stays as is. Copy round (Nov 2026): never say 'assumed' or that numbers are missing; just leave it out. Each case ends with a short Summary that doesn't mention what's missing or assumed. Layout (Nov 2026): per Winston's V3 design, the How might we statement is the heading of the first content section, titled 'Problem Statement'; the summary field is a short line on what he did. Round 2 (Nov 17 2026): the board-with-prompt-bar image is shown without its wallpaper; the board caption is removed. Start screen (335:7662 no project, 284:37196 in a project): the sidebar differs in and out of a project; the taller prompt bar is for attention; there is space for a card stack to resume projects or promote actions like downloading the mobile app. Menus had to give clear information without much text: one-line location trade-offs, the effort slider, and a small LINK button that prompts people to link their own agents. He used Claude Design to prototype the chat interactions and layouts, because he could simulate typing and chatting with the agent while iterating (canvas: Chat screen design experiments). A lot of the onboarding was designed and then prototyped in Claude Design (canvas: Newly App Onboarding Flow); the clips are recorded from that prototype. Round 3 (Nov 17 2026): the onboarding shipped, and the four chat experiments (markdown, code and terminal blocks, the expanded tool list, questions in the chat bar) shipped. Simulator controls (336:7831): there are a lot of controls but they are not always used, so they are hidden under two dots on the side, telling people they can hover there; on hover the backplate under the phone expands and a rail of controls shows on its right, with Home in the centre where the mouse already is; the top half holds app controls (reload, screenshot), the bottom half phone controls (app switcher, rotate); the panel works in landscape. Screens are white. The agent is meant to generate marketing content like graphics and videos; one design was explored as a board (284:13664), and the one used is the chat with the media switcher in the preview panel (284:11583). The right side panel is the “preview panel”: it previews the app, media content, and in the future websites and code. The board allowed easy branching of ideas and prompts, similar to worktrees but easier for non-technical people to understand; an accepted branch is merged back into what it branched off (284:6704). The board was never used in production; Winston still sees it as a good design of an agentic future, and it stays in the design files for potential future use. Style: tell it like a story, concise where it can be, expanding on important details, especially visual design decisions. Start screen history: earlier iterations had a secondary small startup window like Xcode or Android Studio (284:19691); decided against it because they wanted everything in one window, and it was confusing when it opened again over an open project (284:18965). A project organizer, opened from the sidebar, is to be implemented in the future (do not mention that it has no design). Round 4 (Nov 17 2026): the simulator picker and controls are one section, “Simulators panel”, with the picker last. Craft: attention to detail in the blur and glass; the user’s wallpaper should shine through nicely, so he played with different tinting methods to get the blur tint right; corners are concentric so they feel like they belong, and things are aligned properly; shadows are used lightly but give important things a sense of depth; corners are smoothed to feel more polished; everything feels very crisp. Colour restraint moved into Craft. Image: 284:21940. Round 5 (Nov 17 2026): every section opens with a one-paragraph description of what that part of Newly is for, casual but professional, leading smoothly into the section’s story. The summary line never says “I”; it starts with a verb ending in -ing (Nov 2026). Simulators panel (Nov 17 2026): the switcher under the simulator lets you see what the agent is testing on its own simulator, and use your own simulator to test, on iOS, Android and the web. It is a set of expandable/collapsible tabs: clicking Agent expands it to switch between the agent’s iOS or Android simulator and collapses your own simulator options, so there are never too many things at once. No frame shows Agent expanded. Company line: Newly · Small Scale Labs AB. Discipline: Product Design Engineering. Never mention React or TypeScript; say he built parts of the frontend (Nov 2026). Sketches (Dec 2026): Winston asked for each sketch to sit where it belongs, and for the plant and cup doodles to be cropped out. The board and chat sketches are in Exploration, the start screen sketch in Start screen, the sessions, tab rail and chat pane sketches in Sidebar, the picker sketch in A clearer picker, right above the four versions (moved there from the start of Simulators, as he asked), and the deploy sketch in Also shipped. The two small pane-corner fragments under the sessions sketch (an X with an expand arrow, a split icon with an X) are left out too. Wallpaper (Dec 2026): Winston asked for the blue and yellow Newly Desktop Demo wallpapers to be swapped for the macOS Tahoe wallpaper (an image he supplied), because it reads more clearly as the app on a desktop, with the hero cover and the images that have no wallpaper left as they were. The grey photo wallpaper behind the marketing board was swapped for Tahoe too, which he didn’t ask for. In the craft board, the window close-ups are rebuilt over Tahoe and the corner close-up (a screenshot) is re-tinted to match. The glass swatches on the design system foundations board and the glass in the mode-switch clip are re-tinted for Tahoe too. The panes clip and the simulator hover clip show the window slightly smaller so the desktop shows around it, as he asked. Panes clip (Dec 2026): Winston asked for the preview panel’s toggle to stay in place in the window, like the sidebar toggle, with no second toggle moving with the chat panel. He also asked for the chat panel’s corners to turn concentric with the window’s where they meet its corners. He then asked for the chat panel’s own preview toggle to be removed everywhere it shows (Dec 2026): the simulator stills and clips built from 336:7990, 336:8149 and 336:8467 had it next to DotsThree."
   },
   "fields": {
     "title": "Newly Desktop App",
@@ -73,6 +73,21 @@
         "heading": "Board or chat",
         "content": [
           "Before any screen was final, there was a bigger question to answer: should working with Newly’s agent feel like managing a project, or like having a conversation? I explored a few directions before we picked one.",
+          {
+            "gallery": [
+              {
+                "image": "sketch-board",
+                "label": "Board",
+                "alt": "Sketch of a New Ideas board with four idea cards, one with a button to chat about the idea and one with View more"
+              },
+              {
+                "image": "sketch-chat",
+                "label": "Chat",
+                "alt": "Sketch of a chat with a few messages and a prompt bar at the bottom, next to a tall phone preview"
+              }
+            ],
+            "caption": "Early sketches: a board of new ideas, and a chat with a phone preview beside it."
+          },
           {
             "board": {
               "label": "Ways to work with the agent",
@@ -162,6 +177,27 @@
         "heading": "Simpler navigation",
         "content": [
           "Once you’re inside a project, you need a way to get around it. The sidebar is where you start a new session, search, deploy and configure your project, with your pinned sessions and the session list right below. It’s also one of three panes that make up the workspace.",
+          {
+            "gallery": [
+              {
+                "image": "sketch-sessions",
+                "alt": "Sketch of a workspace with a rail of icons, a Sessions list, a chat titled Chat Title with a Deploy button, and a phone preview"
+              },
+              {
+                "image": "sketch-nav",
+                "alt": "Sketch of a workspace with a rail: an app icon as the project switcher, then tabs A, B and C for Develop, Distribute and Actions, and a red D where a future website builder can go, next to a list, a second rail of circles and a phone preview"
+              },
+              {
+                "image": "sketch-chat-open",
+                "alt": "Sketch of a pane titled Chat with an Ask newly box at the bottom, next to a rail of five squares"
+              },
+              {
+                "image": "sketch-chat-folded",
+                "alt": "The same sketch with a small chat button at the bottom in place of the Ask newly box"
+              }
+            ],
+            "caption": "Early sketches of getting around: sessions next to the chat and a phone preview, tabs under a project switcher, and the chat beside a rail, with an Ask newly box or just a chat button."
+          },
           "With chat chosen, the workspace became a set of panes you can open and collapse: the sidebar on the left, the chat in the middle and the preview panel on the right. I built this layout in code.",
           "I call the right side the preview panel because it previews more than your app. It also shows the media the agent makes, and in the future, websites and code.",
           "At first, app navigation and the session list were separate panes. Both could collapse, and the session list also acted like navigation. People found that a bit confusing, so we merged them into one sidebar.",
@@ -179,6 +215,11 @@
               }
             ],
             "caption": "Two collapsible panes, then one sidebar."
+          },
+          {
+            "video": "panes",
+            "poster": "panes-poster",
+            "caption": "The panes in motion: the sidebar collapses and comes back, then the preview panel closes and reopens from a button in the same spot."
           }
         ]
       },
@@ -211,14 +252,20 @@
         "title": "Start screen",
         "heading": "Where chats begin",
         "content": [
-          "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off. It didn’t always live in the main window, though.",
-          "Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other.",
+          "Every new chat in Newly starts in the same place, whether it’s in a brand new project or one you already have. The start screen is where you type your first prompt, choose where the session runs or use a shortcut, and with no project open, pick up where you left off.",
+          {
+            "image": "sketch-start",
+            "size": "content",
+            "alt": "Sketch of a start screen asking What would you like to do?, with a prompt box, three small boxes under it and a panel of stats about the app",
+            "caption": "An early sketch: a prompt box under “What would you like to do?”, with stats about the app below."
+          },
+          "It didn’t always live in the main window, though. Some earlier iterations started in a separate small window, like the startup windows in Xcode or Android Studio: your projects on one side, and Create New Project or Open Existing Project on the other.",
           {
             "gallery": [
               {
                 "image": "startwin-alone",
                 "label": "On its own",
-                "alt": "An early Newly startup window, Welcome to Newly, with a list of projects on the left and Create New Project and Open Existing Project on the right, floating on a blue wallpaper"
+                "alt": "An early Newly startup window, Welcome to Newly, with a list of projects on the left and Create New Project and Open Existing Project on the right, floating on the macOS Tahoe wallpaper"
               },
               {
                 "image": "startwin-over",
@@ -315,6 +362,11 @@
             "image": "bar-settings",
             "alt": "Three popovers from the Newly prompt bar: Remote or Local session, Effort and Model, and the + menu with the model submenu",
             "caption": "The location menu, and the effort and model menu, at the start; the + menu mid-chat."
+          },
+          {
+            "video": "mode-switch",
+            "poster": "mode-switch-poster",
+            "caption": "The bar in use: switching modes, then typing. The label and the placeholder follow the active mode, and the mic turns into send once you type."
           }
         ]
       },
@@ -333,7 +385,7 @@
           },
           {
             "image": "conversation",
-            "alt": "The Newly chat panel on the blue wallpaper: the user’s message, the agent’s reply with its work folded into Worked for 3m, used 3 tools, and the prompt bar at the bottom",
+            "alt": "The Newly chat panel on the macOS Tahoe wallpaper: the user’s message, the agent’s reply with its work folded into Worked for 3m, used 3 tools, and the prompt bar at the bottom",
             "caption": "The agent’s work, folded into one line, with the prompt bar below."
           },
           {
@@ -360,7 +412,7 @@
         "heading": "One panel for every simulator",
         "content": [
           "Nothing beats seeing your app actually run. The simulators panel sits in the preview panel and shows two things: what the agent is testing on its own simulator, and your own simulator for trying the app yourself, on iOS, Android or the web.",
-          "Both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once.",
+          "The agent’s simulator and yours both live in the switcher under the simulator, a set of tabs that expand and collapse. Click Agent, for example, and it opens to let you switch between the agent’s iOS and Android simulators, while your own simulator options fold away. That way there are never too many things on screen at once.",
           {
             "image": "sim-switcher",
             "size": "content",
@@ -389,9 +441,9 @@
           },
           "On hover, the backplate under the phone expands, and a rail of controls appears on its right. Home sits in the centre, right where your mouse already is after hovering the dots. The top half holds controls for your app, like reloading it or taking a screenshot. The bottom half holds controls for the phone, like the app switcher and rotating it.",
           {
-            "image": "sim-portrait",
-            "alt": "The Newly workspace on a pale yellow-green wallpaper: the sidebar, a new chat, and the preview panel with the simulator’s backplate and control rail out",
-            "caption": "The controls out, in the preview panel."
+            "video": "sim-hover-clip",
+            "poster": "sim-hover-clip-poster",
+            "caption": "The controls on hover, then the switcher: your Android simulator, then Agent and Media, each opening while the others fold away."
           },
           "The panel works in landscape too.",
           {
@@ -410,9 +462,20 @@
             ]
           },
           {
+            "image": "sketch-sim",
+            "size": "content",
+            "alt": "Preview device selector sketches: a list of iPhones under a Cloud and Local toggle and iOS 26, and an iOS Simulator card with Cloud and Local, device and version columns that scroll, and Cancel and Run",
+            "caption": "Early sketches of the simulator picker: a list of iPhones, and a scroll wheel for the device and iOS version."
+          },
+          {
             "image": "picker-versions",
             "alt": "Four versions of the iOS simulator picker, from a footer Cloud/Local toggle and an Apply button to labelled Type, Device and Version columns with Apply & Run",
             "caption": "Four of the eight versions."
+          },
+          {
+            "video": "device-picker",
+            "poster": "device-picker-poster",
+            "caption": "The final picker. Scroll the Device and Version columns, then Apply & Run."
           }
         ]
       },
@@ -432,8 +495,59 @@
           "Together, it all feels crisp.",
           {
             "image": "craft",
-            "alt": "Four close-ups of Newly: a smoothed corner, glass panes with the wallpaper coming through, a window over a blue wallpaper, and the Build, Plan and Ask control next to the send button, with nested corners and a soft shadow",
+            "alt": "Four close-ups of Newly: a smoothed corner, glass panes with the wallpaper coming through, a window on the macOS Tahoe wallpaper, and the Build, Plan and Ask control next to the send button, with nested corners and a soft shadow",
             "caption": "Smoothed corners, the wallpaper through the glass, and concentric corners with light shadows."
+          }
+        ]
+      },
+      {
+        "title": "Design system",
+        "heading": "From atoms to screens",
+        "content": [
+          "Behind the screens is a small set of parts that repeat everywhere. I pulled them out of the final designs and sorted them the atomic way, from foundations up to whole parts of the workspace. Everything you can click comes with rest, hover and pressed states.",
+          {
+            "h3": "Foundations"
+          },
+          "Colour, type, spacing, corners, shadows, glass and icons. Most of the interface is black at different strengths on white glass, and each mode gets its own colour. Type is Inter from 12 to 16 px, and the icons are Phosphor.",
+          {
+            "image": "ds-foundations",
+            "alt": "Newly foundations: mode and ink colours, black at eight strengths on glass, window controls and white surfaces; the Inter type scale; spacing from 2 to 48 and corner radii from 4 to 52; four shadow levels and glass; and the icon set",
+            "caption": "Colour, type, spacing, radius, elevation and icons."
+          },
+          {
+            "h3": "Atoms"
+          },
+          "The smallest parts: buttons, the mode switch, platform tabs, the effort control, chips, selectors and the app’s identity.",
+          {
+            "image": "ds-atoms",
+            "alt": "Newly atoms: primary, ghost, icon, send, add and voice buttons at rest, on hover and pressed; the mode switch, platform tabs, effort control and picker row; suggestion chips and selectors; the avatar, project and Newly glyphs and window controls",
+            "caption": "Buttons at rest, on hover and pressed, then switches, tabs, chips and identity."
+          },
+          {
+            "h3": "Molecules"
+          },
+          "Atoms put together into rows and bubbles: sidebar and session rows, menus and their options, and the parts of a conversation.",
+          {
+            "image": "ds-molecules",
+            "alt": "Newly molecules: sidebar rows at rest, hovered and selected, session rows, the project header and profile; the + menu with a hovered row and the effort and model menu; the chat header, user bubbles and the agent’s reply with its folded work",
+            "caption": "Sidebar rows, menus and the conversation."
+          },
+          {
+            "h3": "Organisms"
+          },
+          "Molecules put together into the sidebar, the start screen prompt, and the prompt bar with its menus.",
+          {
+            "image": "ds-organisms",
+            "alt": "Newly organisms: the full sidebar, the start screen prompt with its suggestion chips, and the prompt bar with the + menu and the effort and model menu open",
+            "caption": "The sidebar, the start screen prompt, and the bar with its menus."
+          },
+          {
+            "h3": "States in motion"
+          },
+          {
+            "video": "ds-states",
+            "poster": "ds-states-poster",
+            "caption": "Hover and press on buttons, the mode switch, sidebar rows, menu rows and chips."
           }
         ]
       },
@@ -442,6 +556,12 @@
         "heading": "Deploy and web",
         "content": [
           "Building an app is only half the job; at some point it has to ship. Deploy is where your app leaves Newly, whether it’s headed to TestFlight and the App Store, Android or the web. Newly also runs in the browser, so you can get back to your projects without the desktop app. I designed and built the screens for both, and they’re live.",
+          {
+            "image": "sketch-deploy",
+            "size": "content",
+            "alt": "Deploy sketches: a Deploy page with a New button and version history, and an App Deploy list of six steps: ask the agent to deploy, the agent goes through the deploy, screenshots, the app icon, deploy to TestFlight, and a new version",
+            "caption": "An early deploy sketch: a Deploy page with version history, and an app deploy in six steps, starting with asking the agent."
+          },
           {
             "bullets": [
               "**Deploy** groups destinations by platform. The App Store card shows a short checklist and the details already filled in.",
@@ -510,7 +630,7 @@
       "sourceNodeIds": [
         "284:8083"
       ],
-      "note": "Window cropped from the Newly Desktop Demo composition, black outline."
+      "note": "Window cropped from the Newly Desktop Demo composition; no outline. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "board-flat": {
       "path": "assets/newly-cs2-board-flat.png",
@@ -536,14 +656,14 @@
       "sourceNodeIds": [
         "284:8835"
       ],
-      "note": "Window cropped from the Newly Desktop Demo composition."
+      "note": "Window cropped from the Newly Desktop Demo composition. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sidebar-after": {
       "path": "assets/newly-cs2-sidebar-after.png",
       "sourceNodeIds": [
         "295:41173"
       ],
-      "note": "Window MacBook Air - 60 (295:42937) cropped out of its Newly Desktop Demo composition (295:41173) like sidebar-before, so the wallpaper shows through the glass sidebar; 14pt rounded corners, no outline."
+      "note": "Window MacBook Air - 60 (295:42937) cropped out of its Newly Desktop Demo composition (295:41173) like sidebar-before, so the wallpaper shows through the glass sidebar; 14pt rounded corners, no outline. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "bar-layouts": {
       "path": "assets/newly-cs-bar-layouts.jpg",
@@ -615,7 +735,7 @@
       "sourceNodeIds": [
         "295:41173"
       ],
-      "note": "The chat panel with its prompt bar, cropped from the 2x composition export, given back its corner radius and a soft shadow, on the Newly wallpaper (the section fill image)."
+      "note": "The chat panel with its prompt bar, cropped from the 2x composition export, given back its corner radius and a soft shadow, on the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the Newly wallpaper."
     },
     "start-home": {
       "path": "assets/newly-cs2-start-home.png",
@@ -624,7 +744,7 @@
         "345:5388",
         "295:41173"
       ],
-      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5388 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export."
+      "note": "The final window copied into a Newly Desktop Demo composition at its normal scale (copy 345:5388 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "start-project": {
       "path": "assets/newly-cs2-start-project.png",
@@ -633,7 +753,7 @@
         "345:5845",
         "295:41173"
       ],
-      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5845 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export."
+      "note": "The final window copied into a Newly Desktop Demo composition at its normal scale (copy 345:5845 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "chat-experiments": {
       "path": "assets/newly-cs2-chat-experiments.jpg",
@@ -675,77 +795,234 @@
       "sourceNodeIds": [
         "284:6704"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "marketing-board": {
       "path": "assets/newly-cs2-marketing-board.png",
       "sourceNodeIds": [
         "284:13665"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664)."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own grey photo wallpaper (Winston asked for the blue and yellow ones; this one was swapped too): the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "marketing-chat": {
       "path": "assets/newly-cs2-marketing-chat.png",
       "sourceNodeIds": [
         "284:11584"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583)."
-    },
-    "sim-portrait": {
-      "path": "assets/newly-cs2-sim-portrait.png",
-      "sourceNodeIds": [
-        "336:7832"
-      ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sim-landscape": {
       "path": "assets/newly-cs2-sim-landscape.png",
       "sourceNodeIds": [
         "336:7990"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged. The chat panel’s own SidebarSimple, next to DotsThree in the header, is taken out of the export as Winston asked (Dec 2026), leaving the one preview toggle fixed in the window, and the header’s icons each move one slot right into its place, as in the panes clip."
     },
     "sim-resting": {
       "path": "assets/newly-cs2-sim-resting.png",
       "sourceNodeIds": [
         "336:8149"
       ],
-      "note": "Close-up of the preview panel, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the preview panel, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sim-hover": {
       "path": "assets/newly-cs2-sim-hover.png",
       "sourceNodeIds": [
         "336:7832"
       ],
-      "note": "Close-up of the preview panel on hover, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the preview panel on hover, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "startwin-alone": {
       "path": "assets/newly-cs2-startwin-alone.png",
       "sourceNodeIds": [
         "284:19691"
       ],
-      "note": "The composition’s window area cropped from a 2x export, so the small startup window floats on the wallpaper."
+      "note": "The composition’s window area cropped from a 2x export, so the small startup window floats on the wallpaper. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "startwin-over": {
       "path": "assets/newly-cs2-startwin-over.png",
       "sourceNodeIds": [
         "284:18965"
       ],
-      "note": "Window cropped from a 2x export of its composition, with the startup window on top."
+      "note": "Window cropped from a 2x export of its composition, with the startup window on top. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the app window and the startup window were exported from Figma on their own, the app window’s glass laid back over Tahoe with the same blur and the startup window’s glass over the rebuilt app window, and the crop is unchanged."
     },
     "craft": {
       "path": "assets/newly-cs2-craft.png",
       "sourceNodeIds": [
-        "284:21940"
+        "284:21940",
+        "284:21721",
+        "284:21723",
+        "284:21307",
+        "284:21499",
+        "284:21309"
       ],
-      "note": "The Newly Designs detail frame at 2x; its white background is made transparent (flood fill from the edges, colour-to-alpha on the anti-aliased edge) so the tiles sit on the page in light and dark themes."
+      "note": "The Newly Designs detail frame at 2x; its white background is made transparent (flood fill from the edges, colour-to-alpha on the anti-aliased edge) so the tiles sit on the page in light and dark themes. The three close-ups with a wallpaper behind them are on the macOS Tahoe wallpaper (Dec 2026). The two window close-ups are rebuilt from their Figma windows the same way as the stills: Newly Slice 1 from MacBook Air - 25 (284:21723) in its Newly Desktop Demo frame (284:21721); the slice runs 21pt past the bottom of that frame, so for this one Tahoe is fitted to a frame 21pt taller, and Newly Slice 2 from Slice 2 (284:21499) of its Newly Desktop Demo frame (284:21307), window MacBook Air - 22 (284:21309). The corner close-up is a screenshot in the file, so it is re-tinted instead: its glass and panel colours are worked out against the yellow wallpaper and moved to Tahoe, and the corner, outline and shading are kept. The fourth close-up and the tiles’ corners and outlines are unchanged."
     },
     "sim-switcher": {
       "path": "assets/newly-cs2-sim-switcher.png",
       "sourceNodeIds": [
         "336:8149"
       ],
-      "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
+    },
+    "sketch-board": {
+      "path": "assets/newly-cs3-sketch-board.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The New Ideas board sketch, cropped from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, leaving out the plant and cup doodles, and padded with white to the chat sketch’s proportions so the pair lines up."
+    },
+    "sketch-chat": {
+      "path": "assets/newly-cs3-sketch-chat.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The chat-and-preview sketch from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own."
+    },
+    "sketch-start": {
+      "path": "assets/newly-cs3-sketch-start.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The start screen sketch (What would you like to do?) from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own without the page title, and padded with white on the right to the picker sketch’s proportions so it draws at about the same size as the other sketches."
+    },
+    "sketch-sessions": {
+      "path": "assets/newly-cs3-sketch-sessions.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The sessions, chat and preview layout sketch from the Newly Desktop 1 sketches in Winston’s one-page sketches PDF, cropped on its own and padded with white to 3:2."
+    },
+    "sketch-deploy": {
+      "path": "assets/newly-cs3-sketch-deploy.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The deploy sketches (Deploy page and the six App Deploy steps), cropped from Winston’s one-page sketches PDF and saved at 2400 px wide. Padded with a white margin to match the other sketches."
+    },
+    "sketch-sim": {
+      "path": "assets/newly-cs3-sketch-sim.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The Preview Device selector sketches, cropped from Winston’s one-page sketches PDF and saved at 2400 px wide."
+    },
+    "sketch-nav": {
+      "path": "assets/newly-cs3-sketch-nav.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The tab rail sketch (app icon as project switcher, tabs for Develop, Distribute and Actions, a future website builder), cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
+    },
+    "sketch-chat-open": {
+      "path": "assets/newly-cs3-sketch-chat-open.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The chat pane with an Ask newly box beside a rail, cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
+    },
+    "sketch-chat-folded": {
+      "path": "assets/newly-cs3-sketch-chat-folded.jpg",
+      "sourceUrl": "pdf:Newly_Designs_Sketches.pdf#page=1",
+      "note": "The same chat pane with a small chat button in place of the Ask newly box, cropped on its own from the navigation sketches in Winston’s one-page sketches PDF and padded with white to 3:2."
+    },
+    "mode-switch": {
+      "path": "assets/newly-cs3-mode-switch.mp4",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The start screen prompt from 338:11493 switching Build, Plan and Ask, then typing. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026)."
+    },
+    "mode-switch-poster": {
+      "path": "assets/newly-cs3-mode-switch-poster.jpg",
+      "sourceNodeIds": [
+        "338:11493"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "device-picker": {
+      "path": "assets/newly-cs3-device-picker.mp4",
+      "sourceNodeIds": [
+        "336:8467",
+        "338:11623",
+        "338:12045"
+      ],
+      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. The animated part starts at the preview panel’s own edge, so the picker card’s shadow isn’t cut off, and its glass is blended into the still’s along the edges. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026). The Figma export it sits in has its glass laid back over Tahoe the same way as the stills. The chat panel’s own SidebarSimple, next to DotsThree in the header, is taken out of the export as Winston asked (Dec 2026), leaving the one preview toggle fixed in the window, and the header’s icons each move one slot right into its place, as in the panes clip."
+    },
+    "device-picker-poster": {
+      "path": "assets/newly-cs3-device-picker-poster.jpg",
+      "sourceNodeIds": [
+        "336:8467"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "ds-foundations": {
+      "path": "assets/newly-cs3-ds-foundations.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match. The glass swatches sit over the macOS Tahoe wallpaper (Dec 2026)."
+    },
+    "ds-atoms": {
+      "path": "assets/newly-cs3-ds-atoms.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493",
+        "338:12045"
+      ],
+      "note": "The atoms board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-molecules": {
+      "path": "assets/newly-cs3-ds-molecules.jpg",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149"
+      ],
+      "note": "The molecules board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-organisms": {
+      "path": "assets/newly-cs3-ds-organisms.jpg",
+      "sourceNodeIds": [
+        "336:8149",
+        "338:11493",
+        "284:29443"
+      ],
+      "note": "The organisms board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
+    },
+    "ds-states": {
+      "path": "assets/newly-cs3-ds-states.mp4",
+      "sourceNodeIds": [
+        "284:29443",
+        "336:8149",
+        "338:11493"
+      ],
+      "note": "Hover and press states across buttons, the mode switch, sidebar rows, menu rows and chips. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps, on a plain light grey background instead of the wallpaper. Hover and press states that aren’t in the file are drawn to match."
+    },
+    "ds-states-poster": {
+      "path": "assets/newly-cs3-ds-states-poster.jpg",
+      "sourceNodeIds": [
+        "284:29443"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "sim-hover-clip": {
+      "path": "assets/newly-cs3-sim-hover.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:7832",
+        "336:8310",
+        "284:11584"
+      ],
+      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149, its glass blended into the still’s along the edges, and the whole window is shown on the desktop. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked. The chat panel’s own SidebarSimple, next to DotsThree in the header, is taken out of the export as Winston asked (Dec 2026), leaving the one preview toggle fixed in the window, and the header’s icons each move one slot right into its place, as in the panes clip."
+    },
+    "sim-hover-clip-poster": {
+      "path": "assets/newly-cs3-sim-hover-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
+    },
+    "panes": {
+      "path": "assets/newly-cs3-panes.mp4",
+      "sourceNodeIds": [
+        "336:8149",
+        "336:8881",
+        "284:28193"
+      ],
+      "note": "One clip of the workspace panes. The sidebar collapses from 336:8149 to the collapsed layout 336:8881 (chat 616 + preview 646, the portrait phone centred in the wider preview column) and comes back, then the preview panel closes to the chat taking its space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and reopens. The start-screen content stays as in 336:8149. There is one preview toggle, the preview panel’s SidebarSimple (336:8308), and it stays put in the window like the sidebar toggle: while the preview is closed the chat panel runs under it, so it sits at the end of the chat header. In 336:8149 the chat panel also has its own SidebarSimple next to DotsThree; it is left out, as Winston asked (Dec 2026), so the chat header’s icons sit 12 from its right edge while the preview is open and move one slot left as it closes, making room for the toggle. The chat panel’s corners are 16 inside the window and 10 where they sit in a window corner, concentric with the window’s 16 across the 6 gap (the collapsed layout 336:8881 has 10 on the chat panel’s left corners), so the left pair turns as the sidebar collapses and the right pair as the preview closes, as Winston asked (Dec 2026). Rebuilt one-for-one in HTML from the Figma frames and recorded frame by frame at 30 fps; the motion between the states isn’t in the file. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked."
+    },
+    "panes-poster": {
+      "path": "assets/newly-cs3-panes-poster.jpg",
+      "sourceNodeIds": [
+        "336:8149"
+      ],
+      "note": "The first frame of the clip."
     }
   }
 }
