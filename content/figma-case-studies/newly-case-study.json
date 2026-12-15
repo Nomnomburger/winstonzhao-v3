@@ -2613,7 +2613,7 @@
       "sourceNodeIds": [
         "284:13665"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own grey photo wallpaper (Winston asked for the blue and yellow ones; this one was swapped too): the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "marketing-chat": {
       "path": "assets/newly-cs2-marketing-chat.png",
@@ -2660,9 +2660,13 @@
     "craft": {
       "path": "assets/newly-cs2-craft.png",
       "sourceNodeIds": [
-        "284:21940"
+        "284:21940",
+        "284:21721",
+        "284:21723",
+        "284:21307",
+        "284:21499"
       ],
-      "note": "The Newly Designs detail frame at 2x; its white background is made transparent (flood fill from the edges, colour-to-alpha on the anti-aliased edge) so the tiles sit on the page in light and dark themes."
+      "note": "The Newly Designs detail frame at 2x; its white background is made transparent (flood fill from the edges, colour-to-alpha on the anti-aliased edge) so the tiles sit on the page in light and dark themes. The three close-ups with a wallpaper behind them are on the macOS Tahoe wallpaper (Dec 2026). The two window close-ups are rebuilt from their Figma windows the same way as the stills: Newly Slice 1 from MacBook Air - 25 (284:21723) in its Newly Desktop Demo frame (284:21721); the slice runs 21pt past the bottom of that frame, so for this one Tahoe is fitted to a frame 21pt taller, and Newly Slice 2 from Slice 2 (284:21499) of its Newly Desktop Demo frame (284:21307), window MacBook Air - 22 (284:21309). The corner close-up is a screenshot in the file, so it is re-tinted instead: its glass and panel colours are worked out against the yellow wallpaper and moved to Tahoe, and the corner, outline and shading are kept. The fourth close-up and the tiles’ corners and outlines are unchanged."
     },
     "sim-switcher": {
       "path": "assets/newly-cs2-sim-switcher.png",
@@ -2737,7 +2741,7 @@
         "338:11623",
         "338:12045"
       ],
-      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026). The Figma export it sits in has its glass laid back over Tahoe the same way as the stills."
+      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. The animated part starts at the preview panel’s own edge, so the picker card’s shadow isn’t cut off, and its glass is blended into the still’s along the edges. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026). The Figma export it sits in has its glass laid back over Tahoe the same way as the stills."
     },
     "device-picker-poster": {
       "path": "assets/newly-cs3-device-picker-poster.jpg",
@@ -2805,7 +2809,7 @@
         "336:8310",
         "284:11584"
       ],
-      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked."
+      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149, its glass blended into the still’s along the edges, and the whole window is shown on the desktop. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked."
     },
     "sim-hover-clip-poster": {
       "path": "assets/newly-cs3-sim-hover-poster.jpg",
