@@ -4,7 +4,7 @@
     "figmaFile": "qDdxlqtBxVpaAOUMITle4W",
     "url": "https://www.figma.com/design/qDdxlqtBxVpaAOUMITle4W/Winston-Design-Demo?node-id=0-1",
     "page": "Arca (0:1): Design (358:32384), Site (358:36168), slides (358:32383), lo fi ideas (358:32385), box (358:32401), brochure (358:35946)",
-    "facts": "Confirmed by Winston (Nov 2026): Arca was made at the UXL Designathon (March 2025) and won Best Pitch; don’t use “Wander” or the Laurier/Stratford details. Team of three (deck slides 358:31311, 358:31429); teammates are not named in the copy, but the Team detail names them (Winston, Nov 19 2026): Sophia, Gaurav and Winston. Event length: one weekend. Deliverables: clickable prototype and pitch deck. Winston designed the app screens and prototype, the website and the order email; not the box, knowledge card or brochure, and not the pitch deck or the Introducing Arca animation. Kit plus app, his reasons: making with real materials is the engaging experience; the kit supports the artisans (carries their real materials and pays them); tech supports the art (the app guides, it doesn’t replace the art). Not chosen: “culture without travel”. Scan: scanning makes opening the box the start of the experience; AR from the QR code and photo feedback are kept as future ideas (not cut for a stated reason). Best Pitch: storytelling, built around Sarah, the empty-nester persona. HMW heading: the event prompt word for word, with the team’s reframe right after (global artists → traditional artists, audiences → our parents, engaging experiences → creating the art). Lessons he chose: reframe the prompt; design the whole journey; story wins the room. Other sources: speaker notes 358:31350, 358:31354, 358:31355, 358:31358, 358:31359, 358:31989, 358:31992, 358:32005; whiteboards 358:32390 (user flow) and 358:32391 (prompt, keywords, “Design should not takeaway from the art”); sticky notes 358:32386 (art forms), 358:32387 (lost art pros and cons), 358:31503 (user characteristics), 358:31282 (features); values slide 358:30901. Sample data in the designs (prices, dates, addresses, “only 12 left”) is not a result. Only the dark website (358:36323, 358:36570) is wired as a prototype; which site version came first is not known. Link (Nov 19 2026): the pitch video on YouTube, labelled “Watch pitch”."
+    "facts": "Confirmed by Winston (Nov 2026): Arca was made at the UXL Designathon (March 2025) and won Best Pitch; don’t use “Wander” or the Laurier/Stratford details. Team of three (deck slides 358:31311, 358:31429); teammates are not named in the copy, but the Team detail names them (Winston, Nov 19 2026): Sophia, Gaurav and Winston. Event length: one weekend. Deliverables: clickable prototype and pitch deck. Winston designed the app screens and prototype, the website and the order email; not the box, knowledge card or brochure, and not the pitch deck or the Introducing Arca animation. Kit plus app, his reasons: making with real materials is the engaging experience; the kit supports the artisans (carries their real materials and pays them); tech supports the art (the app guides, it doesn’t replace the art). Not chosen: “culture without travel”. Scan: scanning makes opening the box the start of the experience; AR from the QR code and photo feedback are kept as future ideas (not cut for a stated reason). Best Pitch: storytelling, built around Sarah, the empty-nester persona. HMW heading: the event prompt word for word, with the team’s reframe right after (global artists → traditional artists, audiences → our parents, engaging experiences → creating the art). Lessons he chose: reframe the prompt; design the whole journey; story wins the room. Other sources: speaker notes 358:31350, 358:31354, 358:31355, 358:31358, 358:31359, 358:31989, 358:31992, 358:32005; whiteboards 358:32390 (user flow) and 358:32391 (prompt, keywords, “Design should not takeaway from the art”); sticky notes 358:32386 (art forms), 358:32387 (lost art pros and cons), 358:31503 (user characteristics), 358:31282 (features); values slide 358:30901. Sample data in the designs (prices, dates, addresses, “only 12 left”) is not a result. Only the dark website (358:36323, 358:36570) is wired as a prototype; which site version came first is not known. Link (Nov 19 2026): the pitch video on YouTube, labelled “Watch pitch”. Wireframes and prototype (Dec 15 2026): Winston supplied a photo of two app sketches (Home with Your box, Art form arriving 28th March, Discover more and Scan; the Art form page with a video, an order received → shipping → delivered tracker, Shipping to and Change address), cleaned up as a scan. The “How the Rogan Art flow evolved” frame 601:48968 holds the low-fidelity pass (601:48973, “Explore the basic flow with simple content blocks and alternate entry points.” (601:48975); its appendix label 605:935 reads “The initial low-fidelity layout study, kept for comparison.”; seven screens with one-line ideas: lead with the app promise; try a catalog-first layout; combine story and order status; try entering the kit code first; read the materials before starting; compare multiple steps at a glance; end with a simple confirmation), the final direction’s detailed wireframes (601:48997, with the Shortcut note: Scan Kit on Home goes straight to the scanner) and three alternative routes with trade-offs (605:931–933); the frame’s subtitle (601:48971) reads “Three reconstructed alternatives followed by the final direction, mapped from the finished app.” The animated prototype is 601:529; the clips are rebuilt from its frames."
   },
   "fields": {
     "description": "Monthly art kit and guide app, Best Pitch at UXL Designathon.",
@@ -359,6 +359,137 @@
         ]
       },
       {
+        "title": "Wireframes",
+        "heading": "Finding the flow",
+        "content": [
+          "Two of the paper sketches show Home and the art form’s page. Home has your box, “Arriving 28th March”, with Discover more underneath and a Scan button. The art form’s page has a video, then the order’s progress from received to shipping to delivered, and a way to change the address.",
+          {
+            "image": "sketch",
+            "alt": "Two hand-drawn phone screens: Home with Your box, Art form arriving 28th March, Discover more and a Scan button, and the Art form page with a video, an order tracker from order received to shipping to delivered, Shipping to and Change address",
+            "caption": "Home and the art form’s page, on paper."
+          },
+          "In low fidelity, the whole flow fit in seven screens, from Welcome to Completion, each with one idea, like a catalogue-first Home, a kit page that paired the craft’s story with the order status, unlocking the kit by typing its code, reading the materials before starting and seeing several steps at once. The final direction kept the seven screens and reworked most of them.",
+          "Home now leads with My Kits, and Discover more is one tap away. The Rogan Art card shows the delivery, and Scan Kit sits at the bottom of Home and the Rogan Art page, so you can go straight to the scanner from Home. The Rogan Art page explains the scan in three steps.",
+          {
+            "image": "wire-home",
+            "alt": "Home and the Rogan Art page as wireframes, each in low fidelity and in the final direction: Explore art kits with category chips becomes My Kits and Discover more with a Scan Kit button, and the Rogan Art page gains Ready to start this project? and Scan Kit",
+            "caption": "Home and the Rogan Art page.",
+            "labels": [
+              {
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
+          },
+          "Unlocking flipped around. The low-fidelity screen asked for the code printed on the box, with the camera as a fallback. The final one points the camera at the box first, and the code moves to “Can’t scan? Enter code”. The materials checklist became two lists: what’s provided in the kit and what you bring yourself.",
+          {
+            "image": "wire-unlock",
+            "alt": "Unlocking and project prep as wireframes, in low fidelity and in the final direction: a kit code field becomes a camera scan area with Can’t scan? Enter code, and a materials checklist becomes Provided in the kit and Bring your own",
+            "caption": "Unlocking the kit and getting ready.",
+            "labels": [
+              {
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
+          },
+          "The low-fidelity guide listed the steps so you could compare them at a glance. The final direction shows one step at a time, with a progress bar, a photo and a pro tip, and your progress saves automatically. The finish adds three articles to learn more about Rogan art before Done.",
+          {
+            "image": "wire-guide",
+            "alt": "The guided step and the finish as wireframes, in low fidelity and in the final direction: a list of steps becomes one step with a progress bar and a pro tip, and Kit complete! gains three articles under Learn more about this art form",
+            "caption": "The guide and the finish.",
+            "labels": [
+              {
+                "text": "Low fidelity",
+                "x": 0.1437,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.3656,
+                "y": 0.0435
+              },
+              {
+                "text": "Low fidelity",
+                "x": 0.6344,
+                "y": 0.0435
+              },
+              {
+                "text": "Final direction",
+                "x": 0.8562,
+                "y": 0.0435
+              }
+            ]
+          },
+          {
+            "h3": "Other routes"
+          },
+          "Three other routes through the flow each came with a trade-off:",
+          {
+            "bullets": [
+              "**Browse before signing up.** The account prompt moves to Save kit. Exploring has less friction, but it needs guest browsing and has to keep the chosen kit through signup.",
+              "**Start from the kit box.** Scan Kit comes first, on the welcome screen, and leads straight to prep. It’s faster for kit owners, but the welcome screen has to serve two different intents.",
+              "**Pause and pick up later.** A maker can save and exit mid-step, then resume from My Kits. Recovery is visible, but progress has to tell the current step apart from finished ones."
+            ]
+          },
+          {
+            "image": "wire-routes",
+            "alt": "Three rows of four wireframes. Browse before signing up: guest catalogue, kit preview, account prompt and saved kit. Start from the kit box: direct entry, camera scan, manual code fallback and kit unlocked. Pause and pick up later: a step in progress, pause confirmation, continue making on My Kits and the restored step",
+            "caption": "Three other routes through the flow.",
+            "labels": [
+              {
+                "text": "Browse before signing up",
+                "x": 0.5,
+                "y": 0.0219
+              },
+              {
+                "text": "Start from the kit box",
+                "x": 0.5,
+                "y": 0.3563
+              },
+              {
+                "text": "Pause and pick up later",
+                "x": 0.5,
+                "y": 0.6908
+              }
+            ]
+          },
+          "The final direction starts with signing up or logging in, separates My Kits from Discover more, and keeps Scan Kit on Home and the Rogan Art page."
+        ]
+      },
+      {
         "title": "Scan",
         "heading": "Scan to start",
         "content": [
@@ -381,11 +512,23 @@
               }
             ]
           },
+          "In the prototype, the kit card on Home opens into the Rogan Art page: its photo grows into the page’s header while the title and description move into place, and the back button folds it back into the card.",
+          {
+            "video": "clip-card",
+            "poster": "clip-card-poster",
+            "caption": "Opening the Rogan Art page from Home, and back."
+          },
           "Scanning opens the camera, with “Can’t scan? Enter code” underneath. After the scan, the kit opens: Start Creating, then the materials, split into what’s provided in the kit and what you bring yourself.",
           {
             "image": "scan",
             "alt": "Two iPhones: the camera pointed at the Arca box with a shutter button and Can’t scan? Enter code, then the Rogan Art kit page with Start Creating and Materials",
             "caption": "Scan the box, and the kit opens."
+          },
+          "Scan Kit turns into the camera’s shutter as the camera opens, and after the photo, the kit page slides up over it.",
+          {
+            "video": "clip-scan",
+            "poster": "clip-scan-poster",
+            "caption": "Scan Kit becomes the shutter, then the kit opens."
           },
           "The brainstorm went one step further: the QR code could open an AR view. We kept that as an idea for later."
         ]
@@ -414,6 +557,12 @@
             "image": "done",
             "alt": "An iPhone showing Kit complete! Congratulations over a Rogan art photo with confetti, a Done button and three articles under Learn more about this art form",
             "caption": "The finish, with more to read about the craft."
+          },
+          "In the prototype, the guide moves as one piece. Start Creating shrinks the kit’s header into a bar above the first step, and the materials tuck away at the bottom. Next Step slides each step across, and at the end the header grows into the finish, with confetti.",
+          {
+            "video": "clip-guide",
+            "poster": "clip-guide-poster",
+            "caption": "From Start Creating to Kit complete."
           },
           "The brainstorm also had a photo check: take a picture of your work to see if you’re on the right track. We kept that as a future idea too."
         ]
@@ -581,6 +730,107 @@
         "358:31446"
       ],
       "note": "Final pitch deck slide 19 (the team’s deck, not Winston’s) at 2x, rounded with a dark grey outline, 256-colour palette."
+    },
+    "sketch": {
+      "path": "assets/arca-cs4-sketch.png",
+      "sourceUrl": "upload:pasted-image-9.jpg",
+      "note": "Winston’s photo of two app sketches (Home and the Art form page), made to read like a document scan: keystone straightened using the drawn phone frames, cropped to the two screens with every frame line kept whole (strokes that reach past the frames, like the page edges, the next page’s partial sketch and the frame below, are left out), lighting flattened, paper levelled to white and ink to black, dust specks removed; then rounded corners and a light grey outline like the whiteboard photo."
+    },
+    "wire-home": {
+      "path": "assets/arca-cs4-wire-home.png",
+      "sourceNodeIds": [
+        "601:48980",
+        "601:49004",
+        "601:48983",
+        "601:49007"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Home → Mid-fi Home, Lo-fi Kit detail → Mid-fi Kit detail. Labels: Low fidelity / Final direction."
+    },
+    "wire-unlock": {
+      "path": "assets/arca-cs4-wire-unlock.png",
+      "sourceNodeIds": [
+        "601:48986",
+        "601:49010",
+        "601:48989",
+        "601:49013"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Unlock → Mid-fi Unlock (D4 Scan kit), Lo-fi Project prep → Mid-fi Project prep."
+    },
+    "wire-guide": {
+      "path": "assets/arca-cs4-wire-guide.png",
+      "sourceNodeIds": [
+        "601:48992",
+        "601:49016",
+        "601:48995",
+        "601:49019"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. Lo-fi Guided step → Mid-fi Guided step, Lo-fi Completion → Mid-fi Completion. Lo-fi Welcome and Mid-fi Welcome (601:48977, 601:49001) are left out."
+    },
+    "wire-routes": {
+      "path": "assets/arca-cs4-wire-routes.png",
+      "sourceNodeIds": [
+        "605:945",
+        "605:962",
+        "605:981",
+        "605:999",
+        "605:1024",
+        "605:1041",
+        "605:1055",
+        "605:1074",
+        "605:1099",
+        "605:1118",
+        "605:1135",
+        "605:1152"
+      ],
+      "note": "Individual screens from Winston’s “How the Rogan Art flow evolved” frame (601:48968), exported at 3x with the corners cut to transparency, on a transparent background with the case study’s grey sequence arrows. The A, B and C alternative routes (605:931, 605:932, 605:933), four screens each, one route per row with its title as a label. The trade-offs in the copy are from each route’s “Design trade-off” card; the frame’s subtitle (601:48971) reads “Three reconstructed alternatives followed by the final direction, mapped from the finished app.”, so the copy doesn’t say when they were made."
+    },
+    "clip-card": {
+      "path": "assets/arca-cs4-clip-card.mp4",
+      "sourceNodeIds": [
+        "601:620",
+        "601:826"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Home → Rogan Art → back. Fixes the recording’s doubled title and delivery row and the clipped description: the title moves as one layer and the description reflows line by line. The Home header and category chips fade before the card’s edge passes over them, so nothing is cut off on the way back."
+    },
+    "clip-card-poster": {
+      "path": "assets/arca-cs4-clip-card.jpg",
+      "sourceNodeIds": [
+        "601:620"
+      ],
+      "note": "First frame of clip-card."
+    },
+    "clip-scan": {
+      "path": "assets/arca-cs4-clip-scan.mp4",
+      "sourceNodeIds": [
+        "601:826",
+        "601:1395",
+        "601:894"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Rogan Art → Scan (the Scan Kit pill morphs into the shutter, Figma’s 2x spring) → the kit page slides up. Fixes the recording’s duplicate status bar and doubled text: the page dims to black before the camera fades in, so the two status bars cross-fade in place and no text overlaps; the status bar then rides up with the camera as the kit page (601:894, whose status bar is hidden in Figma) slides over it."
+    },
+    "clip-scan-poster": {
+      "path": "assets/arca-cs4-clip-scan.jpg",
+      "sourceNodeIds": [
+        "601:826"
+      ],
+      "note": "First frame of clip-scan."
+    },
+    "clip-guide": {
+      "path": "assets/arca-cs4-clip-guide.mp4",
+      "sourceNodeIds": [
+        "601:988",
+        "601:1059",
+        "601:1130",
+        "601:1201"
+      ],
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. Kit page → steps 1–3 → Kit complete. Fixes the recording’s overlapping Start Creating / Next Step labels, the step text cross-fading mid-slide, the Done button crossing the title and Learn more overlapping Next Step. The step cards fade in only once the header has shrunk past them and Next Step has moved below their text, fade out before the header grows over them, and the materials arrow fades while it crosses the Materials heading. These frames’ status bars are hidden in Figma, so the clip has none."
+    },
+    "clip-guide-poster": {
+      "path": "assets/arca-cs4-clip-guide.jpg",
+      "sourceNodeIds": [
+        "601:988"
+      ],
+      "note": "First frame of clip-guide."
     }
   }
 }
