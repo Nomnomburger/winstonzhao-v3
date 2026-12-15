@@ -2441,7 +2441,7 @@
       "sourceNodeIds": [
         "284:8083"
       ],
-      "note": "Window cropped from the Newly Desktop Demo composition, black outline."
+      "note": "Window cropped from the Newly Desktop Demo composition; no outline. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "board-flat": {
       "path": "assets/newly-cs2-board-flat.png",
@@ -2467,14 +2467,14 @@
       "sourceNodeIds": [
         "284:8835"
       ],
-      "note": "Window cropped from the Newly Desktop Demo composition."
+      "note": "Window cropped from the Newly Desktop Demo composition. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sidebar-after": {
       "path": "assets/newly-cs2-sidebar-after.png",
       "sourceNodeIds": [
         "295:41173"
       ],
-      "note": "Window MacBook Air - 60 (295:42937) cropped out of its Newly Desktop Demo composition (295:41173) like sidebar-before, so the wallpaper shows through the glass sidebar; 14pt rounded corners, no outline."
+      "note": "Window MacBook Air - 60 (295:42937) cropped out of its Newly Desktop Demo composition (295:41173) like sidebar-before, so the wallpaper shows through the glass sidebar; 14pt rounded corners, no outline. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "bar-layouts": {
       "path": "assets/newly-cs-bar-layouts.jpg",
@@ -2546,7 +2546,7 @@
       "sourceNodeIds": [
         "295:41173"
       ],
-      "note": "The chat panel with its prompt bar, cropped from the 2x composition export, given back its corner radius and a soft shadow, on the Newly wallpaper (the section fill image)."
+      "note": "The chat panel with its prompt bar, cropped from the 2x composition export, given back its corner radius and a soft shadow, on the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the Newly wallpaper."
     },
     "start-home": {
       "path": "assets/newly-cs2-start-home.png",
@@ -2555,7 +2555,7 @@
         "345:5388",
         "295:41173"
       ],
-      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5388 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export."
+      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5388 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "start-project": {
       "path": "assets/newly-cs2-start-project.png",
@@ -2564,7 +2564,7 @@
         "345:5845",
         "295:41173"
       ],
-      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5845 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export."
+      "note": "The final window copied onto the Newly Desktop Demo wallpaper at its normal scale (copy 345:5845 in the “Portfolio exports” section, made from 295:41173); cropped from the 2x export. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "chat-experiments": {
       "path": "assets/newly-cs2-chat-experiments.jpg",
@@ -2606,56 +2606,56 @@
       "sourceNodeIds": [
         "284:6704"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "marketing-board": {
       "path": "assets/newly-cs2-marketing-board.png",
       "sourceNodeIds": [
         "284:13665"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664)."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing section (284:13664). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "marketing-chat": {
       "path": "assets/newly-cs2-marketing-chat.png",
       "sourceNodeIds": [
         "284:11584"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583)."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the Marketing with Chat section (284:11583). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sim-landscape": {
       "path": "assets/newly-cs2-sim-landscape.png",
       "sourceNodeIds": [
         "336:7990"
       ],
-      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens."
+      "note": "Window cropped from a 2x export of its Newly Desktop Demo composition, so the wallpaper shows through the glass. From the New Preview section (336:7831), with the white screens. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sim-resting": {
       "path": "assets/newly-cs2-sim-resting.png",
       "sourceNodeIds": [
         "336:8149"
       ],
-      "note": "Close-up of the preview panel, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the preview panel, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sim-hover": {
       "path": "assets/newly-cs2-sim-hover.png",
       "sourceNodeIds": [
         "336:7832"
       ],
-      "note": "Close-up of the preview panel on hover, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the preview panel on hover, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "startwin-alone": {
       "path": "assets/newly-cs2-startwin-alone.png",
       "sourceNodeIds": [
         "284:19691"
       ],
-      "note": "The composition’s window area cropped from a 2x export, so the small startup window floats on the wallpaper."
+      "note": "The composition’s window area cropped from a 2x export, so the small startup window floats on the wallpaper. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "startwin-over": {
       "path": "assets/newly-cs2-startwin-over.png",
       "sourceNodeIds": [
         "284:18965"
       ],
-      "note": "Window cropped from a 2x export of its composition, with the startup window on top."
+      "note": "Window cropped from a 2x export of its composition, with the startup window on top. The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "craft": {
       "path": "assets/newly-cs2-craft.png",
@@ -2669,7 +2669,7 @@
       "sourceNodeIds": [
         "336:8149"
       ],
-      "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through)."
+      "note": "Close-up of the switcher under the simulator, cropped from the 2x window (wallpaper showing through). The wallpaper is the macOS Tahoe wallpaper Winston supplied (Dec 2026), in place of the composition’s own: the window was exported from Figma on its own and its glass laid back over Tahoe with the same blur, and the crop is unchanged."
     },
     "sketch-board": {
       "path": "assets/newly-cs3-sketch-board.jpg",
@@ -2721,7 +2721,7 @@
       "sourceNodeIds": [
         "338:11493"
       ],
-      "note": "The start screen prompt from 338:11493 switching Build, Plan and Ask, then typing. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "The start screen prompt from 338:11493 switching Build, Plan and Ask, then typing. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026)."
     },
     "mode-switch-poster": {
       "path": "assets/newly-cs3-mode-switch-poster.jpg",
@@ -2737,7 +2737,7 @@
         "338:11623",
         "338:12045"
       ],
-      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "The picker card 338:12045 opening (336:8467), its wheels revealed (338:11623), scrolling and Apply & Run. The animated preview panel is laid back into the 2x Figma export of 336:8467 and cropped to the window, from the chat panel to the right edge. Rebuilt one-for-one in HTML from the Figma frames (positions, type, colours, glass and shadows checked against 2x exports) and recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026). The Figma export it sits in has its glass laid back over Tahoe the same way as the stills."
     },
     "device-picker-poster": {
       "path": "assets/newly-cs3-device-picker-poster.jpg",
@@ -2752,7 +2752,7 @@
         "284:29443",
         "336:8149"
       ],
-      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match."
+      "note": "The foundations board. Components taken from the final screens and rebuilt in HTML at 2x on a plain light grey background instead of the wallpaper, checked against the Figma exports; states not in the file are drawn to match. The glass swatches sit over the macOS Tahoe wallpaper (Dec 2026)."
     },
     "ds-atoms": {
       "path": "assets/newly-cs3-ds-atoms.jpg",
@@ -2805,7 +2805,7 @@
         "336:8310",
         "284:11584"
       ],
-      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match."
+      "note": "Resting 336:8149 to hover 336:7832 and back, then the switcher under the simulator: your Android tab, Agent, Media, back to your simulators and iOS. Only the iOS-selected state of the three-group switcher (336:9513) is in the file, so the other states are drawn with the file’s own rules: a group that isn’t active folds to an icon and label chip (Agent and Media in 336:9513, the CubeFocus “App” chip in 284:11784), and the active group shows its options with the chosen one on a white tile (Images and FilmStrip in 284:11784). Android shows the App Preview empty state from 336:8310 (shown under iOS in the file), with an Android device name in the selector that isn’t in the file. Media shows the images view from 284:11584 with its image. The agent’s simulator uses the same phone as yours. The animated preview panel is laid back into the 2x Figma export of 336:8149 and cropped to the window, like the stills. Recorded frame by frame at 30 fps. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked."
     },
     "sim-hover-clip-poster": {
       "path": "assets/newly-cs3-sim-hover-poster.jpg",
@@ -2821,7 +2821,7 @@
         "336:8881",
         "284:28193"
       ],
-      "note": "One clip of the workspace panes. The sidebar collapses from 336:8149 to the collapsed layout 336:8881 (chat 616 + preview 646, the portrait phone centred in the wider preview column) and comes back, then the preview panel closes to the chat taking its space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and reopens. The start-screen content stays as in 336:8149. The preview closes with its own SidebarSimple (336:8308) and reopens with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. Rebuilt one-for-one in HTML from the Figma frames and recorded frame by frame at 30 fps; the motion between the states isn’t in the file. Hover and press states that aren’t in the file are drawn to match."
+      "note": "One clip of the workspace panes. The sidebar collapses from 336:8149 to the collapsed layout 336:8881 (chat 616 + preview 646, the portrait phone centred in the wider preview column) and comes back, then the preview panel closes to the chat taking its space, sized as in 284:28193 (chat 1006 wide with DotsThree and SidebarSimple 12 from its right edge), and reopens. The start-screen content stays as in 336:8149. The preview closes with its own SidebarSimple (336:8308) and reopens with the chat panel’s SidebarSimple (338:11555), which lands on the same spot. Rebuilt one-for-one in HTML from the Figma frames and recorded frame by frame at 30 fps; the motion between the states isn’t in the file. Hover and press states that aren’t in the file are drawn to match. The glass is rebuilt over the macOS Tahoe wallpaper Winston supplied (Dec 2026), and the window is shown slightly smaller (90% of the frame width) so the desktop shows around it, as Winston asked."
     },
     "panes-poster": {
       "path": "assets/newly-cs3-panes-poster.jpg",
