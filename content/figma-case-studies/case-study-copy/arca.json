@@ -571,12 +571,12 @@
         "title": "Prototype",
         "heading": "Start to finish",
         "content": [
-          "Here’s the prototype’s main path in one take, once the kit has arrived. Sarah opens Rogan Art from Home, scans the kit, starts creating and works through the first three steps to Kit complete.",
+          "Here’s one take through the prototype, once the kit has arrived. Sarah opens Rogan Art from Home, scans the kit, starts creating and works through the first three steps to Kit complete.",
           "The step pages scroll too. The header with “Your progress is saved automatically” stays at the top while the step slides up under it, down to the materials: what’s provided in the kit, like the cotton fabric, Rogan paste and palette, and what to bring yourself, like scissors and a pencil.",
           {
             "video": "clip-flow",
             "poster": "clip-flow-poster",
-            "caption": "The main path in one take, with a scroll down to the materials on the first step."
+            "caption": "One take from Home to Kit complete, with a scroll down to the materials on the first step."
           }
         ]
       },
@@ -840,7 +840,7 @@
     "clip-guide-poster": {
       "path": "assets/arca-cs4-clip-guide.jpg",
       "sourceNodeIds": [
-        "601:988"
+        "601:894"
       ],
       "note": "First frame of clip-guide."
     },
@@ -856,7 +856,7 @@
         "601:1130",
         "601:1201"
       ],
-      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. One take of the prototype’s main path once the kit has arrived (the delivered Home, 601:620), following its interactions: Home → Rogan Art (Product Card) → Scan (Scan Kit) → kit page (shutter) → step 1 (Start Creating) → steps 2 and 3 → Kit complete (Next Step), reusing the fixed transitions of clip-card, clip-scan and clip-guide. On step 1 the page scrolls to the bottom of its scroll range (Main Content scrolls vertically in Figma; Product Card 1554 tall, 680 pt of scroll) and back: the header stays at the top, as in the recording, and the step card, Next Step and the materials panel (601:1011) slide under it. The Materials heading (601:1017, box at panel y 124) is placed from Figma; the Provided in the kit / Bring your own list (601:1018) is cut from the recording at 51.0 s, because Figma clips it to the screen frame on export, colour-matched to the render and placed where it sits in the recording’s panel, which puts Frame 35 at its Figma position (panel y 228). At Kit complete the step card stays in place while the header grows down over it, as in the recording."
+      "note": "Rebuilt frame by frame at 30 fps from the layers of the prototype’s frames in Figma (prototype 601:529), with Figma’s Slow spring timing (stiffness 80, damping 20), using Winston’s screen recording of the prototype for what moves; the screen is shown in Apple’s iPhone 16 Pro (White Titanium) bezel on the hero’s gradient with a soft shadow. One take through the prototype from the delivered Home (601:620; the prototype’s Flow 1 starts on the in-transit Home 601:530 and reaches 601:620 through the kit page’s close button), following its interactions: Home → Rogan Art (Product Card) → Scan (Scan Kit) → kit page (shutter) → step 1 (Start Creating) → steps 2 and 3 → Kit complete (Next Step), reusing the fixed transitions of clip-card, clip-scan and clip-guide. On step 1 the page scrolls to the bottom of its scroll range (Main Content scrolls vertically in Figma; Product Card 1554 tall, 680 pt of scroll) and back: the header stays at the top, as in the recording, and the step card, Next Step and the materials panel (601:1011) slide under it. The Materials heading (601:1017, box at panel y 124) is placed from Figma; the Provided in the kit / Bring your own list (601:1018) is cut from the recording at 51.0 s, because Figma clips it to the screen frame on export, colour-matched to the render and placed where it sits in the recording’s panel, which puts Frame 35 at its Figma position (panel y 228). At Kit complete the step card stays in place while the header grows down over it, as in the recording."
     },
     "clip-flow-poster": {
       "path": "assets/arca-cs4-clip-flow.jpg",
